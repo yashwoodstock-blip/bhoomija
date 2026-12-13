@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Motif from '../components/Motif.astro';
+import { withBase } from '../lib/url';
+---
+
+<BaseLayout
+  title="Page not found"
+  description="This page could not be found on Bhoomija."
+  pageType="Not Found"
+  showProgress={false}
+>
+  <section class="py-10" data-pagefind-ignore>
+    <div class="mb-4">
+      <Motif name="furrow" tone="neutral" size="lg" />
+    </div>
+    <h1 class="mb-3">Page not found</h1>
+    <p class="mb-6">
+      The link you followed does not exist on this site. You can return to the home page, search for a topic, or begin with My View.
+    </p>
+    <div class="flex flex-wrap gap-3">
+      <a href={withBase('/')} class="btn-primary">Return Home</a>
+      <a href={withBase('/my-view/')} class="btn-secondary">Read My View</a>
+      <a href={withBase('/search/')} class="btn-secondary">Search the site</a>
+    </div>
+  </section>
+</BaseLayout>

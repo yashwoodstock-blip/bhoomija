@@ -1,0 +1,152 @@
+[
+  {
+    "id": "com-used-01",
+    "status": "used",
+    "commentatorOrWork": "Govindaraja (Ramayana Bhushana), as upheld in a textual-variant study",
+    "sceneOrTopic": "Sundara Kanda 36.45 (Love Moment #25)",
+    "explanationOrConflict": "Rama sighs for Sita at every lovely blossom or fruit in nature; the reading is not narrowed to what pleases women.",
+    "journeyIds": ["jr-47"],
+    "worldviewIds": [],
+    "loveIds": ["lr-25"]
+  },
+  {
+    "id": "com-used-02",
+    "status": "used",
+    "commentatorOrWork": "Textual-variant study on Valmiki",
+    "sceneOrTopic": "Aranya Kanda 43.29 (The golden deer)",
+    "explanationOrConflict": "The line giving Sita a \"childlike womanly astonishment\" at the deer is a regional variant, not Valmiki's text, and nowhere in Valmiki does Rama treat a woman's judgment or wonder as lesser.",
+    "journeyIds": ["jr-32"],
+    "worldviewIds": ["wv-05"],
+    "loveIds": []
+  },
+  {
+    "id": "com-used-03",
+    "status": "used",
+    "commentatorOrWork": "Govindaraja, Vedic Aditi reading",
+    "sceneOrTopic": "Bhoomija and Prakriti (Sita's origin and nature)",
+    "explanationOrConflict": "Rama vows to retrieve Sita even from the unmanifest ground of nature itself, resonating with her identity as Bhoomija and Prakriti.",
+    "journeyIds": ["jr-01"],
+    "worldviewIds": [],
+    "loveIds": []
+  },
+  {
+    "id": "com-used-04",
+    "status": "used",
+    "commentatorOrWork": "Sally Sutherland Goldman, \"The Voice of Sita in Valmiki's Sundarakanda\"",
+    "sceneOrTopic": "Sita in Lanka (Sundara Kanda)",
+    "explanationOrConflict": "Sita is a multidimensional figure with strong opinions, independent moral judgment, and a commanding voice.",
+    "journeyIds": ["jr-42", "jr-47"],
+    "worldviewIds": ["wv-17", "wv-20", "wv-21"],
+    "loveIds": []
+  },
+  {
+    "id": "com-used-05",
+    "status": "used",
+    "commentatorOrWork": "Ami Ganatra, Ramayana Unravelled (2022)",
+    "sceneOrTopic": "Sita's agency and Ravana's character",
+    "explanationOrConflict": "Highlights Sita's courage, intelligence, and independent choices, and makes clear that Ravana is no noble scholar.",
+    "journeyIds": ["jr-19", "jr-34"],
+    "worldviewIds": ["wv-02", "wv-15"],
+    "loveIds": []
+  },
+  {
+    "id": "com-used-06",
+    "status": "used",
+    "commentatorOrWork": "Hindu American Foundation and Indica Today essays",
+    "sceneOrTopic": "Sita's birth and forest readiness",
+    "explanationOrConflict": "Frames Sita's dust-caked emergence from the furrow as kinship with nourishing nature, which explains why she welcomes the forest.",
+    "journeyIds": ["jr-01", "jr-19"],
+    "worldviewIds": ["wv-02"],
+    "loveIds": []
+  },
+  {
+    "id": "com-used-07",
+    "status": "used",
+    "commentatorOrWork": "Bhanumathi Narasimhan, Sita",
+    "sceneOrTopic": "Thematic harmony of Sita and Rama",
+    "explanationOrConflict": "Wherever Sita lived there was inner abundance; she reflected his light and he her love.",
+    "journeyIds": ["jr-14", "jr-22"],
+    "worldviewIds": [],
+    "loveIds": ["lr-03"]
+  },
+  {
+    "id": "com-used-08",
+    "status": "used",
+    "commentatorOrWork": "Vedanta Desika, Hamsa-Sandesha (Sri Vaishnava tradition)",
+    "sceneOrTopic": "The swan messenger (Love Moment #28)",
+    "explanationOrConflict": "Reads the swan as an acharya (spiritual teacher) and the message as the Supreme's succour to the soul.",
+    "journeyIds": ["jr-50"],
+    "worldviewIds": [],
+    "loveIds": ["lr-28"]
+  },
+  {
+    "id": "com-used-09",
+    "status": "used",
+    "commentatorOrWork": "Pillai Lokacharya, Sri Vachana Bhushanam (aphorisms 5 to 22)",
+    "sceneOrTopic": "Lanka captivity and forgiveness of the guards",
+    "explanationOrConflict": "Interprets Sita's endurance in captivity as spontaneous mediation and an instrument of grace; the epic celebrates \"the greatness of Sita, the Captive.\"",
+    "journeyIds": ["jr-42", "jr-54"],
+    "worldviewIds": ["wv-11", "wv-19", "wv-23"],
+    "loveIds": []
+  },
+  {
+    "id": "com-used-10",
+    "status": "used",
+    "commentatorOrWork": "Chinmaya Mission, Jivanmukti Viveka study (Yoga Vasishtha)",
+    "sceneOrTopic": "Mithila and Janaka's court",
+    "explanationOrConflict": "Presents Janaka as the jivanmukta (liberated while living) who holds kingship without attachment, explaining Sita's lightness toward jewels and thrones.",
+    "journeyIds": ["jr-02", "jr-19"],
+    "worldviewIds": ["wv-01", "wv-25"],
+    "loveIds": []
+  },
+  {
+    "id": "com-used-11",
+    "status": "used",
+    "commentatorOrWork": "Kamban's frame, Nagar Neengu Padalam 509",
+    "sceneOrTopic": "Sita's plea to join Rama in exile (Love Moment #6)",
+    "explanationOrConflict": "Frames Sita as Lakshmi, who left her couch on Adi Sesha to accompany Vishnu and has never parted from him.",
+    "journeyIds": ["jr-19"],
+    "worldviewIds": ["wv-02"],
+    "loveIds": ["lr-06"]
+  },
+  {
+    "id": "com-used-12",
+    "status": "used",
+    "commentatorOrWork": "Mahabharata, Ramopakhyana (Vana Parva)",
+    "sceneOrTopic": "The happy ending at Rama Rajya",
+    "explanationOrConflict": "An early independent telling that ends with Rama and Sita reunited and Rama ruling Ayodhya, with no banishment.",
+    "journeyIds": ["jr-59"],
+    "worldviewIds": [],
+    "loveIds": []
+  },
+  {
+    "id": "com-excl-01",
+    "status": "excluded",
+    "commentatorOrWork": "Maheshvara Tirtha, Tattva Dipika, on Aranya 49",
+    "sceneOrTopic": "Ravana's motive at the abduction",
+    "explanationOrConflict": "Excluded because it portrays Ravana as a devotee of Lakshmi who felt no lust; I hold Ravana is a plain villain driven by lust.",
+    "journeyIds": ["jr-34"],
+    "worldviewIds": [],
+    "loveIds": []
+  },
+  {
+    "id": "com-excl-02",
+    "status": "excluded",
+    "commentatorOrWork": "Rama Tilaka on Aranya 49",
+    "sceneOrTopic": "Physical seizure at the abduction",
+    "explanationOrConflict": "Excluded because it describes the posture in which Ravana seized Sita; in my view Ravana never touched Sita at all.",
+    "journeyIds": ["jr-34"],
+    "worldviewIds": [],
+    "loveIds": []
+  },
+  {
+    "id": "com-excl-03",
+    "status": "excluded",
+    "commentatorOrWork": "Bhushana citation of Smriti maxims (Ayodhya 32.29)",
+    "sceneOrTopic": "Status of women before the exile",
+    "explanationOrConflict": "Excluded because it invokes maxims on a woman's lack of freedom; in my view Sita is an equal partner and a sovereign moral agent.",
+    "journeyIds": ["jr-19"],
+    "worldviewIds": ["wv-02", "wv-25"],
+    "loveIds": []
+  }
+]

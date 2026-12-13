@@ -1,0 +1,143 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BadgeList from '../components/BadgeList.astro';
+import RichText from '../components/RichText.astro';
+import Motif from '../components/Motif.astro';
+import { loadAllSiteData } from '../lib/site-data';
+import sitePages from '../content/data/site-pages.json';
+
+const data = await loadAllSiteData();
+const { sourcesPage, howThisIsTold } = sitePages;
+
+const usedCommentaries = data.commentaries.filter((c) => c.status === 'used');
+const excludedCommentaries = data.commentaries.filter((c) => c.status === 'excluded');
+
+const toc = [
+  { id: 'how-sources-chosen', label: 'How sources are chosen' },
+  { id: 'badge-guide', label: 'What the labels mean' },
+  { id: 'source-list', label: 'The 17 sources used' },
+  { id: 'sources-not-used', label: 'Sources not used' },
+  { id: 'commentary-used', label: 'Commentaries used (12)' },
+  { id: 'commentary-excluded', label: 'Commentaries excluded (3)' },
+];
+---
+
+<BaseLayout
+  title="Sources"
+  description={sourcesPage.whatYouWillLearn}
+  pageType="Sources"
+  toc={toc}
+  prevPage={{ label: 'Rama and Sita', href: '/rama-and-sita/' }}
+  nextPage={{ label: 'Key Questions', href: '/key-questions/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="crest-jewel" tone="neutral" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-muted)]">Texts and attribution</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">Sources</h1>
+    <p class="mb-0"><RichText text={sourcesPage.whatYouWillLearn} /></p>
+  </header>
+
+  <section id="how-sources-chosen" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="chosen-heading">
+    <h2 id="chosen-heading" class="mb-3">How sources are chosen and ordered</h2>
+    <p class="bg-[var(--color-surface)] border border-[var(--color-border)] rounded-[var(--radius-sm)] p-4 mb-4">
+      <RichText text={sourcesPage.laterTraditionPrinciple} />
+    </p>
+    <ul class="space-y-2.5 pl-5 mb-4">
+      {sourcesPage.howChosen.map((item) => (
+        <li><RichText text={item} /></li>
+      ))}
+    </ul>
+    <p class="mb-0"><RichText text={sourcesPage.tulsidasUttarakanda} /></p>
+  </section>
+
+  <section id="badge-guide" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="badges-heading">
+    <h2 id="badges-heading" class="mb-3">Five source labels used on this site</h2>
+    <p class="mb-4">
+      Where the source texts make an entry's origin certain, a small label shows whether it comes from Valmiki, later tradition, my own choice, a filled gap, or attributed commentary.
+    </p>
+    <ul class="list-none p-0 m-0 space-y-2.5">
+      <li class="flex flex-wrap items-center gap-3">
+        <BadgeList badges={['canon']} />
+        <span class="ui-text">Found in Valmiki's Ramayana (Critical Edition).</span>
+      </li>
+      <li class="flex flex-wrap items-center gap-3">
+        <BadgeList badges={['later']} />
+        <span class="ui-text">Accepted from later poets, Puranas, Upanishads, or devotional tradition.</span>
+      </li>
+      <li class="flex flex-wrap items-center gap-3">
+        <BadgeList badges={['design']} />
+        <span class="ui-text">My own choice, which may differ from every traditional source.</span>
+      </li>
+      <li class="flex flex-wrap items-center gap-3">
+        <BadgeList badges={['invented']} />
+        <span class="ui-text">A detail filling a silence in the texts, used only with explicit approval.</span>
+      </li>
+      <li class="flex flex-wrap items-center gap-3">
+        <BadgeList badges={['comment']} />
+        <span class="ui-text">Attributed explanation by a guru, acharya, commentator, or scholar, consistent with my view.</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="source-list" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="sources-heading">
+    <h2 id="sources-heading" class="mb-4">The 17 sources in order of use</h2>
+    <div class="space-y-3">
+      {data.sources.map((src) => (
+        <article id={src.id} class="p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h3 class="text-[var(--text-base)] font-semibold">
+              <span class="ui-text text-[var(--color-muted)] mr-2">{src.orderLabel}.</span>
+              {src.name}
+            </h3>
+            {src.badges.length > 0 && <BadgeList badges={src.badges} />}
+          </div>
+          <p class="mb-0 ui-text text-[var(--color-ink)]"><RichText text={src.use} /></p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section id="sources-not-used" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="not-used-heading">
+    <h2 id="not-used-heading" class="mb-3">Sources not used</h2>
+    <p class="mb-0"><RichText text={sourcesPage.notUsed} /></p>
+  </section>
+
+  <section id="commentary-used" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="com-used-heading">
+    <h2 id="com-used-heading" class="mb-3">Commentaries and scholars used (12)</h2>
+    <ul class="space-y-2 pl-5 mb-4">
+      {howThisIsTold.commentarySummary.map((line) => (
+        <li class="ui-text"><RichText text={line} /></li>
+      ))}
+    </ul>
+    <div class="space-y-3">
+      {usedCommentaries.map((c) => (
+        <article id={c.id} class="p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-bg)]">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+            <h3 class="font-semibold text-[var(--text-base)]">{c.commentatorOrWork}</h3>
+            <span class="badge badge--comment">Commentary</span>
+          </div>
+          <p class="ui-text text-[var(--color-muted)] mb-1"><strong>Scene or topic:</strong> {c.sceneOrTopic}</p>
+          <p class="mb-0"><RichText text={c.explanationOrConflict} /></p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section id="commentary-excluded" class="pt-7" aria-labelledby="com-excl-heading">
+    <h2 id="com-excl-heading" class="mb-3">Commentaries excluded for conflict (3)</h2>
+    <p class="mb-4">
+      Whenever an explanation conflicts with Sita's dignity, Rama's justice, or Ravana's plain motive, it is left out.
+    </p>
+    <div class="space-y-3">
+      {excludedCommentaries.map((c) => (
+        <article id={c.id} class="p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+          <h3 class="font-semibold text-[var(--text-base)] mb-1">{c.commentatorOrWork}</h3>
+          <p class="ui-text text-[var(--color-muted)] mb-1"><strong>Scene or topic:</strong> {c.sceneOrTopic}</p>
+          <p class="mb-0"><RichText text={c.explanationOrConflict} /></p>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

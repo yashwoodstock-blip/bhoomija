@@ -1,0 +1,1440 @@
+[
+  {
+    "id": "jr-01",
+    "number": 1,
+    "partId": "part-1",
+    "title": "Sita rises from the furrow",
+    "weight": "full",
+    "core": "C1",
+    "summary": "Preparing the ground for a sacrifice in Mithila, King Janaka discovers Sita emerging from the plough furrow, ayonija (not born of a womb).",
+    "detail": [
+      "Janaka cherishes her as his own daughter and resolves that she shall marry a husband of extraordinary valour (Valmiki, Bala Kanda 66).",
+      "Rigveda 4.57 (invoking the well-fruited furrow) and the Sita Upanishad (naming her primeval Prakriti and threefold Shakti) serve as attributed commentary on her name and nature. Sitamarhi in Bihar adds traditional local colour."
+    ],
+    "sourceRef": "Valmiki, Bala Kanda 66; Sita Upanishad; Rigveda 4.57",
+    "badges": ["canon", "comment"],
+    "commentaries": [
+      {
+        "id": "com-used-03",
+        "commentator": "Govindaraja",
+        "work": "Vedic Aditi reading",
+        "note": "Resonates with Sita's identity as Bhoomija and Prakriti."
+      },
+      {
+        "id": "com-used-06",
+        "commentator": "Hindu American Foundation and Indica Today essays",
+        "note": "Reads her dust-caked emergence as kinship with nourishing nature."
+      }
+    ],
+    "worldviewIds": ["wv-01"],
+    "loveIds": [],
+    "departureIds": ["dep-04"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-04"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-02",
+    "number": 2,
+    "partId": "part-1",
+    "title": "Mithila and Janaka's household",
+    "weight": "short",
+    "core": "none",
+    "summary": "Janaka and Sunayana raise Sita in a kingdom where power is held without inner attachment.",
+    "detail": [
+      "Janaka exemplifies the jivanmukta (free while living) of the Yoga Vasishtha tradition, which explains Sita's own ease in letting go of jewels and royal thrones. Sunayana's name comes from later tradition, and Nimi's churning is noted in one line."
+    ],
+    "sourceRef": "Later tradition; Yoga Vasishtha tradition",
+    "badges": ["later", "comment"],
+    "commentaries": [
+      {
+        "id": "com-used-10",
+        "commentator": "Chinmaya Mission",
+        "work": "Jivanmukti Viveka study (Yoga Vasishtha)",
+        "note": "Janaka holds kingship without attachment, shaping Sita's lightness toward possessions."
+      }
+    ],
+    "worldviewIds": ["wv-01"],
+    "loveIds": [],
+    "departureIds": ["dep-04", "dep-10"],
+    "storyIds": ["st-05"],
+    "characterIds": ["ch-04"],
+    "keyQuestionSlugs": ["the-family"]
+  },
+  {
+    "id": "jr-03",
+    "number": 3,
+    "partId": "part-1",
+    "title": "Childhood in a learned court and the childhood bow",
+    "weight": "full",
+    "core": "C1",
+    "summary": "Trained in arms and statecraft, young Sita lifts Shiva's great bow effortlessly while playing.",
+    "detail": [
+      "Her childhood in Mithila establishes her identity long before Rama arrives, so she is never framed as a prize.",
+      "The childhood bow episode comes from later devotional tradition and reveals both her strength and, within the lila, that she is Maa Lakshmi. This section also pairs with the Upanishadic story of Nachiketa and Yama."
+    ],
+    "sourceRef": "Later devotional tradition; Katha Upanishad",
+    "badges": ["later"],
+    "commentaries": [],
+    "worldviewIds": ["wv-01"],
+    "loveIds": [],
+    "departureIds": ["dep-04", "dep-41"],
+    "storyIds": ["st-01"],
+    "characterIds": ["ch-01", "ch-04"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-04",
+    "number": 4,
+    "partId": "part-1",
+    "title": "Sita and her sisters",
+    "weight": "short",
+    "core": "none",
+    "summary": "Sita shares a close bond with her sister Urmila and their cousins Mandavi and Shrutakirti.",
+    "detail": [
+      "Urmila is Sita's closest companion, alongside Mandavi and Shrutakirti in the same affectionate family circle. The churning of the ocean and Lakshmi's birth are noted in a brief mention."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": ["dep-10", "dep-11"],
+    "storyIds": ["st-06"],
+    "characterIds": ["ch-01", "ch-05"],
+    "keyQuestionSlugs": ["the-family"]
+  },
+  {
+    "id": "jr-05",
+    "number": 5,
+    "partId": "part-1",
+    "title": "Janaka's philosophical court",
+    "weight": "full",
+    "core": "C1",
+    "summary": "Sita matures inside Janaka's debating assembly, where Gargi's challenge to Yajnavalkya is remembered and Sita's forest destiny is foretold.",
+    "detail": [
+      "The court's spirit of open inquiry is echoed through the Brihadaranyaka Upanishad story of Gargi challenging the sage Yajnavalkya.",
+      "Learned brahmins and a female mendicant before Sita's mother foretell that Sita will live in a forest, foreshadowing the choice she later defends before Rama."
+    ],
+    "sourceRef": "Brihadaranyaka Upanishad; Valmiki, Ayodhya Kanda 29",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "worldviewIds": ["wv-14"],
+    "loveIds": [],
+    "departureIds": ["dep-04"],
+    "storyIds": ["st-02"],
+    "characterIds": ["ch-01", "ch-04"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-06",
+    "number": 6,
+    "partId": "part-1",
+    "title": "Her worldview and everyday compassion",
+    "weight": "full",
+    "core": "C1",
+    "summary": "Sita's intellect, truthfulness, and fierce, protective compassion show in ordinary daily acts.",
+    "detail": [
+      "Her everyday integrity resonates with the Chandogya Upanishad teachings of Satyakama Jabala and Indra and Virochana, grounding her character before the arrival of Vishwamitra and Rama."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": [],
+    "storyIds": ["st-03", "st-04"],
+    "characterIds": ["ch-01"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-07",
+    "number": 7,
+    "partId": "part-2",
+    "title": "Vishwamitra, Rama, and Lakshmana arrive",
+    "weight": "jump",
+    "core": "none",
+    "summary": "The sage Vishwamitra escorts Rama and Lakshmana toward Mithila, with brief mentions of Ahilya and the descent of the Ganga.",
+    "detail": [
+      "Marks the passage from Sita's childhood world to the arrival of Rama and Lakshmana in Mithila. Ahilya (by reference only, with nothing sexual) and the Ganga's descent appear as one-line notes."
+    ],
+    "sourceRef": "Valmiki, Bala Kanda",
+    "badges": ["canon"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": [],
+    "storyIds": ["st-07", "st-08"],
+    "characterIds": ["ch-03", "ch-06", "ch-09"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-08",
+    "number": 8,
+    "partId": "part-2",
+    "title": "The bow trial and Parashurama",
+    "weight": "short",
+    "core": "both",
+    "summary": "Following Valmiki, Rama lifts and breaks Shiva's bow under Janaka's condition, then calms Parashurama in Janaka's hall.",
+    "detail": [
+      "Janaka sets the condition of the bow because Sita was not born of a womb and merited a husband of extraordinary valour (Bala Kanda 66). There is no crowd of failed kings, no despair from Janaka, no garland, and no first-sight scene, so Sita is never framed as a prize.",
+      "Following Tulsidas, Parashurama arrives in anger inside Janaka's hall. Lakshmana answers, Rama calms him, Parashurama recognises Rama as Vishnu and departs, and Sita watches anxiously."
+    ],
+    "sourceRef": "Valmiki, Bala Kanda 66; Tulsidas",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "worldviewIds": ["wv-01"],
+    "loveIds": [],
+    "departureIds": ["dep-03", "dep-20", "dep-41"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-04", "ch-06", "ch-09"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-09",
+    "number": 9,
+    "partId": "part-2",
+    "title": "Word sent to Ayodhya",
+    "weight": "short",
+    "core": "none",
+    "summary": "Messengers travel to Ayodhya, King Dasharatha arrives, the royal lineages are recited, and the elders arrange four weddings.",
+    "detail": [
+      "As in Valmiki, Rama refuses to accept Sita's hand until Dasharatha has been invited and gives his blessing, grounding their marriage in family consent."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": ["lr-01"],
+    "departureIds": ["dep-03"],
+    "storyIds": [],
+    "characterIds": ["ch-04", "ch-08"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-10",
+    "number": 10,
+    "partId": "part-2",
+    "title": "The wedding rites",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Janaka places Sita's hand in Rama's, and walking around the sacred fire they see each other for the first time reflected in the jewelled pillars.",
+    "detail": [
+      "Janaka proclaims Sita as Rama's partner in dharma who will follow him like a shadow (Valmiki, Bala Kanda 73.26 to 27).",
+      "During the walk around the sacred fire, their images shine together in the jewelled pillars, and Rama places sindoor on her parting (Tulsidas, Bala Kanda about verse 325). All four weddings proceed as sacred ritual."
+    ],
+    "sourceRef": "Valmiki, Bala Kanda 73.26 to 27; Tulsidas, Bala Kanda about verse 325",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "echoNote": "Janaka's shadow image returns when Sita insists on following Rama to the forest (item 19).",
+    "worldviewIds": [],
+    "loveIds": ["lr-01", "lr-02"],
+    "departureIds": ["dep-03"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-04", "ch-05"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-11",
+    "number": 11,
+    "partId": "part-2",
+    "title": "The sisters' farewell and journey to Ayodhya",
+    "weight": "short",
+    "core": "C2",
+    "summary": "Sita bids farewell to Mithila as the newlyweds travel to Ayodhya, where their divine identity as Vishnu and Lakshmi is gently named.",
+    "detail": [
+      "Marks one of the key moments where the divine lila is explicitly named alongside human tenderness."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": ["lr-03"],
+    "departureIds": ["dep-12"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-05"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-12",
+    "number": 12,
+    "partId": "part-3",
+    "title": "Arrival in Ayodhya and the three queens",
+    "weight": "short",
+    "core": "none",
+    "summary": "Kausalya, Sumitra, Kaikeyi, and the queens come forward together in joy to welcome all four brides into an open household.",
+    "detail": [
+      "Streets are sprinkled and strewn with blossoms while citizens bring camphor, incense, vermilion, and flowers. The couples worship in the palace sanctuaries and honour every elder (Bala Kanda 77.10 to 14)."
+    ],
+    "sourceRef": "Valmiki, Bala Kanda 77.10 to 14",
+    "badges": ["canon"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": ["dep-11"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-05", "ch-08"],
+    "keyQuestionSlugs": ["the-family"]
+  },
+  {
+    "id": "jr-13",
+    "number": 13,
+    "partId": "part-3",
+    "title": "The Ayodhya household",
+    "weight": "short",
+    "core": "none",
+    "summary": "Sita, her sisters, Lakshmana, Bharata, and Shatrughna share warm, unsegregated family life.",
+    "detail": [
+      "Local Ayodhya colour notes Kanak Bhawan as Kaikeyi's wedding gift to Sita, illustrating the warmth within the palace before the break."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": ["dep-11"],
+    "storyIds": [],
+    "characterIds": ["ch-05", "ch-06", "ch-07", "ch-08"],
+    "keyQuestionSlugs": ["the-family"]
+  },
+  {
+    "id": "jr-14",
+    "number": 14,
+    "partId": "part-3",
+    "title": "The Ayodhya seasons: growing devotion",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Over many seasons (with no year count stated), Rama's devotion to Sita deepens through her inner virtues and beauty.",
+    "detail": [
+      "Part 1 of the Ayodhya seasons drawn from Valmiki (Bala Kanda 77.25 to 29). No invented scenes are added; instead, the quiet depth of their early marriage is explored."
+    ],
+    "sourceRef": "Valmiki, Bala Kanda 77.25 to 29",
+    "badges": ["canon"],
+    "commentaries": [
+      {
+        "id": "com-used-07",
+        "commentator": "Bhanumathi Narasimhan",
+        "work": "Sita",
+        "note": "Wherever Sita lived there was inner abundance; she reflected his light and he her love."
+      }
+    ],
+    "worldviewIds": [],
+    "loveIds": ["lr-03"],
+    "departureIds": ["dep-02"],
+    "storyIds": ["st-04"],
+    "characterIds": ["ch-01", "ch-03"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-15",
+    "number": 15,
+    "partId": "part-3",
+    "title": "The Ayodhya seasons: heart known to heart",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Their mutual affection doubles until heart is made known to heart, even what lies hidden.",
+    "detail": [
+      "Part 2 of the Ayodhya seasons: this quiet intimacy explains how Sita later reads Rama's face immediately, pays Kevat without a word, and shares a silent glance over the coronation necklace."
+    ],
+    "sourceRef": "Valmiki, Bala Kanda 77.27 to 28",
+    "badges": ["canon"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": ["lr-03"],
+    "departureIds": ["dep-37"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-16",
+    "number": 16,
+    "partId": "part-3",
+    "title": "The Ayodhya seasons: Vishnu shining beside Shri",
+    "weight": "full",
+    "core": "C2",
+    "summary": "After grounding their human bond, Valmiki compares Sita to Shri and the couple to Vishnu beside Lakshmi.",
+    "detail": [
+      "Part 3 of the Ayodhya seasons: a key moment where divine identity shines naturally through their married life."
+    ],
+    "sourceRef": "Valmiki, Bala Kanda 77.28 to 29",
+    "badges": ["canon"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": ["lr-03"],
+    "departureIds": ["dep-12"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-17",
+    "number": 17,
+    "partId": "part-3",
+    "title": "The coronation-eve fast and the morning threshold",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Rama and Sita worship Narayana together, sleep on kusha grass in the shrine, and part at the threshold with Sita's protective blessing.",
+    "detail": [
+      "On the eve of the coronation they keep the fast side by side (Ayodhya 4 and 6). In the morning Sita blesses Rama at the door and asks the directional guardians to protect him (Ayodhya 16)."
+    ],
+    "sourceRef": "Valmiki, Ayodhya Kanda 4, 6, and 16",
+    "badges": ["canon"],
+    "commentaries": [],
+    "echoNote": "The kusha-grass bed of this night echoes later on the forest nights and at Bharata's discovery (item 24).",
+    "worldviewIds": [],
+    "loveIds": ["lr-04", "lr-05"],
+    "departureIds": ["dep-31"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-18",
+    "number": 18,
+    "partId": "part-3",
+    "title": "Manthara and Kaikeyi's boon",
+    "weight": "short",
+    "core": "none",
+    "summary": "Following Tulsidas, the devas turn Manthara's mind so Kaikeyi acts as a vessel of the divine plan, carrying no moral stain.",
+    "detail": [
+      "The exile boons create the one real break in Ayodhya's family harmony, yet Kaikeyi is never treated as a villain."
+    ],
+    "sourceRef": "Tulsidas, Ramcharitmanas",
+    "badges": ["later"],
+    "commentaries": [],
+    "echoNote": "Kaikeyi's palace is the site of the family's one break, and becomes the first palace Rama visits on his return (item 57).",
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": ["dep-13"],
+    "storyIds": [],
+    "characterIds": ["ch-08"],
+    "keyQuestionSlugs": ["kaikeyi"]
+  },
+  {
+    "id": "jr-19",
+    "number": 19,
+    "partId": "part-3",
+    "title": "Sita chooses the forest over the throne",
+    "weight": "full",
+    "core": "both",
+    "summary": "Reading Rama's pale face, Sita argues from dharma to join him, refuses Vasishtha's offer of the Ayodhya throne, and keeps the bark garment.",
+    "detail": [
+      "She presents her philosophy of shared partnership (Ayodhya 27 and 29), tells Kausalya she cannot leave Rama any more than moonlight leaves the moon (Ayodhya 39), and declines Vasishtha's offer to rule Kosala (Ayodhya 37).",
+      "Rama fastens the bark garment gently over her silk dress. Sumitra gives Lakshmana his charter to look on Sita as his mother (Ayodhya 40)."
+    ],
+    "sourceRef": "Valmiki, Ayodhya Kanda 26 to 30, 32, 37, 39, 40; Tulsidas; Kamban 509, 512",
+    "badges": ["canon", "later", "comment"],
+    "commentaries": [
+      {
+        "id": "com-used-05",
+        "commentator": "Ami Ganatra",
+        "work": "Ramayana Unravelled",
+        "note": "Highlights Sita's intellect and independent decision-making."
+      },
+      {
+        "id": "com-used-11",
+        "commentator": "Kamban",
+        "work": "Nagar Neengu Padalam 509",
+        "note": "Lakshmi leaves her couch on Adi Sesha to remain beside Vishnu."
+      }
+    ],
+    "echoNote": "Janaka's shadow promise returns here, and Rama fastening the bark garment joins the tokens of care.",
+    "worldviewIds": ["wv-02", "wv-14", "wv-25"],
+    "loveIds": ["lr-06", "lr-07", "lr-08"],
+    "departureIds": ["dep-34", "dep-35", "dep-45"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-06", "ch-08", "ch-09"],
+    "keyQuestionSlugs": ["kaikeyi", "sita-and-lakshmana"]
+  },
+  {
+    "id": "jr-20",
+    "number": 20,
+    "partId": "part-4",
+    "title": "Leaving Ayodhya: the road and the village women",
+    "weight": "full",
+    "core": "both",
+    "summary": "Along the first forest path, Rama pulls thorns from Sita's feet, Sita worries for both brothers, and she answers village women with a shy glance.",
+    "detail": [
+      "Combines Tulsidas's Kavitavali on physical endurance and care with Tulsidas's Ayodhya Kanda meeting with the village women."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": ["wv-03"],
+    "loveIds": ["lr-09", "lr-10"],
+    "departureIds": ["dep-30", "dep-31"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-06"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-21",
+    "number": 21,
+    "partId": "part-4",
+    "title": "The first nights, the Ganga, and the Yamuna",
+    "weight": "short",
+    "core": "C2",
+    "summary": "They rest on beds of leaves and grass, cross the Ganga with Sita's ring for Kevat, and walk toward Chitrakoot under Rama's protection.",
+    "detail": [
+      "Guha's welcome and Kevat's feet-washing stay brief, while Sita's prayers to the Ganga and Yamuna (with vows of fruit juice and fruit), the ring to Kevat, the protective walking order, and Rama's care at Bharadwaja's hermitage are told fully."
+    ],
+    "sourceRef": "Valmiki, Ayodhya Kanda 46, 50 to 56; Tulsidas",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "echoNote": "The beds of grass and leaves echo the coronation-eve fast on kusha grass.",
+    "worldviewIds": [],
+    "loveIds": ["lr-11", "lr-12", "lr-13"],
+    "departureIds": ["dep-31", "dep-39"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-06", "ch-11"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-22",
+    "number": 22,
+    "partId": "part-4",
+    "title": "Chitrakoot: the mountain, the Mandakini, and the rock",
+    "weight": "full",
+    "core": "C2",
+    "summary": "On Chitrakoot hill beside the Mandakini river, Rama shows Sita lovers' places and serves her fruit on a flat rock, happier than in Ayodhya.",
+    "detail": [
+      "Part 1 of the Chitrakoot chapters (Valmiki, Ayodhya Kanda 94 to 96). Rama tells Sita to view the hill as Ayodhya and the river as the Sarayu, and all food is fruit."
+    ],
+    "sourceRef": "Valmiki, Ayodhya Kanda 94 to 96",
+    "badges": ["canon"],
+    "commentaries": [
+      {
+        "id": "com-used-07",
+        "commentator": "Bhanumathi Narasimhan",
+        "work": "Sita",
+        "note": "Wherever Sita lived there was inner abundance."
+      }
+    ],
+    "worldviewIds": [],
+    "loveIds": ["lr-15"],
+    "departureIds": ["dep-29", "dep-39"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-23",
+    "number": 23,
+    "partId": "part-4",
+    "title": "Chitrakoot: the flower ornaments and the crow",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Rama decks Sita with wild-flower ornaments he weaves himself, and later spares the crow Jayanta after it strikes Sita's foot while he rests in her lap.",
+    "detail": [
+      "Part 2 of the Chitrakoot chapters: the flower ornaments come from Tulsidas (with Chitrakoot local colour), and the crow incident becomes a quiet private memory Sita later recalls in Lanka."
+    ],
+    "sourceRef": "Tulsidas, Aranya Kanda; Valmiki, Sundara Kanda 38",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "echoNote": "The crow becomes one of Sita's private tokens of recognition in Lanka (item 47).",
+    "worldviewIds": [],
+    "loveIds": ["lr-16", "lr-17"],
+    "departureIds": ["dep-21", "dep-30", "dep-38"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-24",
+    "number": 24,
+    "partId": "part-4",
+    "title": "Bharata's visit and Janaka and Sunayana's visit",
+    "weight": "short",
+    "core": "none",
+    "summary": "Bharata finds Sita's silk threads on crushed kusha grass, brings word of Dasharatha's death, and Janaka and Sunayana meet Sita in forest dress.",
+    "detail": [
+      "Includes Sumantra's report to Kausalya, Rama and Sita mourning Dasharatha, Rama making Bharata swear by himself and Sita not to blame Kaikeyi, and Janaka praising Sita for sanctifying both lineages."
+    ],
+    "sourceRef": "Valmiki, Ayodhya Kanda 60, 88, 102 to 103, 112; Tulsidas, Ayodhya Dohas 280 to 288",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "echoNote": "Bharata's discovery of silk threads on kusha grass answers the coronation-eve fast (item 17).",
+    "worldviewIds": [],
+    "loveIds": ["lr-14", "lr-18"],
+    "departureIds": [],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-04", "ch-07", "ch-08"],
+    "keyQuestionSlugs": ["kaikeyi"]
+  },
+  {
+    "id": "jr-25",
+    "number": 25,
+    "partId": "part-4",
+    "title": "Atri and Anasuya",
+    "weight": "full",
+    "core": "C1",
+    "summary": "At Atri's ashram, Anasuya adorns Sita with gifts and listens as Sita tells the story of her earth-born birth and arranged marriage.",
+    "detail": [
+      "Sita narrates how Janaka lifted her dust-caked from the furrow, how a sky-voice confirmed her, and how Rama waited for Dasharatha's invitation before taking her hand (Ayodhya Kanda 118 to 119). Anasuya's teaching on wifely obedience is omitted."
+    ],
+    "sourceRef": "Valmiki, Ayodhya Kanda 118 to 119",
+    "badges": ["canon"],
+    "commentaries": [],
+    "worldviewIds": ["wv-04"],
+    "loveIds": ["lr-19"],
+    "departureIds": ["dep-22", "dep-43"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-06", "ch-10"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-26",
+    "number": 26,
+    "partId": "part-4",
+    "title": "Sharabhanga, Sutikshna, and the Dandaka sages (including the weapons conversation)",
+    "weight": "short",
+    "core": "none",
+    "summary": "Moving deeper into the Dandaka forest, they meet Sharabhanga and Sutikshna, hear the sages' plea for protection, and keep the weapons conversation.",
+    "detail": [
+      "The sages' request for protection stays concise to keep focus on Sita and Rama, while retaining the Dandaka conversation on carrying weapons rather than cutting it."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": ["dep-22"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-06", "ch-10"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-27",
+    "number": 27,
+    "partId": "part-4",
+    "title": "The years between the ashrams",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Across the roving hermitage years, Rama and Sita bathe, worship at dawn, and share quiet daily companionship.",
+    "detail": [
+      "Draws on the sourced moments from Valmiki Aranya Kanda 8, 11, 13, 14, and 16 without adding clashing lines."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": ["lr-20"],
+    "departureIds": [],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-06", "ch-10", "ch-12"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-28",
+    "number": 28,
+    "partId": "part-4",
+    "title": "Agastya's gifts of divine weapons and sending Rama to Panchavati",
+    "weight": "short",
+    "core": "none",
+    "summary": "The sage Agastya praises Sita, presents Rama with divine weapons, and directs them to settle at Panchavati.",
+    "detail": [
+      "Marks the transition from the roving ashram years to their settled forest home at Panchavati beside the Godavari."
+    ],
+    "sourceRef": "Valmiki, Aranya Kanda 13",
+    "badges": ["canon"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": [],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-10"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-29",
+    "number": 29,
+    "partId": "part-4",
+    "title": "Panchavati: seasons by the Godavari",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Lakshmana selects the Panchavati site to Sita's liking, and they share peaceful seasons beside the Godavari with aged Jatayu as friend and guardian.",
+    "detail": [
+      "Highlights daily joy, Sita carrying the dawn pitcher by the river, and warm, affectionate moments between Sita and Lakshmana."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": ["lr-21"],
+    "departureIds": ["dep-11"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-06", "ch-12"],
+    "keyQuestionSlugs": ["sita-and-lakshmana"]
+  },
+  {
+    "id": "jr-30",
+    "number": 30,
+    "partId": "part-4",
+    "title": "The swap at Panchavati",
+    "weight": "full",
+    "core": "both",
+    "summary": "Before Shurpanakha arrives, Rama shares his secret plan with Sita, and she enters Agni (fire) leaving behind the Chhaya Sita.",
+    "detail": [
+      "This is the only moment before the fire ordeal where the real Sita is shown. In my view, the Chhaya Sita carries Sita's full memory and lila awareness, and thinks of herself as Sita. Lakshmana does not know."
+    ],
+    "sourceRef": "Tulsidas, Aranya Kanda about Doha 23 to 24; Adhyatma Ramayana; Author's choice",
+    "badges": ["later", "design"],
+    "commentaries": [],
+    "worldviewIds": ["wv-12"],
+    "loveIds": ["lr-21"],
+    "departureIds": ["dep-07", "dep-08"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-02", "ch-03", "ch-15"],
+    "keyQuestionSlugs": ["chhaya-sita"]
+  },
+  {
+    "id": "jr-31",
+    "number": 31,
+    "partId": "part-4",
+    "title": "Shurpanakha and Khara",
+    "weight": "short",
+    "core": "none",
+    "summary": "Rama answers Shurpanakha plainly that he is married, defeats Khara's army, and receives Sita's joyful embrace.",
+    "detail": [
+      "Follows Tulsidas briefly with no detail of Shurpanakha's wound; she does not rush at Sita. Afterwards, emerging from the mountain cave, Sita rejoices and embraces Rama (Aranya Kanda 30.40 to 41). From here onward the narrative refers simply to \"Sita\"."
+    ],
+    "sourceRef": "Tulsidas; Valmiki, Aranya Kanda 17, 24, and 30",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": ["lr-21"],
+    "departureIds": ["dep-24"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-06", "ch-12"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-32",
+    "number": 32,
+    "partId": "part-4",
+    "title": "Sita sees through the golden deer",
+    "weight": "full",
+    "core": "C1",
+    "summary": "Sita knows no such golden deer ever existed, suspects it, and warns both Rama and Lakshmana.",
+    "detail": [
+      "In my view, Sita does not ask for the deer. Rama still goes after it because this turn is part of the lila, telling Lakshmana to guard her."
+    ],
+    "sourceRef": "Author's choice (supported by Valmiki Aranya 43.29 variant study)",
+    "badges": ["design", "comment"],
+    "commentaries": [
+      {
+        "id": "com-used-02",
+        "commentator": "Textual-variant study",
+        "work": "Valmiki, Aranya Kanda 43.29",
+        "note": "Confirms the line about \"childlike womanly astonishment\" is a regional variant, not Valmiki's text."
+      }
+    ],
+    "worldviewIds": ["wv-05"],
+    "loveIds": [],
+    "departureIds": ["dep-16"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-06", "ch-12"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-33",
+    "number": 33,
+    "partId": "part-4",
+    "title": "Maricha's cry, one spoken line, and the Lakshmana Rekha",
+    "weight": "full",
+    "core": "both",
+    "summary": "Even knowing the deer was false, Maricha's mimicked cry frightens Sita for Rama's life; she tells Lakshmana only to go after him, and he draws the protective line.",
+    "detail": [
+      "Sita's love overrides her judgment. Her harsh words are limited to the single point that Lakshmana must go after Rama. Lakshmana addresses her respectfully as \"Vaidehi\" and \"Devi\" with joined palms, draws the Lakshmana Rekha, and bears no blame."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": ["wv-06", "wv-07"],
+    "loveIds": [],
+    "departureIds": ["dep-17", "dep-18", "dep-19", "dep-45"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-06", "ch-12"],
+    "keyQuestionSlugs": ["lakshmana-rekha", "sita-and-lakshmana"]
+  },
+  {
+    "id": "jr-34",
+    "number": 34,
+    "partId": "part-4",
+    "title": "Sita's rebuke of Ravana and the lifted hut",
+    "weight": "full",
+    "core": "C1",
+    "summary": "Stepping out in compassion to offer alms, Sita rebukes Ravana fearlessly, is carried inside the lifted hut without being touched, and drops her ornaments.",
+    "detail": [
+      "Sita welcomes the disguised guest by duty, questions his name and purpose (Aranya 47.24), and answers his boast with six vivid contrasts between Rama and him (47.33 to 49). No blame falls on her for stepping out to give alms.",
+      "Protected by Brahma's curse and a cosmic shield of chastity, Ravana cannot touch her and lifts the hut with the earth beneath it (Kamban and Adhyatma Ramayana). The abduction is only hinted. Inside the lifted hut she calls the forest, the Godavari, and deities to witness, asks aged Jatayu only to inform Rama (49), indicts Ravana as a coward doomed by Time's noose (53), and drops her bundled ornaments among five vanaras (54). Throughout Lanka onward, the telling calls her only \"Sita\"."
+    ],
+    "sourceRef": "Valmiki, Aranya Kanda 47, 49, 53, 54; Kamban; Adhyatma Ramayana",
+    "badges": ["canon", "later", "comment"],
+    "commentaries": [
+      {
+        "id": "com-used-05",
+        "commentator": "Ami Ganatra",
+        "work": "Ramayana Unravelled",
+        "note": "Affirms Sita's fearless intelligence and Ravana's plain nature."
+      }
+    ],
+    "worldviewIds": ["wv-07", "wv-15", "wv-16", "wv-26"],
+    "loveIds": [],
+    "departureIds": ["dep-05", "dep-06", "dep-42"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-12", "ch-13"],
+    "keyQuestionSlugs": ["ravana-shield-abduction", "lakshmana-rekha"]
+  },
+  {
+    "id": "jr-35",
+    "number": 35,
+    "partId": "part-5",
+    "title": "Rama's grief: the empty hut",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Returning to scatterings of leaves, Rama first imagines Sita is hiding to tease him, because play and laughter filled their days together.",
+    "detail": [
+      "Part 1 of Rama's grief (Aranya Kanda 58 and 60 to 62). His grief is narrated completely as real human sorrow, while noting at key points that he feels it within the lila."
+    ],
+    "sourceRef": "Valmiki, Aranya Kanda 58, 60 to 62",
+    "badges": ["canon"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": ["lr-22", "lr-23"],
+    "departureIds": ["dep-12", "dep-28"],
+    "storyIds": [],
+    "characterIds": ["ch-03", "ch-06"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-36",
+    "number": 36,
+    "partId": "part-5",
+    "title": "Rama's grief: questioning trees, birds, and bees",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Wandering from tree to tree, Rama asks the forest creatures where Sita is and calls out \"Beloved, why don't you appear?\"",
+    "detail": [
+      "Part 2 of Rama's grief, combining Tulsidas's laments with Valmiki's addresses to the bilva and woodland trees."
+    ],
+    "sourceRef": "Tulsidas, Aranya about verses 30 and 37; Valmiki",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": ["lr-22", "lr-23"],
+    "departureIds": ["dep-28"],
+    "storyIds": [],
+    "characterIds": ["ch-03"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-37",
+    "number": 37,
+    "partId": "part-5",
+    "title": "Rama's grief: the Pampa shore and spring lament",
+    "weight": "full",
+    "core": "C2",
+    "summary": "At Lake Pampa in spring, thunder and dancing peacocks sharpen Rama's longing and love in Sita's absence.",
+    "detail": [
+      "Part 3 of Rama's grief (Valmiki, Kishkindha Kanda 1; Tulsidas, Kishkindha about verse 14). Romantic longing is told warmly and reverently."
+    ],
+    "sourceRef": "Valmiki, Kishkindha Kanda 1; Tulsidas, Kishkindha about verse 14",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "echoNote": "Lake Pampa returns when Rama points it out to Sita from the Pushpaka chariot (item 56).",
+    "worldviewIds": [],
+    "loveIds": ["lr-22", "lr-23"],
+    "departureIds": ["dep-28"],
+    "storyIds": [],
+    "characterIds": ["ch-03"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-38",
+    "number": 38,
+    "partId": "part-5",
+    "title": "Rama's grief: clasping the dropped jewels",
+    "weight": "full",
+    "core": "C2",
+    "summary": "When Sugriva shows him Sita's bundled ornaments, Rama presses them straight to his heart.",
+    "detail": [
+      "Part 4 of Rama's grief, following Tulsidas. The anklet verse questioning Lakshmana is omitted."
+    ],
+    "sourceRef": "Tulsidas",
+    "badges": ["later"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": ["lr-24"],
+    "departureIds": ["dep-23"],
+    "storyIds": [],
+    "characterIds": ["ch-03", "ch-06", "ch-15"],
+    "keyQuestionSlugs": ["sita-and-lakshmana"]
+  },
+  {
+    "id": "jr-39",
+    "number": 39,
+    "partId": "part-5",
+    "title": "Jatayu's last words",
+    "weight": "short",
+    "core": "none",
+    "summary": "Dying, Jatayu reports Ravana's name and direction, and Rama performs his funeral rites as a son, with brief mentions of Kabandha and Shabari.",
+    "detail": [
+      "Follows Valmiki closely while keeping Kabandha and Shabari to two lines each."
+    ],
+    "sourceRef": "Valmiki, Aranya Kanda",
+    "badges": ["canon"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": ["dep-25"],
+    "storyIds": [],
+    "characterIds": ["ch-03", "ch-12"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-40",
+    "number": 40,
+    "partId": "part-5",
+    "title": "Sugriva and Vali",
+    "weight": "short",
+    "core": "none",
+    "summary": "Rama allies with Sugriva and ends Vali's rule briefly, keeping Vali's dharma exchange (Valmiki) and his final devotion (Tulsidas).",
+    "detail": [
+      "Vali recognises Rama as Vishnu and refuses restored life (Tulsidas), quietly reinforcing Rama's divinity without slowing the emotional core."
+    ],
+    "sourceRef": "Valmiki; Tulsidas",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": ["dep-33"],
+    "storyIds": [],
+    "characterIds": ["ch-03", "ch-15"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-41",
+    "number": 41,
+    "partId": "part-5",
+    "title": "Hanuman's search and Ravana's palace",
+    "weight": "jump",
+    "core": "none",
+    "summary": "Hanuman crosses the ocean and searches Lanka; Ravana's brutality stays brief without dwelling on his palace splendour.",
+    "detail": [
+      "A compact bridge carrying Hanuman from Kishkindha straight to the Ashoka grove where Sita stands firm."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": [],
+    "storyIds": [],
+    "characterIds": ["ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-42",
+    "number": 42,
+    "partId": "part-5",
+    "title": "Sita in Lanka: her first stand and the blade of grass",
+    "weight": "full",
+    "core": "C1",
+    "summary": "Walking through Ravana's palace in scorn, Sita sets a single blade of grass between them as her boundary and answers with \"Such is Rama\".",
+    "detail": [
+      "Part 1 of the Lanka chapters (Valmiki, Aranya Kanda 55 to 56). She is called solely \"Sita\" here, and never despairs or wavers."
+    ],
+    "sourceRef": "Valmiki, Aranya Kanda 55 to 56",
+    "badges": ["canon"],
+    "commentaries": [
+      {
+        "id": "com-used-04",
+        "commentator": "Sally Sutherland Goldman",
+        "work": "\"The Voice of Sita in Valmiki's Sundarakanda\"",
+        "note": "Shows Sita's commanding voice and independent moral judgment."
+      }
+    ],
+    "worldviewIds": ["wv-08", "wv-27"],
+    "loveIds": [],
+    "departureIds": ["dep-08", "dep-09"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-43",
+    "number": 43,
+    "partId": "part-5",
+    "title": "Sita in Lanka: Sandhya worship and restrained radiance",
+    "weight": "full",
+    "core": "C1",
+    "summary": "Sita keeps her evening Sandhya worship, restrains her power to burn Ravana, and compares Ravana before Rama to a firefly before the sun.",
+    "detail": [
+      "Part 2 of the Lanka chapters (Sundara Kanda 14.49 and 22; Tulsidas). Dhanyamalini draws Ravana away, warning that desire for an unwilling woman brings only pain."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 14.49 and 22; Tulsidas",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "worldviewIds": ["wv-18", "wv-28"],
+    "loveIds": [],
+    "departureIds": [],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-13", "ch-14"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-44",
+    "number": 44,
+    "partId": "part-5",
+    "title": "Sita in Lanka: discourse on kingship and refuge for the guards",
+    "weight": "full",
+    "core": "C1",
+    "summary": "Across the blade of grass Sita teaches Ravana statecraft, stands among eleven women of legend, and pledges protection to her guards.",
+    "detail": [
+      "Part 3 of the Lanka chapters (Sundara Kanda 21, 24.7 to 12, and 27.54). Pillai Lokacharya reads her endurance here as spontaneous mediation and grace."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 21, 24.7 to 12, and 27.54",
+    "badges": ["canon", "comment"],
+    "commentaries": [
+      {
+        "id": "com-used-09",
+        "commentator": "Pillai Lokacharya",
+        "work": "Sri Vachana Bhushanam (aphorisms 5 to 22)",
+        "note": "Celebrates \"the greatness of Sita, the Captive\" as spontaneous mediation."
+      }
+    ],
+    "worldviewIds": ["wv-17", "wv-19", "wv-29"],
+    "loveIds": [],
+    "departureIds": [],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-45",
+    "number": 45,
+    "partId": "part-5",
+    "title": "Sita in Lanka: Trijata, memories, and testimony",
+    "weight": "full",
+    "core": "both",
+    "summary": "With her friend Trijata, Sita recalls Rama's kindness, refuses depression, and testifies to Brahma's curse that prevented Ravana from touching her.",
+    "detail": [
+      "Part 4 of the Lanka chapters (Kamban, Kakshi Padalam 5083 to 5103 and 5225, and Choodamani Padalam 5362 to 5369). She remembers Rama's calm, his embrace of Guha, her wedding, and the crow."
+    ],
+    "sourceRef": "Kamban, Kakshi Padalam and Choodamani Padalam",
+    "badges": ["later"],
+    "commentaries": [],
+    "worldviewIds": ["wv-08", "wv-30", "wv-31"],
+    "loveIds": [],
+    "departureIds": ["dep-06", "dep-09"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": ["ravana-shield-abduction"]
+  },
+  {
+    "id": "jr-46",
+    "number": 46,
+    "partId": "part-5",
+    "title": "Sita in Lanka: Sarama's friendship and council intelligence",
+    "weight": "full",
+    "core": "C1",
+    "summary": "Sita's friend Sarama exposes Ravana's severed-head illusion, foretells freedom, and brings intelligence from Ravana's council at Sita's request.",
+    "detail": [
+      "Part 5 of the Lanka chapters (Valmiki, Yuddha Kanda 33 to 34). Sita's lament at the illusion of Rama's severed head is left out."
+    ],
+    "sourceRef": "Valmiki, Yuddha Kanda 33 to 34",
+    "badges": ["canon"],
+    "commentaries": [],
+    "worldviewIds": ["wv-32"],
+    "loveIds": [],
+    "departureIds": [],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-14"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-47",
+    "number": 47,
+    "partId": "part-5",
+    "title": "Hanuman meets Sita",
+    "weight": "full",
+    "core": "both",
+    "summary": "Sita tests Hanuman carefully, cools Rama's ring against her heart, asks about statecraft and the ocean crossing, and sends her crest jewel.",
+    "detail": [
+      "She weighs dream, delusion, and mirage (Sundara 34), asks about Rama's steadiness and effort (36), and raises the sea crossing (39). She sends the tokens of the crow, crest jewel, and cheek tilaka, blesses Hanuman (Tulsidas), and sends greetings to all three mothers-in-law including Kaikeyi (Kamban). Hanuman's offer to carry her back is omitted."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 34, 36 to 40; Tulsidas; Kamban, Choodamani Padalam",
+    "badges": ["canon", "later", "comment"],
+    "commentaries": [
+      {
+        "id": "com-used-01",
+        "commentator": "Govindaraja",
+        "work": "Ramayana Bhushana",
+        "note": "Rama sighs at every lovely blossom or fruit in nature (Sundara 36.45)."
+      },
+      {
+        "id": "com-used-04",
+        "commentator": "Sally Sutherland Goldman",
+        "work": "\"The Voice of Sita in Valmiki's Sundarakanda\"",
+        "note": "Highlights Sita's self-examination and strategic questioning."
+      }
+    ],
+    "echoNote": "The ring, crow, crest jewel, and tilaka all return here as tokens of care and recognition.",
+    "worldviewIds": ["wv-09", "wv-20", "wv-21"],
+    "loveIds": ["lr-17", "lr-25", "lr-26", "lr-27"],
+    "departureIds": ["dep-21", "dep-22", "dep-30", "dep-38", "dep-44"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-08", "ch-13"],
+    "keyQuestionSlugs": ["kaikeyi"]
+  },
+  {
+    "id": "jr-48",
+    "number": 48,
+    "partId": "part-5",
+    "title": "Sita's prayer to Agni",
+    "weight": "short",
+    "core": "C1",
+    "summary": "When Hanuman's tail is set ablaze, Sita speaks a fourfold act of truth to Agni, and the fire stays cool to Hanuman.",
+    "detail": [
+      "Recorded in Sundara Kanda 53.28 to 38, where Hanuman cites Sita's boundless compassion first among the causes. Nothing is added about the real Sita staying in Agni."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 53",
+    "badges": ["canon"],
+    "commentaries": [],
+    "worldviewIds": ["wv-10", "wv-22"],
+    "loveIds": [],
+    "departureIds": ["dep-32"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-13", "ch-15"],
+    "keyQuestionSlugs": ["chhaya-sita"]
+  },
+  {
+    "id": "jr-49",
+    "number": 49,
+    "partId": "part-5",
+    "title": "Hanuman's report to Rama",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Receiving Sita's crest jewel and hearing of the cheek tilaka, Rama clasps the jewel to his heart and weeps with Lakshmana.",
+    "detail": [
+      "Seeing the wedding jewel Janaka gave Sita feels to Rama like seeing his father, Janaka, and Sita herself (Sundara 66). He asks Hanuman to repeat her words again as water restores one who has fainted."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 66",
+    "badges": ["canon"],
+    "commentaries": [],
+    "echoNote": "The crest jewel carries Mithila's wedding directly into Rama's separation.",
+    "worldviewIds": [],
+    "loveIds": ["lr-27"],
+    "departureIds": ["dep-30"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-06", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-50",
+    "number": 50,
+    "partId": "part-5",
+    "title": "Rama to the wind, the moon, and the swan",
+    "weight": "short",
+    "core": "C2",
+    "summary": "Before marching to the sea, Rama asks the breeze and moon to touch Sita and sends an autumn swan ahead with hope.",
+    "detail": [
+      "Combines Valmiki Yuddha Kanda 5.10 to 14 with Vedanta Desika's Hamsa-Sandesha before the army marches south."
+    ],
+    "sourceRef": "Valmiki, Yuddha Kanda 5.10 to 14; Vedanta Desika, Hamsa-Sandesha",
+    "badges": ["canon", "later", "comment"],
+    "commentaries": [
+      {
+        "id": "com-used-08",
+        "commentator": "Vedanta Desika",
+        "work": "Hamsa-Sandesha",
+        "note": "Reads the swan as an acharya carrying reassurance."
+      }
+    ],
+    "worldviewIds": [],
+    "loveIds": ["lr-28"],
+    "departureIds": ["dep-44"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-51",
+    "number": 51,
+    "partId": "part-6",
+    "title": "The bridge and the first battles",
+    "weight": "jump",
+    "core": "none",
+    "summary": "The ocean is bridged and the opening battles begin, told briefly as a time passage.",
+    "detail": [
+      "Moves the narrative concisely from the sea crossing to the emotional crises of the war."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": [],
+    "storyIds": [],
+    "characterIds": ["ch-03", "ch-13", "ch-15"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-52",
+    "number": 52,
+    "partId": "part-6",
+    "title": "The serpent noose and Garuda",
+    "weight": "short",
+    "core": "C2",
+    "summary": "Following Tulsidas, Garuda frees the brothers from the serpent noose; Sita is never shown the battlefield.",
+    "detail": [
+      "Kept focused on Rama's grief and resolve rather than spectacle on the battlefield."
+    ],
+    "sourceRef": "Tulsidas",
+    "badges": ["later"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": ["dep-22"],
+    "storyIds": [],
+    "characterIds": ["ch-03", "ch-06", "ch-15"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-53",
+    "number": 53,
+    "partId": "part-6",
+    "title": "Ravana's end",
+    "weight": "short",
+    "core": "C2",
+    "summary": "Following Valmiki, Rama ends Ravana with the Brahma weapon after Matali's reminder, with no navel-nectar episode and his thoughts turning to Sita.",
+    "detail": [
+      "Violence stays brief and free of gore, holding focus on Rama's thoughts of Sita."
+    ],
+    "sourceRef": "Valmiki, Yuddha Kanda",
+    "badges": ["canon"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": ["dep-25"],
+    "storyIds": [],
+    "characterIds": ["ch-03", "ch-13", "ch-15"],
+    "keyQuestionSlugs": ["ravana-shield-abduction"]
+  },
+  {
+    "id": "jr-54",
+    "number": 54,
+    "partId": "part-7",
+    "title": "Hanuman brings news of victory; Sita forgives the guards",
+    "weight": "full",
+    "core": "C1",
+    "summary": "Sita longs only to see Rama, refuses to let Hanuman punish her guards, and tells the bear-and-tiger fable of unconditional mercy.",
+    "detail": [
+      "Honouring the refuge she pledged in captivity, Sita insists no one is completely without fault and a noble person does not repay injury with injury (Valmiki, Yuddha Kanda 113)."
+    ],
+    "sourceRef": "Valmiki, Yuddha Kanda 113",
+    "badges": ["canon", "comment"],
+    "commentaries": [
+      {
+        "id": "com-used-09",
+        "commentator": "Pillai Lokacharya",
+        "work": "Sri Vachana Bhushanam (aphorisms 5 to 22)",
+        "note": "Finds in Sita's mercy the summit of spontaneous mediation."
+      }
+    ],
+    "worldviewIds": ["wv-11", "wv-23"],
+    "loveIds": ["lr-29"],
+    "departureIds": [],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-55",
+    "number": 55,
+    "partId": "part-7",
+    "title": "The fire ordeal and the real Sita's return",
+    "weight": "full",
+    "core": "both",
+    "summary": "Sita walks openly before the assembly because character is her shield; the Chhaya Sita enters the fire, and Agni restores the real Sita to Rama.",
+    "detail": [
+      "First, Rama stops Vibhishana from clearing the crowd or hiding Sita in a closed palanquin (Valmiki, Yuddha Kanda 114).",
+      "Then, following Tulsidas, Rama speaks a few sharp words as part of the lila, the shadow enters the fire, and Agni restores the real Sita unharmed. The swap is named plainly here, with zero doubt in Rama, followed by Rama's tender words from Valmiki (Gita Press 121.12 to 23)."
+    ],
+    "sourceRef": "Valmiki, Yuddha Kanda 114 and 121.12 to 23; Tulsidas",
+    "badges": ["canon", "later", "design"],
+    "commentaries": [],
+    "worldviewIds": ["wv-12", "wv-33"],
+    "loveIds": ["lr-29"],
+    "departureIds": ["dep-07", "dep-08", "dep-15", "dep-40"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-02", "ch-03", "ch-15"],
+    "keyQuestionSlugs": ["chhaya-sita", "the-family"]
+  },
+  {
+    "id": "jr-56",
+    "number": 56,
+    "partId": "part-7",
+    "title": "The Pushpaka flight home",
+    "weight": "full",
+    "core": "C2",
+    "summary": "From the Pushpaka chariot, Rama points out their forest landmarks including Lake Pampa, and Sita invites Tara and the vanara wives to Ayodhya.",
+    "detail": [
+      "Combines Valmiki (Yuddha Kanda 123 / Gita Press 126) with Kalidasa's Raghuvamsa Canto 13."
+    ],
+    "sourceRef": "Valmiki, Yuddha Kanda 123; Kalidasa, Raghuvamsa Canto 13",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "echoNote": "Lake Pampa returns here in shared memory, transformed from grief into reunion.",
+    "worldviewIds": ["wv-24"],
+    "loveIds": ["lr-30"],
+    "departureIds": [],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-15"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-57",
+    "number": 57,
+    "partId": "part-7",
+    "title": "Bharata's welcome and Kaikeyi consoled first",
+    "weight": "short",
+    "core": "C2",
+    "summary": "Returning to Ayodhya, Rama's very first visit is to Kaikeyi's palace to console her, before greeting Kausalya and Sumitra.",
+    "detail": [
+      "Bharata welcomes them and Shatrughna honours Sita; Rama gently heals the one break in the family by visiting Kaikeyi first."
+    ],
+    "sourceRef": "Tulsidas; Valmiki",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "echoNote": "Closes the circle from Kaikeyi's palace at the start of exile (item 18).",
+    "worldviewIds": [],
+    "loveIds": ["lr-31"],
+    "departureIds": ["dep-26"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-07", "ch-08"],
+    "keyQuestionSlugs": ["kaikeyi"]
+  },
+  {
+    "id": "jr-58",
+    "number": 58,
+    "partId": "part-7",
+    "title": "The coronation and the pearl necklace",
+    "weight": "full",
+    "core": "both",
+    "summary": "Adorned by all three queens, Sita sits at Rama's left at the coronation and bestows her pearl necklace on Hanuman against ten virtues.",
+    "detail": [
+      "Rama receives the royal tilak while the devas sing hymns (Tulsidas). When Rama invites Sita to bestow the necklace on one holding splendour, firmness, renown, dexterity, competence, modesty, prudence, valour, prowess, and intelligence, she chooses Hanuman (Valmiki, Yuddha Kanda 128)."
+    ],
+    "sourceRef": "Valmiki, Yuddha Kanda 128; Tulsidas",
+    "badges": ["canon", "later"],
+    "commentaries": [],
+    "worldviewIds": ["wv-13", "wv-24"],
+    "loveIds": ["lr-31"],
+    "departureIds": [],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-08", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-59",
+    "number": 59,
+    "partId": "part-7",
+    "title": "Rama Rajya: harmony across the realm",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Following Tulsidas up to the end of Rama Rajya, the kingdom blooms in peace with no sorrow, no disease, and harmony among all creatures.",
+    "detail": [
+      "Part 1 of the Rama Rajya chapters. Everyone lives by dharma, supported by the Mahabharata's Ramopakhyana, which also concludes with Rama and Sita reunited on the throne."
+    ],
+    "sourceRef": "Tulsidas, Uttarakanda (up to Rama Rajya); Mahabharata, Ramopakhyana",
+    "badges": ["later", "comment"],
+    "commentaries": [
+      {
+        "id": "com-used-12",
+        "commentator": "Mahabharata",
+        "work": "Vana Parva, Ramopakhyana",
+        "note": "An independent early telling ending in joyful rule with no banishment."
+      }
+    ],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": ["dep-14", "dep-27"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03"],
+    "keyQuestionSlugs": ["no-uttara-kanda"]
+  },
+  {
+    "id": "jr-60",
+    "number": 60,
+    "partId": "part-7",
+    "title": "Rama Rajya: joy without shadow",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Rama Rajya carries zero hint of sadness, zero foreshadowing of later separation, and nothing beyond this happy ending.",
+    "detail": [
+      "Part 2 of the Rama Rajya chapters: Tulsidas's later chapters after Rama Rajya and the Uttara Kanda are both left out completely."
+    ],
+    "sourceRef": "Tulsidas, Uttarakanda (Rama Rajya only); Author's choice",
+    "badges": ["later", "design"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": ["dep-14", "dep-27"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03"],
+    "keyQuestionSlugs": ["no-uttara-kanda"]
+  },
+  {
+    "id": "jr-61",
+    "number": 61,
+    "partId": "part-7",
+    "title": "A day in Rama Rajya: dawn, court, and shared counsel",
+    "weight": "full",
+    "core": "C2",
+    "summary": "At dawn Rama lifts Sita gently by the hands, they worship and bow to his three mothers together, and after court he tells Sita everything of his day.",
+    "detail": [
+      "Part 3 of the Rama Rajya chapters (Ananda Ramayana, Rajya Kanda, second half, sarga 19). Shows their equal partnership inside royal governance."
+    ],
+    "sourceRef": "Ananda Ramayana, Rajya Kanda (second half), sarga 19",
+    "badges": ["later"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": ["lr-32"],
+    "departureIds": ["dep-36"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-08"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "jr-62",
+    "number": 62,
+    "partId": "part-7",
+    "title": "A day in Rama Rajya: midday meal, games, and evening",
+    "weight": "full",
+    "core": "C2",
+    "summary": "Sita serves Rama at midday, fans him as he rests, plays chess with him in the afternoon, and welcomes him on a bed of flowers at night.",
+    "detail": [
+      "Part 4 of the Rama Rajya chapters (Ananda Ramayana sarga 19). Their evening together continues gently in romantic, reverent tenderness, closing the story in complete peace. Excludes the children talk, Krishna promise, future-yuga lines, physician's question, courtesans, and daughters-in-law."
+    ],
+    "sourceRef": "Ananda Ramayana, Rajya Kanda (second half), sarga 19",
+    "badges": ["later", "design"],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": ["lr-32"],
+    "departureIds": ["dep-27", "dep-36", "dep-37"],
+    "storyIds": [],
+    "characterIds": ["ch-01", "ch-03"],
+    "keyQuestionSlugs": ["no-uttara-kanda"]
+  },
+  {
+    "id": "jr-63",
+    "number": 63,
+    "partId": "part-7",
+    "title": "Closing note on the benefit of reading",
+    "weight": "mention",
+    "core": "none",
+    "summary": "Reflecting on the Ramayana through Sita's courage and Rama and Sita's love brings clarity of mind, warmth of heart, and steady dharma.",
+    "detail": [
+      "This closing note echoes the three promises guiding my view: feeling their love and courage emotionally, understanding the reasoning of dharma intellectually, and discovering devotion and divine play spiritually."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "worldviewIds": [],
+    "loveIds": [],
+    "departureIds": [],
+    "storyIds": [],
+    "characterIds": [],
+    "keyQuestionSlugs": []
+  }
+]

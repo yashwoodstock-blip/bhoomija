@@ -1,0 +1,247 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EntryCard from '../../components/EntryCard.astro';
+import OpenAllToggle from '../../components/OpenAllToggle.astro';
+import RichText from '../../components/RichText.astro';
+import Motif from '../../components/Motif.astro';
+import { loadAllSiteData } from '../../lib/site-data';
+import sitePages from '../../content/data/site-pages.json';
+
+const data = await loadAllSiteData();
+const { howThisIsTold } = sitePages;
+
+const toc = [
+  ...data.journeyParts.map((p) => ({ id: p.id, label: `${p.numeral}: ${p.title}` })),
+  { id: 'progression-echoes', label: 'Recurring story echoes' },
+];
+
+const worldviewMap = new Map(data.worldview.map((w) => [w.id, w]));
+const loveMap = new Map(data.loveMoments.map((l) => [l.id, l]));
+const depMap = new Map(data.departures.map((d) => [d.id, d]));
+const storyMap = new Map(data.stories.map((s) => [s.id, s]));
+const charMap = new Map(data.characters.map((c) => [c.id, c]));
+const kqMap = new Map(data.keyQuestions.map((k) => [k.slug, k]));
+---
+
+<BaseLayout
+  title="The Journey"
+  description="Follow all seven parts and 63 episodes of my view of the Ramayana along a single continuous path from Mithila to Rama Rajya."
+  pageType="The Journey"
+  toc={toc}
+  prevPage={{ label: 'My View', href: '/my-view/' }}
+  nextPage={{ label: 'Sita', href: '/sita/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="furrow" tone="sita" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-sita-ink)]">Seven parts, sixty-three steps</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">The Journey</h1>
+    <p class="mb-3">
+      Here you will trace the full arc of the story in seven parts from Sita's birth in Mithila to the joy of Rama Rajya. Green markers trace Sita's worldview, rose markers trace Rama and Sita's love, and each episode connects straight to the characters, departures, and sources behind it.
+    </p>
+    <div class="flex flex-wrap items-center gap-3 ui-text text-[var(--color-muted)] mb-2">
+      <span class="badge badge--sita">Sita's worldview</span>
+      <span class="badge badge--love">Rama and Sita's love</span>
+      <span class="badge">Bridge or time marker</span>
+    </div>
+    <OpenAllToggle />
+  </header>
+
+  <!-- Progressive filter controls (URL / JS enhanced; fully visible without JS) -->
+  <section
+    aria-label="Filter journey episodes"
+    class="my-6 p-4 rounded-[var(--radius-md)] bg-[var(--color-surface)] border border-[var(--color-border)] hidden js-only-filters"
+    id="journey-filters"
+  >
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+      <div>
+        <label for="filter-part" class="ui-text font-semibold block mb-1">Part</label>
+        <select id="filter-part" class="w-full min-h-[44px] px-3 rounded-[var(--radius-sm)] border border-[var(--color-border-strong)] bg-[var(--color-bg)] text-[var(--color-ink)] ui-text">
+          <option value="all">All 7 parts</option>
+          {data.journeyParts.map((p) => (
+            <option value={p.id}>{p.numeral}: {p.title}</option>
+          ))}
+        </select>
+      </div>
+      <div>
+        <label for="filter-core" class="ui-text font-semibold block mb-1">Focus</label>
+        <select id="filter-core" class="w-full min-h-[44px] px-3 rounded-[var(--radius-sm)] border border-[var(--color-border-strong)] bg-[var(--color-bg)] text-[var(--color-ink)] ui-text">
+          <option value="all">All moments</option>
+          <option value="C1">Sita's worldview</option>
+          <option value="C2">Rama and Sita's love</option>
+          <option value="both">Both cores together</option>
+        </select>
+      </div>
+      <div>
+        <label for="filter-source" class="ui-text font-semibold block mb-1">Source type</label>
+        <select id="filter-source" class="w-full min-h-[44px] px-3 rounded-[var(--radius-sm)] border border-[var(--color-border-strong)] bg-[var(--color-bg)] text-[var(--color-ink)] ui-text">
+          <option value="all">All sources</option>
+          <option value="canon">Valmiki</option>
+          <option value="later">Later tradition</option>
+          <option value="design">My choice</option>
+          <option value="comment">Commentary</option>
+        </select>
+      </div>
+    </div>
+    <div class="mt-3 flex flex-wrap items-center justify-between gap-2">
+      <p id="journey-filter-count" class="ui-text text-[var(--color-muted)] mb-0">
+        Showing all 63 steps.
+      </p>
+      <button type="button" id="journey-filter-reset" class="btn-secondary min-h-[44px]">
+        Reset filters
+      </button>
+    </div>
+  </section>
+
+  {data.journeyParts.map((part) => {
+    const items = data.journeyItems.filter((item) => item.partId === part.id);
+    return (
+      <section id={part.id} class="py-6 border-b border-[var(--color-border)]" data-journey-part={part.id} aria-labelledby={`${part.id}-heading`}>
+        <div class="mb-5">
+          <p class="ui-text font-semibold text-[var(--color-sita-ink)] mb-1">{part.numeral}</p>
+          <h2 id={`${part.id}-heading`} class="mb-1">{part.title}</h2>
+          {part.subtitle && (
+            <p class="ui-text text-[var(--color-muted)] mb-2">{part.subtitle}</p>
+          )}
+          <p class="bg-[var(--color-surface)] border border-[var(--color-border)] rounded-[var(--radius-sm)] p-3.5 mb-0">
+            <RichText text={part.readingExperience} />
+          </p>
+        </div>
+
+        <div class="furrow-track">
+          {items.map((item) => {
+            const links = [
+              ...item.worldviewIds.map((wid) => {
+                const w = worldviewMap.get(wid);
+                return w ? { label: `Sita #${w.order}`, href: `/sita/#${w.id}` } : null;
+              }),
+              ...item.loveIds.map((lid) => {
+                const l = loveMap.get(lid);
+                return l ? { label: `Love #${l.order}`, href: `/rama-and-sita/#${l.id}` } : null;
+              }),
+              ...item.departureIds.map((did) => {
+                const d = depMap.get(did);
+                return d ? { label: `Departure #${d.order}`, href: `/where-i-differ/#${d.id}` } : null;
+              }),
+              ...item.storyIds.map((sid) => {
+                const s = storyMap.get(sid);
+                return s ? { label: `Story: ${s.title}`, href: `/short-stories/#${s.id}` } : null;
+              }),
+              ...item.keyQuestionSlugs.map((slug) => {
+                const kq = kqMap.get(slug);
+                return kq ? { label: `Question: ${kq.title}`, href: `/key-questions/${kq.slug}/` } : null;
+              }),
+              ...item.characterIds.map((cid) => {
+                const ch = charMap.get(cid);
+                return ch ? { label: ch.names.split(',')[0].split(' (')[0], href: `/characters/#${ch.id}` } : null;
+              }),
+            ].filter((x): x is { label: string; href: string } => x !== null);
+
+            return (
+              <div
+                class="furrow-node"
+                data-journey-item
+                data-part={item.partId}
+                data-core={item.core}
+                data-weight={item.weight}
+                data-badges={item.badges.join(',')}
+              >
+                <EntryCard
+                  id={item.id}
+                  numberLabel={`${item.number}.`}
+                  title={item.title}
+                  summary={item.summary}
+                  detail={item.detail}
+                  sourceRef={item.sourceRef}
+                  badges={item.badges}
+                  core={item.core}
+                  commentaries={item.commentaries}
+                  crossLinks={links}
+                  weight={item.weight}
+                  echoNote={item.echoNote}
+                />
+              </div>
+            );
+          })}
+        </div>
+      </section>
+    );
+  })}
+
+  <section id="progression-echoes" class="pt-8" aria-labelledby="echoes-heading">
+    <h2 id="echoes-heading" class="mb-3">Threads that echo across the journey</h2>
+    <p class="mb-4">
+      The seven parts carry five recurring echoes from beginning to end so later scenes answer earlier promises.
+    </p>
+    <ul class="space-y-2.5 pl-5 mb-0">
+      {howThisIsTold.progressionEchoes.map((echo) => (
+        <li><RichText text={echo} /></li>
+      ))}
+    </ul>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var panel = document.getElementById('journey-filters');
+      if (!panel) return;
+      panel.classList.remove('hidden');
+
+      var partSel = document.getElementById('filter-part');
+      var coreSel = document.getElementById('filter-core');
+      var srcSel = document.getElementById('filter-source');
+      var countEl = document.getElementById('journey-filter-count');
+      var resetBtn = document.getElementById('journey-filter-reset');
+
+      function applyFilters() {
+        var partVal = partSel ? partSel.value : 'all';
+        var coreVal = coreSel ? coreSel.value : 'all';
+        var srcVal = srcSel ? srcSel.value : 'all';
+        var shown = 0;
+
+        document.querySelectorAll('[data-journey-item]').forEach(function (node) {
+          var p = node.getAttribute('data-part') || '';
+          var c = node.getAttribute('data-core') || 'none';
+          var b = (node.getAttribute('data-badges') || '').split(',').filter(Boolean);
+
+          var okPart = partVal === 'all' || p === partVal;
+          var okCore =
+            coreVal === 'all' ||
+            (coreVal === 'C1' && (c === 'C1' || c === 'both')) ||
+            (coreVal === 'C2' && (c === 'C2' || c === 'both')) ||
+            (coreVal === 'both' && c === 'both');
+          var okSrc = srcVal === 'all' || b.indexOf(srcVal) !== -1;
+
+          var visible = okPart && okCore && okSrc;
+          node.style.display = visible ? '' : 'none';
+          if (visible) shown++;
+        });
+
+        document.querySelectorAll('[data-journey-part]').forEach(function (sec) {
+          var anyVisible = Array.from(sec.querySelectorAll('[data-journey-item]')).some(function (n) {
+            return n.style.display !== 'none';
+          });
+          sec.style.display = anyVisible ? '' : 'none';
+        });
+
+        if (countEl) {
+          countEl.textContent = shown === 63
+            ? 'Showing all 63 steps.'
+            : 'Showing ' + shown + ' of 63 steps.';
+        }
+      }
+
+      if (partSel) partSel.addEventListener('change', applyFilters);
+      if (coreSel) coreSel.addEventListener('change', applyFilters);
+      if (srcSel) srcSel.addEventListener('change', applyFilters);
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          if (partSel) partSel.value = 'all';
+          if (coreSel) coreSel.value = 'all';
+          if (srcSel) srcSel.value = 'all';
+          applyFilters();
+        });
+      }
+    })();
+  </script>
+</BaseLayout>

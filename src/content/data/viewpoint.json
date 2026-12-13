@@ -1,0 +1,172 @@
+[
+  {
+    "id": "vp-01",
+    "order": 1,
+    "title": "The Ramayana is itihasa",
+    "summary": "I hold the Ramayana as itihasa, sacred history, rather than myth or legend.",
+    "detail": [
+      "Where I interpret a motive or fill a silence in the texts, I state honestly that it is interpretation and not a documented fact from a source.",
+      "Characters inside the story never treat their lives as one version among many retellings, because the story stands as history."
+    ],
+    "badges": ["design"],
+    "relatedLinks": [
+      { "label": "Author's Note", "href": "/author-note/" },
+      { "label": "Glossary: itihasa", "href": "/glossary/#term-itihasa" }
+    ]
+  },
+  {
+    "id": "vp-02",
+    "order": 2,
+    "title": "Two cores shape everything",
+    "summary": "I tell the story through two centres: Sita's own worldview and the love between Rama and Sita.",
+    "detail": [
+      "These two themes receive the fullest room across the entire telling. Other events, including politics and battles, are told only as far as they serve and clarify these two cores, while preserving the context readers need to understand Sita and Rama's choices."
+    ],
+    "badges": ["design"],
+    "relatedLinks": [
+      { "label": "Sita's Worldview", "href": "/sita/" },
+      { "label": "Rama and Sita", "href": "/rama-and-sita/" }
+    ]
+  },
+  {
+    "id": "vp-03",
+    "order": 3,
+    "title": "Sita is the centre",
+    "summary": "Sita is earth-born (Bhoomija), raised in a learned court, questioning, fearless, and compassionate.",
+    "detail": [
+      "She is never framed as a prize at a contest, and never as a passive victim who only weeps. She never regrets her choices.",
+      "When Vasishtha, the royal preceptor of Ayodhya, offers her the throne itself, she refuses sovereignty and chooses the forest beside Rama."
+    ],
+    "badges": ["canon", "design"],
+    "relatedLinks": [
+      { "label": "Sita's Worldview", "href": "/sita/" },
+      { "label": "The Journey #25: Offered the throne", "href": "/the-journey/#jr-19" }
+    ]
+  },
+  {
+    "id": "vp-04",
+    "order": 4,
+    "title": "Rama and Sita are equal partners",
+    "summary": "Their love is soul-deep, pure, human in feeling and divine in meaning.",
+    "detail": [
+      "Their bond is carried through devotion, quiet trust, and companionship. Physical closeness is shown romantically and reverently, never crudely or explicitly.",
+      "Following Valmiki, they meet for the first time after the great bow breaks in an arranged marriage. Following Tulsidas, their first look at each other comes during the wedding rites, reflected in the jewelled pillars."
+    ],
+    "badges": ["canon", "later", "design"],
+    "relatedLinks": [
+      { "label": "Rama and Sita", "href": "/rama-and-sita/" },
+      { "label": "How This Is Told: Love Limit", "href": "/how-this-is-told/#love-limit" }
+    ]
+  },
+  {
+    "id": "vp-05",
+    "order": 5,
+    "title": "The exile is the heart of the story",
+    "summary": "The forest years, Rama's grief, the search, and Sita's months in Lanka matter far more than the war.",
+    "detail": [
+      "The war itself is told briefly so the emotional weight remains where the relationship and Sita's moral strength live."
+    ],
+    "badges": ["design"],
+    "relatedLinks": [
+      { "label": "The Journey: Part IV (The Forest)", "href": "/the-journey/#part-4" }
+    ]
+  },
+  {
+    "id": "vp-06",
+    "order": 6,
+    "title": "The whole story is a lila",
+    "summary": "Rama is Vishnu and Sita is Maa Lakshmi, and both know this throughout as part of a lila (divine play).",
+    "detail": [
+      "I follow Tulsidas on their mutual awareness of divinity, while keeping their human feelings of love, fear, courage, and grief completely real.",
+      "The narrator names the lila only at key moments, such as the invocation, the wedding, the coronation, and key points of Rama's grief, so divine play never explains away human feeling."
+    ],
+    "badges": ["later", "design"],
+    "relatedLinks": [
+      { "label": "Glossary: lila", "href": "/glossary/#term-lila" },
+      { "label": "Divinity and the Lila", "href": "/my-view/#divinity-and-lila" }
+    ]
+  },
+  {
+    "id": "vp-07",
+    "order": 7,
+    "title": "There is no Uttara Kanda",
+    "summary": "I reject the Uttara Kanda as a later, polluted addition, not Valmiki's work.",
+    "detail": [
+      "In my view, what the Uttara Kanda tells did not happen, and nothing is ever taken from it. The Ramayana ends cleanly with the Yuddha Kanda, Rama's coronation, and Rama Rajya as a purely happy ending."
+    ],
+    "badges": ["design"],
+    "relatedLinks": [
+      { "label": "Key Question: Why there is no Uttara Kanda", "href": "/key-questions/no-uttara-kanda/" }
+    ]
+  },
+  {
+    "id": "vp-08",
+    "order": 8,
+    "title": "Ravana could not touch Sita",
+    "summary": "A cosmic shield of chastity and Brahma's curse kept Ravana from touching Sita at all.",
+    "detail": [
+      "Like a sealing mantra around her, this protection worked together with Brahma's curse, which foretold that Ravana's head would split if he forced an unwilling woman.",
+      "Following Kamban and the Adhyatma Ramayana, Ravana carried her away by uprooting the hermitage with the earth beneath it, without touching her."
+    ],
+    "badges": ["canon", "later", "design"],
+    "relatedLinks": [
+      { "label": "Key Question: Ravana, the shield and the abduction", "href": "/key-questions/ravana-shield-abduction/" }
+    ]
+  },
+  {
+    "id": "vp-09",
+    "order": 9,
+    "title": "The Chhaya Sita lived Lanka",
+    "summary": "The real Sita stayed safe with Agni (fire), while a Chhaya Sita (shadow Sita) lived through the abduction and Lanka.",
+    "detail": [
+      "In my design, the Chhaya Sita carries Sita's full memory and knowledge, including the lila, and thinks of herself as Sita. Ravana could not touch her either.",
+      "During the Lanka episodes, she is called only Sita. At the fire ordeal, the shadow enters the fire and the real Sita emerges."
+    ],
+    "badges": ["later", "design"],
+    "relatedLinks": [
+      { "label": "Key Question: Chhaya Sita", "href": "/key-questions/chhaya-sita/" }
+    ]
+  },
+  {
+    "id": "vp-10",
+    "order": 10,
+    "title": "Rama is always just and divine",
+    "summary": "Rama is never shown as doubting Sita at any point.",
+    "detail": [
+      "Because Rama knows the plan made at Panchavati, his few sharp words before the fire ordeal are solely the means of calling the real Sita back from Agni, never doubt."
+    ],
+    "badges": ["design"],
+    "relatedLinks": [
+      { "label": "Key Question: Chhaya Sita", "href": "/key-questions/chhaya-sita/" },
+      { "label": "The Journey #55: The fire ordeal", "href": "/the-journey/#jr-55" }
+    ]
+  },
+  {
+    "id": "vp-11",
+    "order": 11,
+    "title": "An open family, and Kaikeyi without stain",
+    "summary": "The royal family is open, warm, and egalitarian, with no veil or segregation.",
+    "detail": [
+      "Kaikeyi's boon is the one break in that harmony. Following Tulsidas, it is the devas' plan working through Manthara, so Kaikeyi acts as a vessel and carries no moral stain.",
+      "Rama never blames her, stops Bharata from blaming her, and makes her palace his first visit when he returns to Ayodhya."
+    ],
+    "badges": ["later", "design"],
+    "relatedLinks": [
+      { "label": "Key Question: Kaikeyi", "href": "/key-questions/kaikeyi/" },
+      { "label": "Key Question: The family", "href": "/key-questions/the-family/" }
+    ]
+  },
+  {
+    "id": "vp-12",
+    "order": 12,
+    "title": "Ravana is a plain villain",
+    "summary": "Ravana acts from lust and his own nature, with no hidden motive.",
+    "detail": [
+      "He is not framed as a noble scholar, a tragic hero, or someone seeking liberation through Rama. Shurpanakha's encounter occurs as an event, not as a justifying motive."
+    ],
+    "badges": ["design"],
+    "relatedLinks": [
+      { "label": "Key Question: Ravana, the shield and the abduction", "href": "/key-questions/ravana-shield-abduction/" }
+    ]
+  }
+]

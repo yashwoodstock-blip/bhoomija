@@ -1,0 +1,67 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import RichText from '../components/RichText.astro';
+import Motif from '../components/Motif.astro';
+import { loadAllSiteData } from '../lib/site-data';
+import { withBase } from '../lib/url';
+
+const data = await loadAllSiteData();
+
+const categories = ['Core concepts', 'Names and epithets', 'Texts and verse terms', 'Places and culture'] as const;
+const toc = categories.map((c, idx) => ({
+  id: `gl-cat-${idx + 1}`,
+  label: c,
+}));
+---
+
+<BaseLayout
+  title="Glossary"
+  description="Plain-English meanings for Sanskrit terms, names, and textual terms used across this site."
+  pageType="Glossary"
+  toc={toc}
+  prevPage={{ label: 'Short Stories', href: '/short-stories/' }}
+  nextPage={{ label: 'Journey Map', href: '/map/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="furrow" tone="sita" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-sita-ink)]">Terms in plain English</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">Glossary</h1>
+    <p class="mb-0">
+      Here you will find plain-English explanations for Sanskrit terms, names, and verse labels used across this site. Every term introduced in reading links back here.
+    </p>
+  </header>
+
+  <div class="divide-y divide-[var(--color-border)]">
+    {categories.map((cat, idx) => {
+      const entries = data.glossary.filter((g) => g.category === cat);
+      const secId = `gl-cat-${idx + 1}`;
+      return (
+        <section id={secId} class="py-7" aria-labelledby={`${secId}-heading`}>
+          <h2 id={`${secId}-heading`} class="mb-4">{cat}</h2>
+          <dl class="space-y-4 m-0">
+            {entries.map((item) => (
+              <div id={item.id} class="p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+                <dt class="font-semibold text-[var(--text-lg)] text-[var(--color-ink)] mb-1">
+                  {item.term}
+                </dt>
+                <dd class="m-0 space-y-1.5">
+                  <p class="ui-text font-semibold text-[var(--color-sita-ink)] mb-1">
+                    {item.meaning}
+                  </p>
+                  <p class="mb-1"><RichText text={item.explanation} /></p>
+                  {item.relatedHref && (
+                    <a href={withBase(item.relatedHref)} class="ui-text font-semibold">
+                      See in context →
+                    </a>
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      );
+    })}
+  </div>
+</BaseLayout>

@@ -1,0 +1,151 @@
+---
+import BadgeList, { type BadgeType, type CommentaryItem, type CoreType } from './BadgeList.astro';
+import RichText from './RichText.astro';
+import { withBase } from '../lib/url';
+
+export interface CrossLink {
+  label: string;
+  href: string;
+}
+
+export interface Props {
+  id: string;
+  title: string;
+  numberLabel?: string;
+  summary: string;
+  detail?: string[];
+  extraParagraphs?: { label: string; text: string }[];
+  sourceRef?: string;
+  badges?: BadgeType[];
+  core?: CoreType;
+  commentaries?: CommentaryItem[];
+  crossLinks?: CrossLink[];
+  weight?: 'full' | 'short' | 'mention' | 'jump';
+  echoNote?: string;
+}
+
+const {
+  id,
+  title,
+  numberLabel,
+  summary,
+  detail = [],
+  extraParagraphs = [],
+  sourceRef,
+  badges = [],
+  core = 'none',
+  commentaries = [],
+  crossLinks = [],
+  weight = 'full',
+  echoNote,
+} = Astro.props;
+---
+
+<article
+  id={id}
+  class:list={[
+    'entry-card group py-5 border-b border-[var(--color-border)]',
+    weight === 'jump' && 'py-3 border-dashed',
+    weight === 'mention' && 'py-3',
+  ]}
+  data-entry-id={id}
+  data-core={core}
+  data-weight={weight}
+>
+  <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+    <h3 class="text-[var(--text-lg)] leading-snug">
+      {numberLabel && (
+        <span class="ui-text font-semibold text-[var(--color-muted)] mr-2">{numberLabel}</span>
+      )}
+      {title}
+    </h3>
+    <a
+      href={`#${id}`}
+      class="ui-text text-[var(--color-muted)] no-underline hover:underline shrink-0 px-2 py-1 min-h-[36px] inline-flex items-center"
+      aria-label={`Shareable link to ${title}`}
+      title="Copy or jump to this entry link"
+      data-share-link={`#${id}`}
+    >
+      #
+    </a>
+  </div>
+
+  {(core !== 'none' || badges.length > 0 || commentaries.length > 0) && (
+    <div class="mb-3">
+      <BadgeList badges={badges} core={core} commentaries={commentaries} />
+    </div>
+  )}
+
+  <p class="mb-2">
+    <RichText text={summary} />
+  </p>
+
+  {echoNote && (
+    <p class="ui-text text-[var(--color-muted)] mb-2">
+      <strong>Story echo:</strong> <RichText text={echoNote} />
+    </p>
+  )}
+
+  {(detail.length > 0 || extraParagraphs.length > 0 || commentaries.length > 0) && (
+    <details class="entry-details">
+      <summary>Read full detail</summary>
+      <div class="details-body space-y-3">
+        {detail.map((para) => (
+          <p>
+            <RichText text={para} />
+          </p>
+        ))}
+
+        {extraParagraphs.map((item) => (
+          <p>
+            <strong class="font-semibold">{item.label}:</strong>{' '}
+            <RichText text={item.text} />
+          </p>
+        ))}
+
+        {commentaries.length > 0 && (
+          <div class="bg-[var(--color-surface)] border border-[var(--color-border)] rounded-[var(--radius-sm)] p-3.5 space-y-1.5">
+            <p class="ui-text font-semibold text-[var(--color-love-ink)] mb-1">
+              Attributed commentary
+            </p>
+            {commentaries.map((c) => (
+              <p class="ui-text mb-0">
+                <strong>
+                  {c.commentator}
+                  {c.work ? `, ${c.work}` : ''}:
+                </strong>{' '}
+                <RichText text={c.note} />
+              </p>
+            ))}
+          </div>
+        )}
+
+        {sourceRef && (
+          <p class="ui-text text-[var(--color-muted)] lg:hidden">
+            <strong>Source:</strong> {sourceRef}
+          </p>
+        )}
+      </div>
+    </details>
+  )}
+
+  {sourceRef && (
+    <p class="ui-text text-[var(--color-muted)] mt-2.5 hidden lg:block">
+      <strong>Source:</strong> {sourceRef}
+    </p>
+  )}
+
+  {crossLinks.length > 0 && (
+    <nav class="mt-3 flex flex-wrap gap-2 items-center" aria-label={`Related links for ${title}`}>
+      <span class="ui-text text-[var(--color-muted)]">Connected:</span>
+      {crossLinks.map((link) => (
+        <a
+          href={withBase(link.href)}
+          class="ui-text inline-flex items-center px-2.5 py-1 rounded-[var(--radius-sm)] bg-[var(--color-surface)] border border-[var(--color-border)] text-[var(--color-ink)] no-underline hover:border-[var(--color-sita)] hover:text-[var(--color-sita-ink)]"
+        >
+          {link.label}
+        </a>
+      ))}
+    </nav>
+  )}
+</article>

@@ -1,0 +1,598 @@
+---
+import '../styles/global.css';
+import Motif from '../components/Motif.astro';
+import { withBase } from '../lib/url';
+
+export interface TocItem {
+  id: string;
+  label: string;
+}
+
+export interface NavStep {
+  label: string;
+  href: string;
+}
+
+export interface Props {
+  title: string;
+  description?: string;
+  pageType?: string;
+  toc?: TocItem[];
+  prevPage?: NavStep;
+  nextPage?: NavStep;
+  currentPath?: string;
+  showProgress?: boolean;
+}
+
+const {
+  title,
+  description = "Yash's personal view of the Ramayana, centred on Sita and on her love with Rama.",
+  pageType = 'Page',
+  toc = [],
+  prevPage,
+  nextPage,
+  currentPath = Astro.url.pathname,
+  showProgress = true,
+} = Astro.props;
+
+const primaryNav = [
+  { label: 'My View', href: '/my-view/' },
+  { label: 'The Journey', href: '/the-journey/' },
+  { label: 'Sita', href: '/sita/' },
+  { label: 'Rama and Sita', href: '/rama-and-sita/' },
+  { label: 'Sources', href: '/sources/' },
+];
+
+const moreNav = [
+  { label: 'Key Questions', href: '/key-questions/' },
+  { label: 'Where I Differ', href: '/where-i-differ/' },
+  { label: 'What I Leave Out', href: '/what-i-leave-out/' },
+  { label: 'How This Is Told', href: '/how-this-is-told/' },
+  { label: 'Characters', href: '/characters/' },
+  { label: 'Short Stories', href: '/short-stories/' },
+  { label: 'Glossary', href: '/glossary/' },
+  { label: 'Journey Map', href: '/map/' },
+  { label: "Author's Note", href: '/author-note/' },
+];
+
+const cleanBase = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+
+function isCurrent(href: string): boolean {
+  const full = withBase(href);
+  if (href === '/') return currentPath === full || currentPath === `${cleanBase}/`;
+  return currentPath.startsWith(full);
+}
+---
+
+<!doctype html>
+<html lang="en" data-base={cleanBase}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title === 'Bhoomija' ? 'Bhoomija | My View of the Ramayana' : `${title} | Bhoomija`}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
+    <script is:inline>
+      try {
+        var s = localStorage.getItem('bhoomija-text-size');
+        if (s === 'large' || s === 'larger') {
+          document.documentElement.setAttribute('data-text-size', s);
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body data-pagefind-body data-page-type={pageType}>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    {showProgress && (
+      <div class="reading-progress" aria-hidden="true">
+        <div class="reading-progress-bar" id="reading-progress-bar"></div>
+      </div>
+    )}
+
+    <header class="site-header sticky top-0 z-[var(--z-sticky)] bg-[var(--color-bg)] border-b border-[var(--color-border)]">
+      <div class="page-shell flex items-center justify-between gap-4 min-h-[64px]">
+        <a
+          href={withBase('/')}
+          class="flex items-center gap-2.5 no-underline text-[var(--color-ink)] font-semibold shrink-0 py-2"
+          aria-label="Bhoomija home"
+        >
+          <Motif name="furrow" tone="sita" size="sm" />
+          <span class="font-semibold tracking-tight text-[var(--text-lg)]">Bhoomija</span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Primary navigation">
+          {primaryNav.map((item) => (
+            <a
+              href={withBase(item.href)}
+              aria-current={isCurrent(item.href) ? 'page' : undefined}
+              class:list={[
+                'ui-text no-underline px-3 py-2 min-h-[44px] inline-flex items-center rounded-[var(--radius-sm)] whitespace-nowrap',
+                isCurrent(item.href)
+                  ? 'bg-[var(--color-sita-bg)] text-[var(--color-sita-ink)] font-semibold'
+                  : 'text-[var(--color-ink)] hover:bg-[var(--color-surface)]',
+              ]}
+            >
+              {item.label}
+            </a>
+          ))}
+
+          <details class="relative" id="more-menu-details">
+            <summary
+              class="ui-text list-none cursor-pointer px-3 py-2 min-h-[44px] inline-flex items-center gap-1 rounded-[var(--radius-sm)] text-[var(--color-ink)] hover:bg-[var(--color-surface)] select-none"
+            >
+              <span>More</span>
+              <span aria-hidden="true">▾</span>
+            </summary>
+            <div class="absolute right-0 mt-1 w-60 bg-[var(--color-bg)] border border-[var(--color-border-strong)] rounded-[var(--radius-md)] py-2 shadow-sm z-[var(--z-modal)]">
+              {moreNav.map((item) => (
+                <a
+                  href={withBase(item.href)}
+                  aria-current={isCurrent(item.href) ? 'page' : undefined}
+                  class:list={[
+                    'ui-text block px-4 py-2 no-underline',
+                    isCurrent(item.href)
+                      ? 'bg-[var(--color-sita-bg)] text-[var(--color-sita-ink)] font-semibold'
+                      : 'text-[var(--color-ink)] hover:bg-[var(--color-surface)]',
+                  ]}
+                >
+                  {item.label}
+                </a>
+              ))}
+            </div>
+          </details>
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <div class="inline-flex items-center border border-[var(--color-border)] rounded-[var(--radius-sm)] bg-[var(--color-surface)]" role="group" aria-label="Text size">
+            <button
+              type="button"
+              id="text-size-dec"
+              class="ui-text px-2.5 min-h-[44px] min-w-[44px] bg-transparent border-0 text-[var(--color-ink)] cursor-pointer hover:bg-[var(--color-surface-hover)]"
+              title="Smaller text"
+            >
+              <span aria-hidden="true">A-</span>
+              <span class="sr-only">A-, smaller text</span>
+            </button>
+            <button
+              type="button"
+              id="text-size-inc"
+              class="ui-text px-2.5 min-h-[44px] min-w-[44px] bg-transparent border-0 border-l border-[var(--color-border)] text-[var(--color-ink)] cursor-pointer hover:bg-[var(--color-surface-hover)]"
+              title="Larger text"
+            >
+              <span aria-hidden="true">A+</span>
+              <span class="sr-only">A+, larger text</span>
+            </button>
+          </div>
+
+          <a
+            href={withBase('/search/')}
+            id="desktop-search-trigger"
+            class="hidden lg:inline-flex items-center gap-1.5 ui-text px-3 min-h-[44px] rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-ink)] no-underline hover:border-[var(--color-sita)]"
+            aria-label="Search site (press /)"
+          >
+            <span>Search</span>
+            <kbd class="ui-text text-[var(--color-muted)] border border-[var(--color-border-strong)] rounded px-1.5 leading-tight">/</kbd>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="page-shell py-8 lg:py-12">
+      <div class:list={[
+        toc.length > 0
+          ? 'lg:grid lg:grid-cols-[220px_minmax(0,66ch)] xl:grid-cols-[230px_minmax(0,66ch)_200px] lg:gap-10 lg:justify-center'
+          : 'flex justify-center',
+      ]}>
+        {toc.length > 0 && (
+          <aside class="hidden lg:block" aria-label="On this page">
+            <div class="sticky top-24">
+              <p class="ui-text font-semibold text-[var(--color-ink)] mb-3">On this page</p>
+              <ul class="list-none p-0 m-0 space-y-1.5 border-l border-[var(--color-border)] pl-3">
+                {toc.map((item) => (
+                  <li>
+                    <a
+                      href={`#${item.id}`}
+                      class="ui-text block py-1 text-[var(--color-muted)] no-underline hover:text-[var(--color-sita-ink)]"
+                    >
+                      {item.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </aside>
+        )}
+
+        <main id="main-content" class="w-full min-w-0 reading-measure" tabindex="-1">
+          <span class="sr-only" data-pagefind-meta="type">{pageType}</span>
+          <slot />
+
+          {(prevPage || nextPage) && (
+            <nav
+              class="mt-12 pt-6 border-t border-[var(--color-border)] flex flex-col sm:flex-row justify-between gap-3"
+              aria-label="Previous and next pages"
+            >
+              {prevPage ? (
+                <a href={withBase(prevPage.href)} class="btn-secondary justify-start">
+                  <span aria-hidden="true">←</span>
+                  <span>Previous: {prevPage.label}</span>
+                </a>
+              ) : (
+                <span />
+              )}
+              {nextPage && (
+                <a href={withBase(nextPage.href)} class="btn-secondary justify-end">
+                  <span>Next: {nextPage.label}</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              )}
+            </nav>
+          )}
+        </main>
+
+        {toc.length > 0 && (
+          <div class="hidden xl:block" aria-hidden="true">
+            <slot name="margin" />
+          </div>
+        )}
+      </div>
+    </div>
+
+    <footer class="border-t border-[var(--color-border)] bg-[var(--color-surface)] py-10 mt-8" data-pagefind-ignore>
+      <div class="page-shell">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <Motif name="furrow" tone="sita" size="sm" />
+              <span class="font-semibold text-[var(--color-ink)]">Bhoomija</span>
+            </div>
+            <p class="ui-text text-[var(--color-muted)]">
+              Yash's personal view of the Ramayana, centred on Sita and on her love with Rama.
+            </p>
+          </div>
+          <div>
+            <p class="ui-text font-semibold text-[var(--color-ink)] mb-2">Main reading</p>
+            <ul class="list-none p-0 m-0 space-y-1.5">
+              <li><a href={withBase('/')} class="ui-text">Home</a></li>
+              {primaryNav.map((item) => (
+                <li><a href={withBase(item.href)} class="ui-text">{item.label}</a></li>
+              ))}
+              <li><a href={withBase('/key-questions/')} class="ui-text">Key Questions</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="ui-text font-semibold text-[var(--color-ink)] mb-2">Reference and notes</p>
+            <ul class="list-none p-0 m-0 space-y-1.5 columns-2 gap-4">
+              {moreNav.slice(1).map((item) => (
+                <li><a href={withBase(item.href)} class="ui-text">{item.label}</a></li>
+              ))}
+              <li><a href={withBase('/search/')} class="ui-text">Search</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Phone bottom utility bar -->
+    <nav
+      class="mobile-bottom-bar lg:hidden fixed bottom-0 inset-x-0 z-[var(--z-bar)] bg-[var(--color-bg)] border-t border-[var(--color-border-strong)] px-3 py-1.5 flex items-center justify-around gap-2"
+      aria-label="Mobile quick actions"
+      data-pagefind-ignore
+    >
+      <button
+        type="button"
+        id="mobile-menu-btn"
+        class="ui-text min-h-[44px] min-w-[72px] px-3 rounded-[var(--radius-sm)] bg-transparent border-0 text-[var(--color-ink)] font-semibold cursor-pointer hover:bg-[var(--color-surface)]"
+        aria-haspopup="dialog"
+        aria-controls="mobile-menu-dialog"
+      >
+        Menu
+      </button>
+      <a
+        href={withBase('/search/')}
+        id="mobile-search-btn"
+        class="ui-text min-h-[44px] min-w-[72px] px-3 rounded-[var(--radius-sm)] text-[var(--color-ink)] font-semibold no-underline inline-flex items-center justify-center hover:bg-[var(--color-surface)]"
+        style="text-decoration: none;"
+      >
+        Search
+      </a>
+      <button
+        type="button"
+        id="mobile-contents-btn"
+        class="ui-text min-h-[44px] min-w-[72px] px-3 rounded-[var(--radius-sm)] bg-transparent border-0 text-[var(--color-ink)] font-semibold cursor-pointer hover:bg-[var(--color-surface)]"
+        aria-haspopup="dialog"
+        aria-controls="mobile-contents-dialog"
+      >
+        Contents
+      </button>
+    </nav>
+
+    <!-- Mobile Menu Dialog -->
+    <dialog
+      id="mobile-menu-dialog"
+      class="w-[min(92vw,380px)] max-h-[85dvh] rounded-[var(--radius-md)] border border-[var(--color-border-strong)] bg-[var(--color-bg)] text-[var(--color-ink)] p-5 m-auto"
+      aria-label="Site menu"
+      data-pagefind-ignore
+    >
+      <div class="flex items-center justify-between mb-4 pb-3 border-b border-[var(--color-border)]">
+        <span class="font-semibold text-[var(--text-lg)]">Menu</span>
+        <button type="button" data-close-dialog class="btn-secondary min-h-[44px] px-3">Close</button>
+      </div>
+      <div class="space-y-4 overflow-y-auto">
+        <div>
+          <p class="ui-text font-semibold text-[var(--color-muted)] mb-2">Main sections</p>
+          <ul class="list-none p-0 m-0 space-y-1">
+            <li><a href={withBase('/')} class="ui-text block py-2.5 px-2 rounded hover:bg-[var(--color-surface)] no-underline text-[var(--color-ink)]">Home</a></li>
+            {primaryNav.map((item) => (
+              <li><a href={withBase(item.href)} class="ui-text block py-2.5 px-2 rounded hover:bg-[var(--color-surface)] no-underline text-[var(--color-ink)]">{item.label}</a></li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <p class="ui-text font-semibold text-[var(--color-muted)] mb-2">More pages</p>
+          <ul class="list-none p-0 m-0 space-y-1">
+            {moreNav.map((item) => (
+              <li><a href={withBase(item.href)} class="ui-text block py-2.5 px-2 rounded hover:bg-[var(--color-surface)] no-underline text-[var(--color-ink)]">{item.label}</a></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Mobile Contents Dialog -->
+    <dialog
+      id="mobile-contents-dialog"
+      class="w-[min(92vw,380px)] max-h-[85dvh] rounded-[var(--radius-md)] border border-[var(--color-border-strong)] bg-[var(--color-bg)] text-[var(--color-ink)] p-5 m-auto"
+      aria-label="On this page"
+      data-pagefind-ignore
+    >
+      <div class="flex items-center justify-between mb-4 pb-3 border-b border-[var(--color-border)]">
+        <span class="font-semibold text-[var(--text-lg)]">On this page</span>
+        <button type="button" data-close-dialog class="btn-secondary min-h-[44px] px-3">Close</button>
+      </div>
+      {toc.length > 0 ? (
+        <ul class="list-none p-0 m-0 space-y-1">
+          {toc.map((item) => (
+            <li>
+              <a
+                href={`#${item.id}`}
+                data-toc-jump
+                class="ui-text block py-2.5 px-2 rounded hover:bg-[var(--color-surface)] no-underline text-[var(--color-ink)]"
+              >
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="ui-text text-[var(--color-muted)]">
+          Use the sections below or open the Menu to jump between pages.
+        </p>
+      )}
+    </dialog>
+
+    <!-- Search Modal Dialog (enhanced with Pagefind, falls back to /search/) -->
+    <dialog
+      id="search-dialog"
+      class="w-[min(94vw,640px)] max-h-[85dvh] rounded-[var(--radius-md)] border border-[var(--color-border-strong)] bg-[var(--color-bg)] text-[var(--color-ink)] p-5 m-auto"
+      aria-label="Search the site"
+      data-pagefind-ignore
+    >
+      <div class="flex items-center justify-between gap-3 mb-4 pb-3 border-b border-[var(--color-border)]">
+        <label for="site-search-input" class="font-semibold text-[var(--text-lg)]">Search</label>
+        <button type="button" data-close-dialog class="btn-secondary min-h-[44px] px-3">Close</button>
+      </div>
+      <div>
+        <input
+          id="site-search-input"
+          type="search"
+          placeholder="Search episodes, Sita, Chhaya Sita, Valmiki, terms..."
+          class="w-full min-h-[44px] px-3.5 py-2 rounded-[var(--radius-sm)] border border-[var(--color-border-strong)] bg-[var(--color-surface)] text-[var(--color-ink)] placeholder:text-[var(--color-muted)] ui-text"
+          autocomplete="off"
+        />
+        <p id="search-status" class="ui-text text-[var(--color-muted)] mt-2 mb-3">
+          Type a word or name to search across every page.
+        </p>
+        <div id="search-results" class="space-y-2 max-h-[52dvh] overflow-y-auto"></div>
+      </div>
+    </dialog>
+
+    <script is:inline>
+      (function () {
+        var base = document.documentElement.getAttribute('data-base') || '';
+        // Save "Continue where you left off" cleanly
+        try {
+          var path = window.location.pathname;
+          if (
+            path !== (base + '/') &&
+            path !== '/' &&
+            path !== (base + '/search/') &&
+            path !== (base + '/404.html')
+          ) {
+            localStorage.setItem(
+              'bhoomija-last-read',
+              JSON.stringify({
+                title: document.title.replace(' | Bhoomija', ''),
+                href: path + window.location.hash,
+                updatedAt: Date.now()
+              })
+            );
+          }
+        } catch (e) {}
+
+        // Text size controls
+        var sizes = ['normal', 'large', 'larger'];
+        function getSizeIdx() {
+          try {
+            var cur = document.documentElement.getAttribute('data-text-size') || 'normal';
+            var idx = sizes.indexOf(cur);
+            return idx === -1 ? 0 : idx;
+          } catch (e) {
+            return 0;
+          }
+        }
+        function setSizeIdx(idx) {
+          var clamped = Math.max(0, Math.min(sizes.length - 1, idx));
+          var val = sizes[clamped];
+          if (val === 'normal') {
+            document.documentElement.removeAttribute('data-text-size');
+          } else {
+            document.documentElement.setAttribute('data-text-size', val);
+          }
+          try {
+            localStorage.setItem('bhoomija-text-size', val);
+          } catch (e) {}
+        }
+        var decBtn = document.getElementById('text-size-dec');
+        var incBtn = document.getElementById('text-size-inc');
+        if (decBtn) decBtn.addEventListener('click', function () { setSizeIdx(getSizeIdx() - 1); });
+        if (incBtn) incBtn.addEventListener('click', function () { setSizeIdx(getSizeIdx() + 1); });
+
+        // Reading progress bar
+        var bar = document.getElementById('reading-progress-bar');
+        if (bar) {
+          var ticking = false;
+          var updateBar = function () {
+            ticking = false;
+            var docH = document.documentElement.scrollHeight - window.innerHeight;
+            var pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+            bar.style.width = pct.toFixed(1) + '%';
+          };
+          window.addEventListener('scroll', function () {
+            if (!ticking) {
+              ticking = true;
+              window.requestAnimationFrame(updateBar);
+            }
+          }, { passive: true });
+        }
+
+        // Native dialogs
+        function bindDialog(triggerId, dialogId) {
+          var trigger = document.getElementById(triggerId);
+          var dlg = document.getElementById(dialogId);
+          if (!trigger || !dlg || typeof dlg.showModal !== 'function') return;
+          trigger.addEventListener('click', function (ev) {
+            ev.preventDefault();
+            dlg.showModal();
+          });
+        }
+        bindDialog('mobile-menu-btn', 'mobile-menu-dialog');
+        bindDialog('mobile-contents-btn', 'mobile-contents-dialog');
+
+        document.querySelectorAll('[data-close-dialog]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var dlg = btn.closest('dialog');
+            if (dlg) dlg.close();
+          });
+        });
+
+        document.querySelectorAll('[data-toc-jump]').forEach(function (link) {
+          link.addEventListener('click', function () {
+            var dlg = link.closest('dialog');
+            if (dlg) dlg.close();
+          });
+        });
+
+        // Close "More" dropdown when clicking outside
+        var moreMenu = document.getElementById('more-menu-details');
+        if (moreMenu) {
+          document.addEventListener('click', function (e) {
+            if (moreMenu.hasAttribute('open') && !moreMenu.contains(e.target)) {
+              moreMenu.removeAttribute('open');
+            }
+          });
+        }
+
+        // Pagefind modal search + '/' shortcut
+        var searchDlg = document.getElementById('search-dialog');
+        var searchInput = document.getElementById('site-search-input');
+        var searchResults = document.getElementById('search-results');
+        var searchStatus = document.getElementById('search-status');
+        var pagefindInstance = null;
+
+        async function openSearchModal(ev) {
+          if (ev) ev.preventDefault();
+          if (!searchDlg || typeof searchDlg.showModal !== 'function') {
+            window.location.href = base + '/search/';
+            return;
+          }
+          searchDlg.showModal();
+          if (searchInput) searchInput.focus();
+          if (!pagefindInstance) {
+            try {
+              pagefindInstance = await import(base + '/pagefind/pagefind.js');
+              await pagefindInstance.init();
+            } catch (err) {
+              if (searchStatus) {
+                searchStatus.textContent = 'Search index is built on production build. Visit the Search page to browse.';
+              }
+            }
+          }
+        }
+
+        var dSearch = document.getElementById('desktop-search-trigger');
+        var mSearch = document.getElementById('mobile-search-btn');
+        if (dSearch) dSearch.addEventListener('click', openSearchModal);
+        if (mSearch) mSearch.addEventListener('click', openSearchModal);
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+            var tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+            if (tag !== 'input' && tag !== 'textarea' && tag !== 'select') {
+              openSearchModal(e);
+            }
+          }
+        });
+
+        if (searchInput) {
+          searchInput.addEventListener('input', async function () {
+            var q = searchInput.value.trim();
+            if (!q) {
+              if (searchResults) searchResults.innerHTML = '';
+              if (searchStatus) searchStatus.textContent = 'Type a word or name to search across every page.';
+              return;
+            }
+            if (!pagefindInstance) return;
+            var res = await pagefindInstance.debouncedSearch(q, {}, 120);
+            if (!res) return;
+            var items = await Promise.all(res.results.slice(0, 12).map(function (r) { return r.data(); }));
+            if (searchStatus) {
+              searchStatus.textContent = items.length === 0
+                ? 'No matches found for "' + q + '".'
+                : items.length + ' matching section' + (items.length === 1 ? '' : 's') + '.';
+            }
+            if (searchResults) {
+              searchResults.innerHTML = '';
+              items.forEach(function (item) {
+                var a = document.createElement('a');
+                a.href = item.url;
+                a.className = 'block p-3 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)] no-underline hover:border-[var(--color-sita)]';
+                var typeTag = (item.meta && item.meta.type) ? item.meta.type : 'Page';
+                var top = document.createElement('div');
+                top.className = 'flex items-center justify-between gap-2 mb-1';
+                var titleEl = document.createElement('span');
+                titleEl.className = 'font-semibold text-[var(--color-ink)]';
+                titleEl.textContent = (item.meta && item.meta.title) ? item.meta.title : item.url;
+                var badgeEl = document.createElement('span');
+                badgeEl.className = 'ui-text px-2 py-0.5 rounded bg-[var(--color-bg)] border border-[var(--color-border)] text-[var(--color-muted)]';
+                badgeEl.textContent = typeTag;
+                top.appendChild(titleEl);
+                top.appendChild(badgeEl);
+                var excerptEl = document.createElement('p');
+                excerptEl.className = 'ui-text text-[var(--color-muted)] mb-0';
+                excerptEl.innerHTML = item.excerpt || '';
+                a.appendChild(top);
+                a.appendChild(excerptEl);
+                a.addEventListener('click', function () {
+                  if (searchDlg) searchDlg.close();
+                });
+                searchResults.appendChild(a);
+              });
+            }
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

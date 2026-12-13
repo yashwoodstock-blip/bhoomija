@@ -1,0 +1,167 @@
+[
+  {
+    "id": "ch-01",
+    "order": 1,
+    "names": "Sita (Bhoomija, Maithili, Janaki, Vaidehi)",
+    "role": "The centre of the story",
+    "notes": "Earth-born (Bhoomija) from the furrow in Mithila, raised in Janaka's learned court. She never regrets anything, never despairs, refuses the Ayodhya throne in favour of the forest, and knows she is Maa Lakshmi.",
+    "group": "At the centre",
+    "badges": ["canon", "later", "design"],
+    "journeyIds": ["jr-01", "jr-03", "jr-19", "jr-32", "jr-47", "jr-55", "jr-58"],
+    "keyQuestionSlugs": ["chhaya-sita", "ravana-shield-abduction", "lakshmana-rekha", "sita-and-lakshmana"]
+  },
+  {
+    "id": "ch-02",
+    "order": 2,
+    "names": "Chhaya Sita",
+    "role": "The shadow Sita",
+    "notes": "Left behind at Panchavati while the real Sita stays safe with Agni (fire). She carries Sita's full memory and knowledge of the lila, thinks of herself as Sita, and lives through the abduction and Lanka until the fire ordeal.",
+    "group": "At the centre",
+    "badges": ["later", "design"],
+    "journeyIds": ["jr-30", "jr-55"],
+    "keyQuestionSlugs": ["chhaya-sita"]
+  },
+  {
+    "id": "ch-03",
+    "order": 3,
+    "names": "Rama",
+    "role": "Sita's husband and equal partner",
+    "notes": "Vishnu's avatar, who knows his divinity throughout as part of the lila. He is always just and never doubts Sita; his tenderness in care and his grief in separation are shown in full.",
+    "group": "At the centre",
+    "badges": ["canon", "later"],
+    "journeyIds": ["jr-08", "jr-10", "jr-14", "jr-19", "jr-35", "jr-55", "jr-58"],
+    "keyQuestionSlugs": ["chhaya-sita", "no-uttara-kanda"]
+  },
+  {
+    "id": "ch-04",
+    "order": 4,
+    "names": "Janaka and Sunayana",
+    "role": "Sita's parents in Mithila",
+    "notes": "Janaka is the philosopher-king who finds Sita in the furrow and raises her in a learned court; in the Yoga Vasishtha tradition he holds kingship without attachment (jivanmukta). Sunayana is Sita's mother in later tradition.",
+    "group": "Mithila",
+    "badges": ["canon", "later"],
+    "journeyIds": ["jr-01", "jr-02", "jr-05", "jr-10", "jr-24"],
+    "keyQuestionSlugs": ["the-family"]
+  },
+  {
+    "id": "ch-05",
+    "order": 5,
+    "names": "Urmila, Mandavi, and Shrutakirti",
+    "role": "Sita's sister and cousins",
+    "notes": "Urmila is Sita's sister and closest friend. Their cousins Mandavi and Shrutakirti belong to the same close family circle and are married in the four weddings at Mithila.",
+    "group": "Mithila",
+    "badges": ["design"],
+    "journeyIds": ["jr-04", "jr-10", "jr-11", "jr-13"],
+    "keyQuestionSlugs": ["the-family"]
+  },
+  {
+    "id": "ch-06",
+    "order": 6,
+    "names": "Lakshmana",
+    "role": "Sita's devoted younger brother-in-law (devara)",
+    "notes": "His bond with Sita is warm sibling and mother-son affection (vatsalya), grounded in Sumitra's instruction to see Sita as his mother. He serves both Rama and Sita faithfully and does not know of the Chhaya Sita swap.",
+    "group": "Ayodhya",
+    "badges": ["canon", "design"],
+    "journeyIds": ["jr-13", "jr-21", "jr-30", "jr-33", "jr-52"],
+    "keyQuestionSlugs": ["sita-and-lakshmana", "lakshmana-rekha", "chhaya-sita"]
+  },
+  {
+    "id": "ch-07",
+    "order": 7,
+    "names": "Bharata and Shatrughna",
+    "role": "Rama's brothers and Sita's brothers-in-law",
+    "notes": "Part of the warm Ayodhya household. Bharata visits Chitrakoot in grief, finds the crushed kusha grass where Rama and Sita slept, and later welcomes them home; Shatrughna honours Sita on their return.",
+    "group": "Ayodhya",
+    "badges": [],
+    "journeyIds": ["jr-13", "jr-24", "jr-57"],
+    "keyQuestionSlugs": ["the-family", "kaikeyi"]
+  },
+  {
+    "id": "ch-08",
+    "order": 8,
+    "names": "Dasharatha, Kausalya, Kaikeyi, Sumitra, and Manthara",
+    "role": "The elders and court of Ayodhya",
+    "notes": "Dasharatha and his three queens welcome the four brides together without segregation. Following Tulsidas, Kaikeyi's boon is the devas' plan working through Manthara, so Kaikeyi acts as a vessel and carries no moral stain.",
+    "group": "Ayodhya",
+    "badges": ["canon", "later"],
+    "journeyIds": ["jr-12", "jr-18", "jr-19", "jr-24", "jr-57"],
+    "keyQuestionSlugs": ["kaikeyi", "the-family"]
+  },
+  {
+    "id": "ch-09",
+    "order": 9,
+    "names": "Vishwamitra, Vasishtha, and Parashurama",
+    "role": "Sages and teachers",
+    "notes": "Vishwamitra escorts Rama and Lakshmana to Mithila. Vasishtha offers Sita the throne of Ayodhya before the exile. Parashurama confronts Rama in Janaka's hall, recognises him as Vishnu, and departs.",
+    "group": "Mithila",
+    "badges": [],
+    "journeyIds": ["jr-07", "jr-08", "jr-19"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "ch-10",
+    "order": 10,
+    "names": "Anasuya, Atri, Sharabhanga, Sutikshna, and Agastya",
+    "role": "Sages of the forest ashrams",
+    "notes": "At Atri's ashram, Anasuya honours Sita with gifts and listens as Sita tells the story of her birth and marriage. Sharabhanga, Sutikshna, and Agastya mark the forest years; Agastya gives divine weapons and directs them to Panchavati.",
+    "group": "Forest and rivers",
+    "badges": [],
+    "journeyIds": ["jr-25", "jr-26", "jr-28"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "ch-11",
+    "order": 11,
+    "names": "Guha and Kevat",
+    "role": "Friends at the Ganga",
+    "notes": "Guha welcomes them on the bank of the Ganga and keeps watch beside Lakshmana while Rama and Sita sleep on grass. Kevat ferries them across, and Sita quietly removes her ring to pay him because Rama has nothing to give.",
+    "group": "Forest and rivers",
+    "badges": [],
+    "journeyIds": ["jr-21"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "ch-12",
+    "order": 12,
+    "names": "Jatayu, Shurpanakha, Khara, and Maricha",
+    "role": "Key figures of the Dandaka forest and Panchavati",
+    "notes": "Jatayu is an aged friend and guardian to whom Rama entrusts Sita and who dies defending her. Shurpanakha and Khara trigger conflict briefly; Maricha takes the form of the golden deer and imitates Rama's cry.",
+    "group": "Forest and rivers",
+    "badges": [],
+    "journeyIds": ["jr-29", "jr-31", "jr-32", "jr-33", "jr-34", "jr-39"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "ch-13",
+    "order": 13,
+    "names": "Ravana, Mandodari, Trijata, and Hanuman",
+    "role": "Lanka and the messenger of Rama",
+    "notes": "Ravana is a plain villain driven by lust and his own nature, never able to touch Sita. Mandodari is his queen. Trijata (Vibhishana's daughter in Kamban) befriends Sita in captivity and shares her omen-dream and knowledge of Brahma's curse. Hanuman brings Rama's ring, witnesses Sita's intellect, and carries her crest jewel back.",
+    "group": "Lanka and allies",
+    "badges": ["canon", "later", "design"],
+    "journeyIds": ["jr-34", "jr-41", "jr-42", "jr-45", "jr-47", "jr-48", "jr-49", "jr-53", "jr-54", "jr-58"],
+    "keyQuestionSlugs": ["ravana-shield-abduction", "lakshmana-rekha"]
+  },
+  {
+    "id": "ch-14",
+    "order": 14,
+    "names": "Sarama and Dhanyamalini",
+    "role": "Women inside Lanka",
+    "notes": "Sarama is Sita's fearless friend among her guards, exposing Ravana's severed-head illusion and reporting on Ravana's council at Sita's request. Dhanyamalini is Ravana's consort, who draws him away from Sita and warns that desire for an unwilling woman brings only pain.",
+    "group": "Lanka and allies",
+    "badges": ["canon"],
+    "journeyIds": ["jr-43", "jr-46"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "ch-15",
+    "order": 15,
+    "names": "Sugriva, Vali, Vibhishana, Matali, Garuda, and Agni",
+    "role": "Allies, divine helpers, and Agni",
+    "notes": "Sugriva allies with Rama; Vali recognises Rama's divinity in his final moments. Vibhishana joins Rama and later brings Sita forward before the assembly. Matali reminds Rama of the Brahma weapon; Garuda frees them from the serpent noose; Agni (fire) keeps the real Sita safe and returns her unharmed.",
+    "group": "Lanka and allies",
+    "badges": ["canon", "later"],
+    "journeyIds": ["jr-30", "jr-40", "jr-52", "jr-53", "jr-55"],
+    "keyQuestionSlugs": ["chhaya-sita"]
+  }
+]

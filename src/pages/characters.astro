@@ -1,0 +1,178 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BadgeList from '../components/BadgeList.astro';
+import RichText from '../components/RichText.astro';
+import Motif from '../components/Motif.astro';
+import { loadAllSiteData } from '../lib/site-data';
+import sitePages from '../content/data/site-pages.json';
+import { withBase } from '../lib/url';
+
+const data = await loadAllSiteData();
+const { charactersExtra } = sitePages;
+
+const journeyMap = new Map(data.journeyItems.map((j) => [j.id, j]));
+const kqMap = new Map(data.keyQuestions.map((k) => [k.slug, k]));
+
+const groups = ['At the centre', 'Mithila', 'Ayodhya', 'Forest and rivers', 'Lanka and allies'] as const;
+
+const toc = [
+  { id: 'family-tree', label: 'Family tree' },
+  { id: 'sita-names', label: "Sita's names" },
+  { id: 'character-directory', label: 'All 15 character entries' },
+];
+---
+
+<BaseLayout
+  title="Characters"
+  description={charactersExtra.whatYouWillLearn}
+  pageType="Characters"
+  toc={toc}
+  prevPage={{ label: 'How This Is Told', href: '/how-this-is-told/' }}
+  nextPage={{ label: 'Short Stories', href: '/short-stories/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="ring" tone="neutral" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-muted)]">People in the story</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">Characters</h1>
+    <p class="mb-0"><RichText text={charactersExtra.whatYouWillLearn} /></p>
+  </header>
+
+  <section id="family-tree" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="tree-heading">
+    <h2 id="tree-heading" class="mb-2">Family tree</h2>
+    <p class="ui-text text-[var(--color-muted)] mb-4">
+      <RichText text={charactersExtra.familyTreeNote} />
+    </p>
+    <div class="p-4 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+      <svg
+        viewBox="0 0 680 310"
+        class="w-full h-auto"
+        role="img"
+        aria-label="Schematic family tree showing Mithila (Janaka and Sunayana with Sita, Urmila, Mandavi, and Shrutakirti) united through the four weddings with Ayodhya (Dasharatha, Kausalya, Kaikeyi, Sumitra with Rama, Lakshmana, Bharata, and Shatrughna)"
+      >
+        <g fill="none" stroke="#5C564C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <!-- Mithila parents to children -->
+          <rect x="40" y="20" width="230" height="44" rx="6" fill="#FBFAF7" stroke="#2F5D46" />
+          <line x1="155" y1="64" x2="155" y2="96" />
+          <line x1="80" y1="96" x2="230" y2="96" />
+          <line x1="80" y1="96" x2="80" y2="120" />
+          <line x1="155" y1="96" x2="155" y2="120" />
+          <line x1="230" y1="96" x2="230" y2="120" stroke-dasharray="4 3" />
+
+          <!-- Mithila boxes -->
+          <rect x="35" y="120" width="90" height="42" rx="6" fill="#EAF1ED" stroke="#2F5D46" />
+          <rect x="132" y="120" width="66" height="42" rx="6" fill="#FBFAF7" />
+          <rect x="206" y="120" width="92" height="54" rx="6" fill="#FBFAF7" stroke-dasharray="4 3" />
+
+          <!-- Ayodhya parents to sons -->
+          <rect x="370" y="20" width="275" height="58" rx="6" fill="#FBFAF7" stroke="#8E3B52" />
+          <line x1="507" y1="78" x2="507" y2="96" />
+          <line x1="405" y1="96" x2="610" y2="96" />
+          <line x1="405" y1="96" x2="405" y2="120" />
+          <line x1="473" y1="96" x2="473" y2="120" />
+          <line x1="541" y1="96" x2="541" y2="120" />
+          <line x1="610" y1="96" x2="610" y2="120" />
+
+          <!-- Ayodhya boxes -->
+          <rect x="368" y="120" width="74" height="42" rx="6" fill="#F5EAEF" stroke="#8E3B52" />
+          <rect x="448" y="120" width="72" height="42" rx="6" fill="#FBFAF7" />
+          <rect x="526" y="120" width="58" height="42" rx="6" fill="#FBFAF7" />
+          <rect x="590" y="120" width="72" height="42" rx="6" fill="#FBFAF7" />
+
+          <!-- Rama & Sita marriage bridge -->
+          <path d="M80 162 L80 218 L405 218 L405 162" stroke="#8E3B52" />
+          <rect x="160" y="198" width="165" height="38" rx="6" fill="#FBFAF7" stroke="#8E3B52" />
+
+          <!-- Four weddings note -->
+          <line x1="170" y1="262" x2="510" y2="262" stroke-dasharray="3 3" />
+        </g>
+
+        <g font-family="Source Sans 3, sans-serif" fill="#22201C" text-anchor="middle">
+          <text x="155" y="40" font-size="13" font-weight="600">Mithila: Janaka &amp; Sunayana</text>
+          <text x="155" y="55" font-size="11" fill="#5C564C">Parents (Sunayana: later tradition)</text>
+
+          <text x="80" y="145" font-size="13" font-weight="600" fill="#1F4331">Sita</text>
+          <text x="165" y="145" font-size="12">Urmila</text>
+          <text x="252" y="141" font-size="11">Mandavi &amp;</text>
+          <text x="252" y="156" font-size="11">Shrutakirti</text>
+          <text x="252" y="169" font-size="10" fill="#5C564C">(cousins)</text>
+
+          <text x="507" y="40" font-size="13" font-weight="600">Ayodhya: Dasharatha</text>
+          <text x="507" y="57" font-size="11" fill="#5C564C">Kausalya · Kaikeyi · Sumitra</text>
+          <text x="507" y="71" font-size="10" fill="#5C564C">(open, egalitarian family)</text>
+
+          <text x="405" y="145" font-size="13" font-weight="600" fill="#6D283C">Rama</text>
+          <text x="484" y="145" font-size="12">Lakshmana</text>
+          <text x="555" y="145" font-size="12">Bharata</text>
+          <text x="626" y="145" font-size="11">Shatrughna</text>
+
+          <text x="242" y="216" font-size="12" font-weight="600" fill="#6D283C">Rama &amp; Sita</text>
+          <text x="242" y="230" font-size="10.5" fill="#5C564C">Equal partners in dharma</text>
+
+          <text x="340" y="284" font-size="11.5" fill="#5C564C">
+            Four weddings unite Mithila and Ayodhya; Sumitra instructs Lakshmana to see Sita as his mother
+          </text>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section id="sita-names" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="names-heading">
+    <h2 id="names-heading" class="mb-3">Sita's names</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+      {charactersExtra.sitaNames.map((n) => (
+        <div class="p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+          <p class="font-semibold text-[var(--color-ink)] mb-0.5">
+            {n.name} <span class="ui-text font-normal text-[var(--color-sita-ink)]">({n.meaning})</span>
+          </p>
+          <p class="ui-text text-[var(--color-muted)] mb-0"><RichText text={n.note} /></p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="character-directory" class="pt-7" aria-labelledby="dir-heading">
+    <h2 id="dir-heading" class="mb-4">All 15 character entries</h2>
+    <div class="space-y-8">
+      {groups.map((grp) => {
+        const rows = data.characters.filter((c) => c.group === grp);
+        return (
+          <div>
+            <h3 class="text-[var(--text-lg)] mb-3 pb-2 border-b border-[var(--color-border)]">{grp}</h3>
+            <div class="space-y-3">
+              {rows.map((c) => (
+                <article id={c.id} class="p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+                  <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+                    <h4 class="font-semibold text-[var(--text-base)] text-[var(--color-ink)] m-0">
+                      {c.names}
+                    </h4>
+                    {c.badges.length > 0 && <BadgeList badges={c.badges} />}
+                  </div>
+                  <p class="ui-text text-[var(--color-sita-ink)] font-semibold mb-1.5">{c.role}</p>
+                  <p class="mb-2"><RichText text={c.notes} /></p>
+                  {(c.journeyIds.length > 0 || c.keyQuestionSlugs.length > 0) && (
+                    <div class="flex flex-wrap gap-2">
+                      {c.journeyIds.map((jid) => {
+                        const j = journeyMap.get(jid);
+                        return j ? (
+                          <a href={withBase(`/the-journey/#${j.id}`)} class="ui-text">Journey #{j.number}</a>
+                        ) : null;
+                      })}
+                      {c.keyQuestionSlugs.map((slug) => {
+                        const kq = kqMap.get(slug);
+                        return kq ? (
+                          <a href={withBase(`/key-questions/${kq.slug}/`)} class="ui-text">{kq.title}</a>
+                        ) : null;
+                      })}
+                    </div>
+                  )}
+                </article>
+              ))}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  </section>
+</BaseLayout>

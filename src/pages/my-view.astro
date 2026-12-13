@@ -1,0 +1,93 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EntryCard from '../components/EntryCard.astro';
+import OpenAllToggle from '../components/OpenAllToggle.astro';
+import RichText from '../components/RichText.astro';
+import Motif from '../components/Motif.astro';
+import { loadAllSiteData } from '../lib/site-data';
+import sitePages from '../content/data/site-pages.json';
+import { withBase } from '../lib/url';
+
+const data = await loadAllSiteData();
+const { myView } = sitePages;
+
+const toc = [
+  { id: 'viewpoint-brief', label: 'Twelve convictions (1 to 12)' },
+  { id: 'divinity-and-lila', label: 'Divinity and the lila' },
+  { id: 'two-cores', label: 'The two cores' },
+  { id: 'the-ending', label: 'Why it ends in joy' },
+];
+---
+
+<BaseLayout
+  title="My View"
+  description={myView.whatYouWillLearn}
+  pageType="My View"
+  toc={toc}
+  prevPage={{ label: 'Home', href: '/' }}
+  nextPage={{ label: 'The Journey', href: '/the-journey/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="furrow" tone="sita" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-sita-ink)]">Viewpoint overview</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">My View</h1>
+    <p class="mb-0"><RichText text={myView.whatYouWillLearn} /></p>
+    <OpenAllToggle />
+  </header>
+
+  <section id="viewpoint-brief" class="pt-6" aria-labelledby="vp-heading">
+    <h2 id="vp-heading" class="mb-2">Twelve convictions that guide this view</h2>
+    <p class="ui-text text-[var(--color-muted)] mb-4">
+      Each point states what I hold, followed by its fuller context and links into the story.
+    </p>
+    <div>
+      {data.viewpoint.map((vp) => (
+        <EntryCard
+          id={vp.id}
+          numberLabel={`${vp.order}.`}
+          title={vp.title}
+          summary={vp.summary}
+          detail={vp.detail}
+          badges={vp.badges}
+          crossLinks={vp.relatedLinks}
+        />
+      ))}
+    </div>
+  </section>
+
+  <section id="divinity-and-lila" class="py-8 border-b border-[var(--color-border)]" aria-labelledby="divinity-heading">
+    <h2 id="divinity-heading" class="mb-3">Divinity and the lila</h2>
+    <p class="mb-4"><RichText text={myView.divinity.summary} /></p>
+    <ul class="space-y-3 pl-5 mb-4">
+      {myView.divinity.rules.map((r) => (
+        <li id={r.id}><RichText text={r.text} /></li>
+      ))}
+    </ul>
+    <p class="mb-3"><RichText text={myView.divinity.plotTurns} /></p>
+    <p class="mb-0 ui-text text-[var(--color-muted)]"><RichText text={myView.divinity.teachings} /></p>
+  </section>
+
+  <section id="two-cores" class="py-8 border-b border-[var(--color-border)]" aria-labelledby="cores-heading">
+    <h2 id="cores-heading" class="mb-3">The two cores: Sita's mind and their love</h2>
+    <p class="mb-4"><RichText text={myView.twoCores.intro} /></p>
+    <ul class="space-y-2.5 pl-5 mb-4">
+      {myView.twoCores.points.map((pt) => (
+        <li><RichText text={pt} /></li>
+      ))}
+    </ul>
+    <div class="flex flex-wrap gap-3">
+      <a href={withBase('/sita/')} class="btn-secondary">Explore Sita's Worldview →</a>
+      <a href={withBase('/rama-and-sita/')} class="btn-secondary">Explore Rama and Sita →</a>
+    </div>
+  </section>
+
+  <section id="the-ending" class="pt-8" aria-labelledby="ending-heading">
+    <h2 id="ending-heading" class="mb-3">Why it ends in Rama Rajya</h2>
+    <p class="mb-4"><RichText text={myView.ending.summary} /></p>
+    <a href={withBase('/key-questions/no-uttara-kanda/')} class="ui-text font-semibold">
+      Read: Why there is no Uttara Kanda →
+    </a>
+  </section>
+</BaseLayout>

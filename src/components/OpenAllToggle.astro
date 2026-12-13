@@ -1,0 +1,40 @@
+---
+export interface Props {
+  label?: string;
+}
+const { label = 'Open all details' } = Astro.props;
+---
+
+<div class="my-4 hidden js-only-open-all" data-open-all-wrap>
+  <button
+    type="button"
+    class="btn-secondary min-h-[44px]"
+    data-open-all-btn
+    aria-pressed="false"
+  >
+    {label}
+  </button>
+</div>
+
+<script is:inline>
+  (function () {
+    document.querySelectorAll('[data-open-all-wrap]').forEach(function (wrap) {
+      wrap.classList.remove('hidden');
+      var btn = wrap.querySelector('[data-open-all-btn]');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var expanded = btn.getAttribute('aria-pressed') === 'true';
+        var next = !expanded;
+        document.querySelectorAll('main details.entry-details').forEach(function (d) {
+          if (next) {
+            d.setAttribute('open', '');
+          } else {
+            d.removeAttribute('open');
+          }
+        });
+        btn.setAttribute('aria-pressed', String(next));
+        btn.textContent = next ? 'Close all details' : 'Open all details';
+      });
+    });
+  })();
+</script>

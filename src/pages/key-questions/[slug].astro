@@ -1,0 +1,108 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BadgeList from '../../components/BadgeList.astro';
+import RichText from '../../components/RichText.astro';
+import { loadAllSiteData } from '../../lib/site-data';
+import { withBase } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const data = await loadAllSiteData();
+  return data.keyQuestions.map((kq, index) => ({
+    params: { slug: kq.slug },
+    props: {
+      kq,
+      prevKq: index > 0 ? data.keyQuestions[index - 1] : null,
+      nextKq: index < data.keyQuestions.length - 1 ? data.keyQuestions[index + 1] : null,
+      allJourney: data.journeyItems,
+      allDepartures: data.departures,
+    },
+  }));
+}
+
+const { kq, prevKq, nextKq, allJourney, allDepartures } = Astro.props;
+
+const toc = kq.sections.map((s) => ({ id: s.id, label: s.heading }));
+const journeyMap = new Map(allJourney.map((j) => [j.id, j]));
+const depMap = new Map(allDepartures.map((d) => [d.id, d]));
+
+const prevPage = prevKq
+  ? { label: prevKq.title, href: `/key-questions/${prevKq.slug}/` }
+  : { label: 'Key Questions', href: '/key-questions/' };
+const nextPage = nextKq
+  ? { label: nextKq.title, href: `/key-questions/${nextKq.slug}/` }
+  : { label: 'Where I Differ', href: '/where-i-differ/' };
+---
+
+<BaseLayout
+  title={kq.title}
+  description={kq.intro}
+  pageType="Key Question"
+  toc={toc}
+  prevPage={prevPage}
+  nextPage={nextPage}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]" id={kq.id}>
+    <p class="ui-text mb-2">
+      <a href={withBase('/key-questions/')}>← All Key Questions</a>
+    </p>
+    <h1 data-pagefind-meta="title" class="mb-3">{kq.question}</h1>
+    <p class="mb-3"><RichText text={kq.intro} /></p>
+    <div class="mb-4"><BadgeList badges={kq.badges} /></div>
+    <div class="bg-[var(--color-surface)] border border-[var(--color-border)] rounded-[var(--radius-sm)] p-4">
+      <p class="ui-text font-semibold text-[var(--color-sita-ink)] mb-1">Answer in brief</p>
+      <p class="mb-0"><RichText text={kq.summary} /></p>
+    </div>
+  </header>
+
+  <div class="divide-y divide-[var(--color-border)]">
+    {kq.sections.map((sec) => (
+      <section id={sec.id} class="py-7" aria-labelledby={`${sec.id}-heading`}>
+        <h2 id={`${sec.id}-heading`} class="mb-3">{sec.heading}</h2>
+        {sec.badges.length > 0 && (
+          <div class="mb-3"><BadgeList badges={sec.badges} /></div>
+        )}
+        <div class="space-y-3">
+          {sec.paragraphs.map((p) => (
+            <p><RichText text={p} /></p>
+          ))}
+        </div>
+        {sec.bullets.length > 0 && (
+          <ul class="space-y-2.5 pl-5 mt-3">
+            {sec.bullets.map((b) => (
+              <li><RichText text={b} /></li>
+            ))}
+          </ul>
+        )}
+        {sec.sourceRef && (
+          <p class="ui-text text-[var(--color-muted)] mt-3 mb-0">
+            <strong>Source:</strong> {sec.sourceRef}
+          </p>
+        )}
+      </section>
+    ))}
+  </div>
+
+  {(kq.journeyIds.length > 0 || kq.departureIds.length > 0) && (
+    <section class="pt-7 border-t border-[var(--color-border)]" aria-label="Connected entries">
+      <h2 class="mb-3">Connected in this site</h2>
+      <div class="flex flex-wrap gap-2">
+        {kq.journeyIds.map((jid) => {
+          const j = journeyMap.get(jid);
+          return j ? (
+            <a href={withBase(`/the-journey/#${j.id}`)} class="btn-secondary">
+              Journey #{j.number}: {j.title}
+            </a>
+          ) : null;
+        })}
+        {kq.departureIds.map((did) => {
+          const d = depMap.get(did);
+          return d ? (
+            <a href={withBase(`/where-i-differ/#${d.id}`)} class="btn-secondary">
+              Departure #{d.order}
+            </a>
+          ) : null;
+        })}
+      </div>
+    </section>
+  )}
+</BaseLayout>

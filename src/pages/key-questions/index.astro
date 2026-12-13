@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BadgeList from '../../components/BadgeList.astro';
+import RichText from '../../components/RichText.astro';
+import Motif from '../../components/Motif.astro';
+import { loadAllSiteData } from '../../lib/site-data';
+import { withBase } from '../../lib/url';
+
+const data = await loadAllSiteData();
+---
+
+<BaseLayout
+  title="Key Questions"
+  description="Clear answers to the seven questions readers ask most about my view of the Ramayana."
+  pageType="Key Questions"
+  prevPage={{ label: 'Sources', href: '/sources/' }}
+  nextPage={{ label: 'Chhaya Sita', href: '/key-questions/chhaya-sita/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="crest-jewel" tone="sita" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-sita-ink)]">Seven focused answers</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">Key Questions</h1>
+    <p class="mb-0">
+      Here you will find plain, direct answers to the seven questions readers ask most: why there is a Chhaya Sita, why Ravana could never touch Sita, the Lakshmana Rekha, Kaikeyi, the royal family, Sita and Lakshmana, and why there is no Uttara Kanda.
+    </p>
+  </header>
+
+  <section class="pt-6 space-y-4" aria-label="List of key questions">
+    {data.keyQuestions.map((kq) => (
+      <article id={kq.id} class="p-5 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+          <h2 class="text-[var(--text-lg)]">
+            <a href={withBase(`/key-questions/${kq.slug}/`)} class="text-[var(--color-ink)] no-underline hover:underline">
+              {kq.order}. {kq.question}
+            </a>
+          </h2>
+          <BadgeList badges={kq.badges} />
+        </div>
+        <p class="mb-3"><RichText text={kq.summary} /></p>
+        <a href={withBase(`/key-questions/${kq.slug}/`)} class="ui-text font-semibold">
+          Read full answer →
+        </a>
+      </article>
+    ))}
+  </section>
+</BaseLayout>

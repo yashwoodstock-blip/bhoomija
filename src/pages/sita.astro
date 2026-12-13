@@ -1,0 +1,143 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EntryCard from '../components/EntryCard.astro';
+import OpenAllToggle from '../components/OpenAllToggle.astro';
+import RichText from '../components/RichText.astro';
+import Motif from '../components/Motif.astro';
+import BadgeList from '../components/BadgeList.astro';
+import { loadAllSiteData } from '../lib/site-data';
+import sitePages from '../content/data/site-pages.json';
+import { withBase } from '../lib/url';
+
+const data = await loadAllSiteData();
+const { sitaIntro } = sitePages;
+
+const toc = [
+  { id: 'origin', label: 'Origin: Bhoomija' },
+  { id: 'identity-and-character', label: 'Identity, character, and skill' },
+  { id: 'worldview-map', label: 'The 33 worldview scenes' },
+  { id: 'sita-testimony', label: 'Her own testimony' },
+];
+
+const journeyMap = new Map(data.journeyItems.map((j) => [j.id, j]));
+const loveMap = new Map(data.loveMoments.map((l) => [l.id, l]));
+const depMap = new Map(data.departures.map((d) => [d.id, d]));
+const charMap = new Map(data.characters.map((c) => [c.id, c]));
+const kqMap = new Map(data.keyQuestions.map((k) => [k.slug, k]));
+---
+
+<BaseLayout
+  title="Sita"
+  description={sitaIntro.whatYouWillLearn}
+  pageType="Sita's Worldview"
+  toc={toc}
+  prevPage={{ label: 'The Journey', href: '/the-journey/' }}
+  nextPage={{ label: 'Rama and Sita', href: '/rama-and-sita/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="leaf" tone="sita" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-sita-ink)]">Core One: Sita's worldview</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">Sita</h1>
+    <p class="mb-0"><RichText text={sitaIntro.whatYouWillLearn} /></p>
+    <OpenAllToggle />
+  </header>
+
+  <section id="origin" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="origin-heading">
+    <h2 id="origin-heading" class="mb-3">{sitaIntro.origin.heading}</h2>
+    <div class="mb-3">
+      <BadgeList badges={['canon', 'comment']} core="C1" />
+    </div>
+    <p class="mb-3"><RichText text={sitaIntro.origin.body} /></p>
+    <div class="bg-[var(--color-surface)] border border-[var(--color-border)] rounded-[var(--radius-sm)] p-4">
+      <p class="ui-text font-semibold text-[var(--color-love-ink)] mb-1">Attributed commentary on Sita's nature</p>
+      <p class="ui-text mb-0"><RichText text={sitaIntro.origin.attributedIdentity} /></p>
+    </div>
+  </section>
+
+  <section id="identity-and-character" class="py-7 border-b border-[var(--color-border)] space-y-6" aria-labelledby="char-heading">
+    <h2 id="char-heading">Identity, character, skill, and steadiness</h2>
+
+    <div id={sitaIntro.identity.id}>
+      <h3 class="text-[var(--text-lg)] mb-1.5">{sitaIntro.identity.heading}</h3>
+      <p class="mb-0"><RichText text={sitaIntro.identity.body} /></p>
+    </div>
+
+    <div id={sitaIntro.character.id}>
+      <h3 class="text-[var(--text-lg)] mb-1.5">{sitaIntro.character.heading}</h3>
+      <div class="mb-2"><BadgeList badges={['design']} /></div>
+      <p class="mb-0"><RichText text={sitaIntro.character.body} /></p>
+    </div>
+
+    <div id={sitaIntro.skill.id}>
+      <h3 class="text-[var(--text-lg)] mb-1.5">{sitaIntro.skill.heading}</h3>
+      <div class="mb-2"><BadgeList badges={['canon', 'later', 'design']} /></div>
+      <p class="mb-0"><RichText text={sitaIntro.skill.body} /></p>
+    </div>
+
+    <div id={sitaIntro.noRegret.id}>
+      <h3 class="text-[var(--text-lg)] mb-1.5">{sitaIntro.noRegret.heading}</h3>
+      <div class="mb-2"><BadgeList badges={['design']} /></div>
+      <p class="mb-0"><RichText text={sitaIntro.noRegret.body} /></p>
+    </div>
+  </section>
+
+  <section id="worldview-map" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="wv-heading">
+    <h2 id="wv-heading" class="mb-2">Thirty-three scenes showing Sita's mind</h2>
+    <p class="ui-text text-[var(--color-muted)] mb-4">
+      Every scene below carries Sita's own worldview, philosophy, compassion, or courage in full.
+    </p>
+    <div>
+      {data.worldview.map((wv) => {
+        const links = [
+          ...wv.journeyIds.map((jid) => {
+            const j = journeyMap.get(jid);
+            return j ? { label: `Journey #${j.number}`, href: `/the-journey/#${j.id}` } : null;
+          }),
+          ...wv.loveIds.map((lid) => {
+            const l = loveMap.get(lid);
+            return l ? { label: `Love #${l.order}`, href: `/rama-and-sita/#${l.id}` } : null;
+          }),
+          ...wv.departureIds.map((did) => {
+            const d = depMap.get(did);
+            return d ? { label: `Departure #${d.order}`, href: `/where-i-differ/#${d.id}` } : null;
+          }),
+          ...wv.keyQuestionSlugs.map((slug) => {
+            const kq = kqMap.get(slug);
+            return kq ? { label: kq.title, href: `/key-questions/${kq.slug}/` } : null;
+          }),
+          ...wv.characterIds.map((cid) => {
+            const ch = charMap.get(cid);
+            return ch ? { label: ch.names.split(',')[0].split(' (')[0], href: `/characters/#${ch.id}` } : null;
+          }),
+        ].filter((x): x is { label: string; href: string } => x !== null);
+
+        return (
+          <EntryCard
+            id={wv.id}
+            numberLabel={`${wv.order}.`}
+            title={wv.title}
+            summary={wv.summary}
+            detail={wv.detail}
+            sourceRef={wv.sourceRef}
+            badges={wv.badges}
+            core="C1"
+            commentaries={wv.commentaries}
+            crossLinks={links}
+          />
+        );
+      })}
+    </div>
+  </section>
+
+  <section id="sita-testimony" class="pt-7" aria-labelledby="testimony-heading">
+    <h2 id="testimony-heading" class="mb-3">Sita's own testimony in Lanka</h2>
+    <p class="mb-3">
+      In Kamban's Choodamani Padalam, Sita tells Hanuman directly that she holds the power to burn any world that breaks dharma with her words, yet refrains so as not to dim Rama's bow. She testifies plainly that Ravana never touched her body and instead uprooted the entire hermitage Lakshmana built.
+    </p>
+    <a href={withBase('/key-questions/ravana-shield-abduction/')} class="ui-text font-semibold">
+      Read full section: Ravana, the shield and the abduction →
+    </a>
+  </section>
+</BaseLayout>

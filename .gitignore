@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.astro/
+artifacts/
+test-results/
+playwright-report/
+.DS_Store
+Thumbs.db
+
+# Private working documents (kept local, never published)
+verify-list.md
+content/source/
+.agents/

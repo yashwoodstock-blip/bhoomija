@@ -1,0 +1,51 @@
+---
+export type BadgeType = 'canon' | 'later' | 'design' | 'invented' | 'comment';
+export type CoreType = 'C1' | 'C2' | 'both' | 'none';
+
+export interface CommentaryItem {
+  id?: string;
+  commentator: string;
+  work?: string;
+  note: string;
+}
+
+export interface Props {
+  badges?: BadgeType[];
+  core?: CoreType;
+  commentaries?: CommentaryItem[];
+}
+
+const { badges = [], core = 'none', commentaries = [] } = Astro.props;
+
+const badgeLabels: Record<BadgeType, string> = {
+  canon: 'Valmiki',
+  later: 'Later tradition',
+  design: 'My choice',
+  invented: 'Gap filled',
+  comment: 'Commentary',
+};
+---
+
+{(core !== 'none' || badges.length > 0 || commentaries.length > 0) && (
+  <div class="badge-row" role="group" aria-label="Source and theme labels">
+    {(core === 'C1' || core === 'both') && (
+      <span class="badge badge--sita">Sita's worldview</span>
+    )}
+    {(core === 'C2' || core === 'both') && (
+      <span class="badge badge--love">Rama and Sita's love</span>
+    )}
+    {badges.map((b) => (
+      <span class={`badge badge--${b}`}>
+        {badgeLabels[b]}
+      </span>
+    ))}
+    {commentaries.length > 0 && (
+      <span class="badge badge--comment">Commentary</span>
+    )}
+    {commentaries.length > 0 && (
+      <span class="ui-text muted">
+        ({commentaries.map((c) => c.work ? `${c.commentator}, ${c.work}` : c.commentator).join('; ')})
+      </span>
+    )}
+  </div>
+)}

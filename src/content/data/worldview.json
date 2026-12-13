@@ -1,0 +1,650 @@
+[
+  {
+    "id": "wv-01",
+    "order": 1,
+    "title": "The learned court of Mithila and the childhood bow",
+    "summary": "Sita grows up in Janaka's philosophical court, where her intellect and quiet strength appear long before she meets Rama.",
+    "detail": [
+      "Janaka is a philosopher-king who holds power without inner attachment, a jivanmukta in the Yoga Vasishtha tradition. Growing up in Mithila's learned court shapes Sita's questioning mind and her light hold on palaces and jewels.",
+      "In later devotional tradition, Sita effortlessly lifts Shiva's great bow while playing as a child. Here that moment shows both her innate strength and, within the divine play (lila), that she is Maa Lakshmi."
+    ],
+    "sourceRef": "Later devotional tradition; Yoga Vasishtha tradition",
+    "badges": ["later", "design"],
+    "commentaries": [
+      {
+        "id": "com-used-10",
+        "commentator": "Chinmaya Mission",
+        "work": "Jivanmukti Viveka study (Yoga Vasishtha)",
+        "note": "Janaka as the jivanmukta who holds kingship without attachment explains Sita's lightness toward jewels and thrones."
+      }
+    ],
+    "journeyIds": ["jr-01", "jr-02", "jr-03"],
+    "loveIds": [],
+    "departureIds": ["dep-04", "dep-41"],
+    "characterIds": ["ch-01", "ch-04"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-02",
+    "order": 2,
+    "title": "Her argument to go to the forest, and her words to Kausalya",
+    "summary": "Sita chooses the forest beside Rama rather than staying in palace comfort, insisting that a wife's place is shared destiny.",
+    "detail": [
+      "When Rama warns her of forest hardships, Sita argues calmly and firmly that a partner in dharma (right living) shares one life with her husband. She chooses to go; she is never swept along.",
+      "In her farewell to Rama's mother, Kausalya, Sita says she cannot leave Rama any more than moonlight leaves the moon, and that without her husband she would be like a lute without strings or a chariot without wheels. Only these images of love are told; lines about wifely obedience are left out."
+    ],
+    "sourceRef": "Valmiki, Ayodhya Kanda 26 to 30 and 39; Tulsidas, Ayodhya Kanda",
+    "badges": ["canon", "later"],
+    "commentaries": [
+      {
+        "id": "com-used-05",
+        "commentator": "Ami Ganatra",
+        "work": "Ramayana Unravelled",
+        "note": "Highlights Sita's courage, intelligence, and independent choices."
+      },
+      {
+        "id": "com-used-11",
+        "commentator": "Kamban's frame",
+        "work": "Nagar Neengu Padalam 509",
+        "note": "Frames Sita as Lakshmi, who left her couch on Adi Sesha to accompany Vishnu and has never parted from him."
+      }
+    ],
+    "journeyIds": ["jr-19"],
+    "loveIds": ["lr-06", "lr-08"],
+    "departureIds": ["dep-35", "dep-45"],
+    "characterIds": ["ch-01", "ch-03", "ch-08"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-03",
+    "order": 3,
+    "title": "The hard road, borne without complaint",
+    "summary": "Along the forest path, Sita bears fatigue quietly and thinks first of Rama's bare feet and Lakshmana's thirst.",
+    "detail": [
+      "Drawn from Tulsidas's Kavitavali, Sita's endurance is never passive suffering. Even when thorns pierce her feet and her lips grow dry, she worries first for Rama walking barefoot and asks him to rest in the shade so she can cool his feet."
+    ],
+    "sourceRef": "Tulsidas, Kavitavali",
+    "badges": ["later"],
+    "commentaries": [],
+    "journeyIds": ["jr-20"],
+    "loveIds": ["lr-09"],
+    "departureIds": ["dep-30"],
+    "characterIds": ["ch-01", "ch-03", "ch-06"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-04",
+    "order": 4,
+    "title": "Telling her own story at Anasuya's ashram",
+    "summary": "When Anasuya welcomes her, Sita tells the story of her birth from the earth and her arranged marriage in her own voice.",
+    "detail": [
+      "At Atri's ashram (forest hermitage), the sage Anasuya honours Sita with garments, ornaments, and a garland, and asks to hear her story.",
+      "Sita recounts how Janaka found her rising dust-caked from the split earth, how a sky-voice affirmed her as his daughter, how the Chief Queen raised her lovingly, and how Rama waited for Dasharatha's blessing before taking her hand."
+    ],
+    "sourceRef": "Valmiki, Ayodhya Kanda 118 to 119",
+    "badges": ["canon"],
+    "commentaries": [],
+    "journeyIds": ["jr-25"],
+    "loveIds": ["lr-19"],
+    "departureIds": ["dep-22", "dep-43"],
+    "characterIds": ["ch-01", "ch-10"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-05",
+    "order": 5,
+    "title": "Sita sees through the golden deer",
+    "summary": "In my view, Sita knows that no such golden deer ever existed. She suspects what it is and warns both Rama and Lakshmana.",
+    "detail": [
+      "Sita does not ask for the deer. She tells both brothers plainly that she suspects the creature is false.",
+      "Rama still goes after it, because this turn is part of the lila (divine play). Before leaving, he tells Lakshmana to stay and guard her.",
+      "Textual scholarship supports this reading: a line describing Sita with \"childlike womanly astonishment\" at the deer (a regional variant at Valmiki, Aranya Kanda 43.29) is not part of Valmiki's core text, and Valmiki nowhere treats a woman's judgment as lesser."
+    ],
+    "sourceRef": "Author's choice (Valmiki, Aranya Kanda 43.29 variant study)",
+    "badges": ["design", "comment"],
+    "commentaries": [
+      {
+        "id": "com-used-02",
+        "commentator": "Textual-variant study",
+        "work": "Valmiki, Aranya Kanda 43.29",
+        "note": "The \"childlike womanly astonishment\" line is a regional variant, not Valmiki's core text; Valmiki nowhere treats a woman's judgment as lesser."
+      }
+    ],
+    "journeyIds": ["jr-32"],
+    "loveIds": [],
+    "departureIds": ["dep-16"],
+    "characterIds": ["ch-01", "ch-03", "ch-06", "ch-12"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-06",
+    "order": 6,
+    "title": "Love overriding judgment at Maricha's cry",
+    "summary": "Though Sita knew the deer was false, the mimicked cry for help makes her fear for Rama's life and tell Lakshmana to go.",
+    "detail": [
+      "Her one spoken instruction to Lakshmana is simple and clear: he must go after Rama. There is no long accusation and no doubt about Lakshmana's character or loyalty.",
+      "In this moment, tender love for Rama overrides calm calculation, while Sita's dignity and Lakshmana's devotion both remain intact."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "journeyIds": ["jr-33"],
+    "loveIds": [],
+    "departureIds": ["dep-17", "dep-19", "dep-45"],
+    "characterIds": ["ch-01", "ch-06", "ch-12"],
+    "keyQuestionSlugs": ["sita-and-lakshmana"]
+  },
+  {
+    "id": "wv-07",
+    "order": 7,
+    "title": "The alms and the Lakshmana line",
+    "summary": "Sita steps across the protective line to offer alms out of compassion and trust in a holy guest, with no blame resting on her.",
+    "detail": [
+      "Lakshmana draws the protective line before leaving. When Ravana approaches disguised as an ascetic, Sita acts from duty toward a wandering sage and compassion, not recklessness."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "journeyIds": ["jr-33", "jr-34"],
+    "loveIds": [],
+    "departureIds": ["dep-18"],
+    "characterIds": ["ch-01", "ch-06", "ch-13"],
+    "keyQuestionSlugs": ["lakshmana-rekha"]
+  },
+  {
+    "id": "wv-08",
+    "order": 8,
+    "title": "Fearlessness in Lanka and the blade of grass",
+    "summary": "Sita places a single blade of grass between herself and Ravana as a clear moral boundary, refusing to waver or fear him.",
+    "detail": [
+      "She never sinks into despair or self-pity. Her strength in Lanka stands on four pillars: memories of the forest days, her speech across the blade of grass, her friendship with Trijata, and her steady prayer."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "journeyIds": ["jr-42", "jr-45"],
+    "loveIds": [],
+    "departureIds": ["dep-09"],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-09",
+    "order": 9,
+    "title": "Testing Hanuman before trusting him",
+    "summary": "When Hanuman first appears in the Ashoka grove, Sita tests him with calm caution before accepting him as Rama's messenger.",
+    "detail": [
+      "Having seen Ravana take disguises before, Sita weighs whether this small messenger could be another illusion. Only after careful questioning and seeing Rama's signet ring does she trust him fully."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "journeyIds": ["jr-47"],
+    "loveIds": ["lr-25", "lr-26"],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-10",
+    "order": 10,
+    "title": "Her prayer to Agni when Hanuman's tail is lit",
+    "summary": "Sita prays to Agni (fire) to remain cool to Hanuman, and the flames do not burn him.",
+    "detail": [
+      "This moment aligns with her fourfold act of truth to Agni (Sundara Kanda 53). While she is in Lanka, the telling speaks only of \"Sita\" and adds nothing here about the real Sita staying in Agni."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "journeyIds": ["jr-48"],
+    "loveIds": [],
+    "departureIds": ["dep-32"],
+    "characterIds": ["ch-01", "ch-13", "ch-15"],
+    "keyQuestionSlugs": ["chhaya-sita"]
+  },
+  {
+    "id": "wv-11",
+    "order": 11,
+    "title": "Her forgiveness of the rakshasi guards",
+    "summary": "After the war ends, Sita chooses compassion from a place of strength and refuses to let Hanuman punish the guards.",
+    "detail": [
+      "Even though the rakshasi (demon) guards tormented her in captivity, she insists that servants merely obeyed their master and that a noble person does not return injury for injury."
+    ],
+    "badges": [],
+    "commentaries": [
+      {
+        "id": "com-used-09",
+        "commentator": "Pillai Lokacharya",
+        "work": "Sri Vachana Bhushanam (aphorisms 5 to 22)",
+        "note": "Reads Sita's captivity and endurance as spontaneous mediation and an instrument of grace."
+      }
+    ],
+    "journeyIds": ["jr-54"],
+    "loveIds": [],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-12",
+    "order": 12,
+    "title": "The fire ordeal and her return as lila",
+    "summary": "At the fire ordeal, the shadow Sita enters Agni and the real Sita emerges, completing the divine plan made at Panchavati.",
+    "detail": [
+      "Rama knows the entire plan and never doubts Sita. The brief ordeal removes worldly stigma and restores the real Sita to his side in joy."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "journeyIds": ["jr-55"],
+    "loveIds": ["lr-29"],
+    "departureIds": ["dep-07", "dep-15"],
+    "characterIds": ["ch-01", "ch-02", "ch-03", "ch-15"],
+    "keyQuestionSlugs": ["chhaya-sita"]
+  },
+  {
+    "id": "wv-13",
+    "order": 13,
+    "title": "Beside Rama at the coronation, and the necklace for Hanuman",
+    "summary": "Seated at Rama's left at the coronation, Sita bestows her pearl necklace on Hanuman as a public statement of what true greatness is.",
+    "detail": [
+      "Rama understands her silent glance across the court and invites her to give the necklace to whoever embodies ten noble virtues. By choosing Hanuman, Sita honours power joined with modesty, prudence, and intelligence."
+    ],
+    "badges": [],
+    "commentaries": [],
+    "journeyIds": ["jr-58"],
+    "loveIds": ["lr-31"],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-14",
+    "order": 14,
+    "title": "Her philosophy before the exile",
+    "summary": "Sita reasons that while each person reaps their own fortune, a true partner shares one destiny, and suffering belongs only to an undisciplined mind.",
+    "detail": [
+      "In Valmiki's Ayodhya Kanda 27 and 29, she does not rely on emotion alone. She answers Rama with a clear ethical argument: father, mother, brother, and son reap separate merits, whereas a wife shares one life with her husband.",
+      "She adds that hardship in the forest troubles only those whose minds lack self-discipline, and reminds him of childhood prophecies in Mithila that she would dwell in a forest."
+    ],
+    "sourceRef": "Valmiki, Ayodhya Kanda 27 and 29",
+    "badges": ["canon"],
+    "commentaries": [],
+    "journeyIds": ["jr-19"],
+    "loveIds": ["lr-06"],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-03"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-15",
+    "order": 15,
+    "title": "Her rebuke of Ravana at Panchavati",
+    "summary": "After offering principled hospitality to a seeming sage, Sita demands his real identity and answers his boast with fearless moral clarity.",
+    "detail": [
+      "When Ravana drops his disguise and boasts of his power, Sita sets out six stark contrasts between Rama and Ravana: lion and fox, ocean and rivulet, nectar and sour gruel, gold and lead, sandalwood-water and sewage, forest elephant and wildcat.",
+      "She declares plainly that it is impossible for him to touch her, just as no one can touch the radiance of the sun."
+    ],
+    "sourceRef": "Valmiki, Aranya Kanda 47",
+    "badges": ["canon"],
+    "commentaries": [
+      {
+        "id": "com-used-05",
+        "commentator": "Ami Ganatra",
+        "work": "Ramayana Unravelled",
+        "note": "Affirms Sita's fearless intelligence and that Ravana is no noble scholar."
+      }
+    ],
+    "journeyIds": ["jr-34"],
+    "loveIds": [],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": ["ravana-shield-abduction"]
+  },
+  {
+    "id": "wv-16",
+    "order": 16,
+    "title": "Her presence of mind inside the lifted hut",
+    "summary": "Carried off inside the uprooted hermitage, Sita calls nature to witness, protects aged Jatayu, and drops her ornaments as a trail.",
+    "detail": [
+      "Instead of collapsing in helplessness, Sita calls upon the forest, the Godavari river, and the forest deities as witnesses.",
+      "Seeing the aged eagle Jatayu rush to help, she urges him only to tell Rama what happened rather than fight to his death. Then, spotting five vanaras (forest allies) on a hilltop, she ties her ornaments in her upper garment and drops the bundle so Rama can trace her path."
+    ],
+    "sourceRef": "Valmiki, Aranya Kanda 49 and 54",
+    "badges": ["canon"],
+    "commentaries": [],
+    "journeyIds": ["jr-34"],
+    "loveIds": [],
+    "departureIds": ["dep-42"],
+    "characterIds": ["ch-01", "ch-12"],
+    "keyQuestionSlugs": ["ravana-shield-abduction"]
+  },
+  {
+    "id": "wv-17",
+    "order": 17,
+    "title": "Her discourse on kingship across the blade of grass",
+    "summary": "Speaking across a blade of grass, Sita lectures Ravana on statecraft: an undisciplined king ruins even a prosperous realm.",
+    "detail": [
+      "In Sundara Kanda 21, Sita warns Ravana that a ruler who cannot master his own mind destroys his kingdom, and that she is as inseparable from Rama as sunlight is from the sun.",
+      "She tells him that Lanka can be saved only by returning her to Rama."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 21",
+    "badges": ["canon"],
+    "commentaries": [
+      {
+        "id": "com-used-04",
+        "commentator": "Sally Sutherland Goldman",
+        "work": "\"The Voice of Sita in Valmiki's Sundarakanda\"",
+        "note": "Shows Sita as a multidimensional thinker with independent moral judgment and a commanding voice."
+      }
+    ],
+    "journeyIds": ["jr-44"],
+    "loveIds": [],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-18",
+    "order": 18,
+    "title": "Restraint of her own radiance",
+    "summary": "Sita declares she holds the power to reduce Ravana to ashes herself, yet refrains so as not to stain Rama's honour.",
+    "detail": [
+      "In Sundara Kanda 22, her endurance is shown as deliberate self-restraint, never weakness. She tells Ravana that his arrogance continues only because his destruction has been ordained by Rama's bow."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 22",
+    "badges": ["canon"],
+    "commentaries": [],
+    "journeyIds": ["jr-43"],
+    "loveIds": [],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-19",
+    "order": 19,
+    "title": "Her pledge of refuge to her guards",
+    "summary": "While still a captive in Lanka, Sita promises to protect her rakshasi guards when Rama's victory arrives.",
+    "detail": [
+      "After Trijata recounts her prophetic dream of Rama's triumph, the frightened guards turn to Sita. Even from captivity, Sita gives them her word of protection (Sundara Kanda 27.54), a pledge she honours in full after the war."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 27.54",
+    "badges": ["canon"],
+    "commentaries": [
+      {
+        "id": "com-used-09",
+        "commentator": "Pillai Lokacharya",
+        "work": "Sri Vachana Bhushanam (aphorisms 5 to 22)",
+        "note": "Highlights Sita's spontaneous compassion and mediation in captivity."
+      }
+    ],
+    "journeyIds": ["jr-44"],
+    "loveIds": [],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-20",
+    "order": 20,
+    "title": "Her philosophical self-examination with Hanuman",
+    "summary": "Before accepting Hanuman's news, Sita systematically tests her own perception: is this a dream, delusion, mental disorder, or mirage?",
+    "detail": [
+      "In Sundara Kanda 34, Sita applies clear analytical categories to her own experience before allowing herself to trust the messenger. Her disciplined mind stays sharp even at the moment of greatest relief."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 34",
+    "badges": ["canon"],
+    "commentaries": [
+      {
+        "id": "com-used-04",
+        "commentator": "Sally Sutherland Goldman",
+        "work": "\"The Voice of Sita in Valmiki's Sundarakanda\"",
+        "note": "Draws attention to Sita's analytical self-examination and commanding voice."
+      }
+    ],
+    "journeyIds": ["jr-47"],
+    "loveIds": ["lr-25"],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-21",
+    "order": 21,
+    "title": "Her questions on statecraft and the ocean crossing",
+    "summary": "Sita asks Hanuman about Rama's steadiness, governance, and the balance of human effort and providence, then thinks practically about crossing the ocean.",
+    "detail": [
+      "In Sundara Kanda 36 and 39, she checks whether Rama balances effort with fate, evaluates the logistics of an army crossing the sea to Lanka, and sends courteous greetings to Sugriva and the elders."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 36 and 39",
+    "badges": ["canon"],
+    "commentaries": [
+      {
+        "id": "com-used-04",
+        "commentator": "Sally Sutherland Goldman",
+        "work": "\"The Voice of Sita in Valmiki's Sundarakanda\"",
+        "note": "Highlights Sita's political judgment and practical foresight."
+      }
+    ],
+    "journeyIds": ["jr-47"],
+    "loveIds": ["lr-25", "lr-26"],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-13", "ch-15"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-22",
+    "order": 22,
+    "title": "Her fourfold act of truth to Agni",
+    "summary": "When Hanuman's tail is set ablaze, Sita invokes Agni through four solemn truths grounded in devotion, kindness, conduct, and Sugriva's pledge.",
+    "detail": [
+      "In Sundara Kanda 53, Sita appeals to Agni by her fidelity and austerity, by Rama's kindness to her, by Rama's knowledge of her conduct and her longing to reunite with him, and by Sugriva's pledge to bring her out of grief. Agni turns cool to Hanuman, who cites Sita's boundless compassion first among the causes."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 53",
+    "badges": ["canon"],
+    "commentaries": [],
+    "journeyIds": ["jr-48"],
+    "loveIds": [],
+    "departureIds": ["dep-32"],
+    "characterIds": ["ch-01", "ch-13", "ch-15"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-23",
+    "order": 23,
+    "title": "The bear-and-tiger fable and unconditional mercy",
+    "summary": "Honouring her word, Sita tells Hanuman the fable of the bear who refused to betray a trusting traveller, teaching that mercy is owed even to those who erred.",
+    "detail": [
+      "In Yuddha Kanda 113, Sita refuses Hanuman's offer to punish the rakshasi guards. She argues that a noble person does not take on the sin of wrongdoers, keeps every promise made, and shows compassion because no human being is entirely free of fault."
+    ],
+    "sourceRef": "Valmiki, Yuddha Kanda 113",
+    "badges": ["canon"],
+    "commentaries": [
+      {
+        "id": "com-used-09",
+        "commentator": "Pillai Lokacharya",
+        "work": "Sri Vachana Bhushanam (aphorisms 5 to 22)",
+        "note": "Sees Sita's unconditional forgiveness as spontaneous mediation and grace."
+      }
+    ],
+    "journeyIds": ["jr-54"],
+    "loveIds": [],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-24",
+    "order": 24,
+    "title": "Tara, the vanara wives, and the ten virtues of the necklace",
+    "summary": "Sita widens victory into sisterhood by inviting Tara and the vanara queens to Ayodhya, then honours Hanuman against ten virtues.",
+    "detail": [
+      "On the Pushpaka (flying chariot) journey home, Sita pauses at Kishkindha and asks courteously that Tara, Sugriva's wives, and the other vanara wives accompany her to Ayodhya (Yuddha Kanda 123).",
+      "At the coronation (Yuddha Kanda 128), Rama lets her choose who receives his pearl necklace. By placing it on Hanuman, she publicly affirms ten virtues: splendour, firmness, renown, dexterity, competence, modesty, prudence, valour, prowess, and intelligence."
+    ],
+    "sourceRef": "Valmiki, Yuddha Kanda 123 and 128",
+    "badges": ["canon"],
+    "commentaries": [],
+    "journeyIds": ["jr-56", "jr-58"],
+    "loveIds": ["lr-30", "lr-31"],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-03", "ch-13", "ch-15"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-25",
+    "order": 25,
+    "title": "Offered the throne of Ayodhya, she chooses the forest",
+    "summary": "When Vasishtha declares before the royal court that Sita should sit on the throne and rule the earth, she keeps the bark garment and chooses the forest.",
+    "detail": [
+      "In Valmiki's Ayodhya Kanda 37, Vasishtha argues from dharma itself: a wife is Rama's own self, so Sita may rightfully rule Kosala in his place, and if she leaves, the whole city will follow.",
+      "Sita does not hesitate or lay aside her hermit dress. Offered sovereignty by the highest spiritual authority in the realm, she chooses shared love and forest exile beside Rama."
+    ],
+    "sourceRef": "Valmiki, Ayodhya Kanda 37",
+    "badges": ["canon"],
+    "commentaries": [
+      {
+        "id": "com-used-10",
+        "commentator": "Chinmaya Mission",
+        "work": "Jivanmukti Viveka study (Yoga Vasishtha)",
+        "note": "Explains Sita's unattached freedom toward royal thrones and possessions."
+      }
+    ],
+    "journeyIds": ["jr-19"],
+    "loveIds": ["lr-07"],
+    "departureIds": ["dep-34"],
+    "characterIds": ["ch-01", "ch-03", "ch-09"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-26",
+    "order": 26,
+    "title": "Her indictment and counsel inside the lifted hut",
+    "summary": "Even as a captive in the air, Sita condemns Ravana's cowardice, diagnoses him like a physician, and warns that Time's noose is already round his neck.",
+    "detail": [
+      "In Aranya Kanda 53, after Jatayu falls, Sita indicts Ravana plainly: he lured Rama away with a false deer and struck down an aged bird. For his own good, she counsels him to release her, comparing him to a dying man refusing medicine."
+    ],
+    "sourceRef": "Valmiki, Aranya Kanda 53",
+    "badges": ["canon"],
+    "commentaries": [],
+    "journeyIds": ["jr-34"],
+    "loveIds": [],
+    "departureIds": ["dep-42"],
+    "characterIds": ["ch-01", "ch-12", "ch-13"],
+    "keyQuestionSlugs": ["ravana-shield-abduction"]
+  },
+  {
+    "id": "wv-27",
+    "order": 27,
+    "title": "Her first stand in Lanka: \"Such is Rama\"",
+    "summary": "Walking through Ravana's palace with utter scorn, Sita sets her first blade of grass between them and answers him with the litany \"Such is Rama.\"",
+    "detail": [
+      "In Aranya Kanda 55 to 56, Ravana attempts to awe her with his palace and wealth. Sita refuses to be impressed and answers by describing Rama's unshakeable dharma and character."
+    ],
+    "sourceRef": "Valmiki, Aranya Kanda 55 to 56",
+    "badges": ["canon"],
+    "commentaries": [],
+    "journeyIds": ["jr-42"],
+    "loveIds": [],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-28",
+    "order": 28,
+    "title": "Her evening Sandhya worship",
+    "summary": "Even in captivity, Sita keeps her daily Sandhya (dusk) worship by the stream, which enables Hanuman to deduce where to find her.",
+    "detail": [
+      "In Sundara Kanda 14.49, Hanuman reasons from Sita's lifelong discipline of prayer that she will come to the clear water for evening worship. Her spiritual steadiness never breaks."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 14.49",
+    "badges": ["canon"],
+    "commentaries": [],
+    "journeyIds": ["jr-43"],
+    "loveIds": [],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-29",
+    "order": 29,
+    "title": "Her reply to the guards and eleven women of legend",
+    "summary": "Pressured by the rakshasis, Sita answers with poise and places herself in a lineage of eleven faithful, resolute women from Savitri to Damayanti.",
+    "detail": [
+      "In Sundara Kanda 24.7 to 12, Sita grounds her endurance in a living tradition of courageous women who held firm through hardship and separation."
+    ],
+    "sourceRef": "Valmiki, Sundara Kanda 24.7 to 12",
+    "badges": ["canon"],
+    "commentaries": [],
+    "journeyIds": ["jr-44"],
+    "loveIds": [],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-30",
+    "order": 30,
+    "title": "Memories, Trijata's omens, and refusal to sink into depression",
+    "summary": "In Kamban's telling, Sita sustains herself among armed guards by recalling Rama's tenderness and reading hopeful omens with Trijata.",
+    "detail": [
+      "In Kamban's Kakshi Padalam (5083 to 5103 and 5225), Sita remembers Rama's calm face, his warm embrace of Guha, their wedding, and the crow at Chitrakoot. Alongside Trijata's dream and omens, she refuses to give way to depression."
+    ],
+    "sourceRef": "Kamban, Sundara Kandam, Kakshi Padalam 5083 to 5103 and 5225",
+    "badges": ["later"],
+    "commentaries": [],
+    "journeyIds": ["jr-45"],
+    "loveIds": [],
+    "departureIds": ["dep-09"],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-31",
+    "order": 31,
+    "title": "Her testimony that Ravana never touched her, and Brahma's curse",
+    "summary": "Sita tells Hanuman directly that Ravana never touched her body, having uprooted the hermitage instead, and explains Brahma's curse.",
+    "detail": [
+      "In Kamban's Choodamani Padalam (5362 and 5364 to 5369), Sita declares she refrains from burning Ravana with her words only so as not to dim the glory of Rama's bow. She testifies that Ravana uprooted Lakshmana's hermitage without touching her, and notes that Trijata told her of Brahma's curse so she could keep dharma alive."
+    ],
+    "sourceRef": "Kamban, Sundara Kandam, Choodamani Padalam 5362 and 5364 to 5369",
+    "badges": ["later"],
+    "commentaries": [],
+    "journeyIds": ["jr-45"],
+    "loveIds": [],
+    "departureIds": ["dep-06"],
+    "characterIds": ["ch-01", "ch-13"],
+    "keyQuestionSlugs": ["ravana-shield-abduction"]
+  },
+  {
+    "id": "wv-32",
+    "order": 32,
+    "title": "Her friendship with Sarama and intelligence from Ravana's council",
+    "summary": "Sita's friend Sarama exposes Ravana's severed-head illusion, foretells freedom, and brings back intelligence from Ravana's council at Sita's request.",
+    "detail": [
+      "In Yuddha Kanda 33 to 34, Sita shows calm political intelligence even in captivity: through Sarama, one of her fearless friends among the guards, she learns what Ravana's council has resolved."
+    ],
+    "sourceRef": "Valmiki, Yuddha Kanda 33 to 34",
+    "badges": ["canon"],
+    "commentaries": [],
+    "journeyIds": ["jr-46"],
+    "loveIds": [],
+    "departureIds": [],
+    "characterIds": ["ch-01", "ch-14"],
+    "keyQuestionSlugs": []
+  },
+  {
+    "id": "wv-33",
+    "order": 33,
+    "title": "\"Her character is her shield\": walking before the assembly",
+    "summary": "When Vibhishana tries to shield Sita inside a closed palanquin, Rama stops him and affirms that a woman is protected by her character, not walls or screens.",
+    "detail": [
+      "In Yuddha Kanda 114, Rama tells the assembly that apartments, robes, walls, and screens do not protect a woman; her own character does, and the allies gathered there are his own family. Sita steps out and walks forward openly."
+    ],
+    "sourceRef": "Valmiki, Yuddha Kanda 114",
+    "badges": ["canon"],
+    "commentaries": [],
+    "journeyIds": ["jr-55"],
+    "loveIds": ["lr-29"],
+    "departureIds": ["dep-11"],
+    "characterIds": ["ch-01", "ch-03", "ch-15"],
+    "keyQuestionSlugs": ["the-family"]
+  }
+]

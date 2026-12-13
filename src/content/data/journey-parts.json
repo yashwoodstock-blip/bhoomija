@@ -1,0 +1,65 @@
+[
+  {
+    "id": "part-1",
+    "order": 1,
+    "numeral": "Part I",
+    "title": "Bhoomija (Mithila)",
+    "subtitle": "Sita's Worldview",
+    "readingExperience": "Identity and discovery. Readers meet Sita before she becomes Rama's wife: her earth-born origin, her philosophical home, and her own character.",
+    "coreNote": "Carries Sita's worldview"
+  },
+  {
+    "id": "part-2",
+    "order": 2,
+    "numeral": "Part II",
+    "title": "The Bow and the Wedding",
+    "subtitle": "An arranged marriage, as in Valmiki",
+    "readingExperience": "Union. The quiet beginning of Rama and Sita's companionship and their shared divine relationship.",
+    "coreNote": "Begins Rama and Sita's love"
+  },
+  {
+    "id": "part-3",
+    "order": 3,
+    "numeral": "Part III",
+    "title": "Ayodhya",
+    "subtitle": "Many seasons, with no number stated",
+    "readingExperience": "Married companionship. Growing devotion over many seasons, an open family life, and the coming of exile.",
+    "coreNote": "Carries Rama and Sita's love and Sita's exile choice"
+  },
+  {
+    "id": "part-4",
+    "order": 4,
+    "numeral": "Part IV",
+    "title": "The Forest",
+    "subtitle": "The heart of the story",
+    "readingExperience": "Their chosen life, forest happiness, Sita's agency, the Panchavati swap, and the start of separation.",
+    "coreNote": "Largest section, weaving both cores"
+  },
+  {
+    "id": "part-5",
+    "order": 5,
+    "numeral": "Part V",
+    "title": "Grief and Captivity",
+    "subtitle": "Love tested by separation",
+    "readingExperience": "Rama's grief told in full beside Sita's unwavering moral and spiritual strength in Lanka.",
+    "coreNote": "Tests both cores through distance"
+  },
+  {
+    "id": "part-6",
+    "order": 6,
+    "numeral": "Part VI",
+    "title": "The War",
+    "subtitle": "Brief passages of resolution",
+    "readingExperience": "Resolution. The conflict ends briefly while keeping the emotional centre firmly on Rama and Sita.",
+    "coreNote": "Brief bridge keeping emotional focus"
+  },
+  {
+    "id": "part-7",
+    "order": 7,
+    "numeral": "Part VII",
+    "title": "The Return",
+    "subtitle": "Reunion, coronation, and Rama Rajya",
+    "readingExperience": "Fulfilment. Mercy, the fire ordeal's restoration, the return flight, coronation, and the pure happiness of Rama Rajya.",
+    "coreNote": "Brings both cores to joyful completion"
+  }
+]

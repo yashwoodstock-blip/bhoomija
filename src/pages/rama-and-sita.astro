@@ -1,0 +1,127 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EntryCard from '../components/EntryCard.astro';
+import OpenAllToggle from '../components/OpenAllToggle.astro';
+import RichText from '../components/RichText.astro';
+import Motif from '../components/Motif.astro';
+import { loadAllSiteData } from '../lib/site-data';
+import sitePages from '../content/data/site-pages.json';
+import { withBase } from '../lib/url';
+
+const data = await loadAllSiteData();
+const { ramaAndSita } = sitePages;
+
+const stages = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I'] as const;
+const stageGroups = stages.map((st) => {
+  const items = data.loveMoments.filter((m) => m.stage === st);
+  return {
+    stage: st,
+    id: `stage-${st.toLowerCase()}`,
+    title: items[0]?.stageTitle ?? `Stage ${st}`,
+    items,
+  };
+});
+
+const toc = [
+  ...stageGroups.map((g) => ({ id: g.id, label: `${g.stage}. ${g.title}` })),
+  { id: 'love-limit', label: 'How their love is told' },
+  { id: 'reunion-anchor', label: 'The reunion' },
+];
+
+const journeyMap = new Map(data.journeyItems.map((j) => [j.id, j]));
+const worldviewMap = new Map(data.worldview.map((w) => [w.id, w]));
+const depMap = new Map(data.departures.map((d) => [d.id, d]));
+const charMap = new Map(data.characters.map((c) => [c.id, c]));
+---
+
+<BaseLayout
+  title="Rama and Sita"
+  description={ramaAndSita.whatYouWillLearn}
+  pageType="Rama and Sita"
+  toc={toc}
+  prevPage={{ label: 'Sita', href: '/sita/' }}
+  nextPage={{ label: 'Sources', href: '/sources/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="ring" tone="love" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-love-ink)]">Core Two: Rama and Sita's love</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">Rama and Sita</h1>
+    <p class="mb-0"><RichText text={ramaAndSita.whatYouWillLearn} /></p>
+    <OpenAllToggle />
+  </header>
+
+  {stageGroups.map((group) => (
+    <section id={group.id} class="py-7 border-b border-[var(--color-border)]" aria-labelledby={`${group.id}-heading`}>
+      <p class="ui-text font-semibold text-[var(--color-love-ink)] mb-1">Stage {group.stage}</p>
+      <h2 id={`${group.id}-heading`} class="mb-4">{group.title}</h2>
+      {group.stage === 'A' && (
+        <p class="bg-[var(--color-surface)] border border-[var(--color-border)] rounded-[var(--radius-sm)] p-3.5 mb-4">
+          They meet for the first time after the bow breaks, and the elders arrange the marriage, as in Valmiki. There is no first-sight scene before the wedding.
+        </p>
+      )}
+      <div>
+        {group.items.map((m) => {
+          const links = [
+            ...m.journeyIds.map((jid) => {
+              const j = journeyMap.get(jid);
+              return j ? { label: `Journey #${j.number}`, href: `/the-journey/#${j.id}` } : null;
+            }),
+            ...m.worldviewIds.map((wid) => {
+              const w = worldviewMap.get(wid);
+              return w ? { label: `Sita #${w.order}`, href: `/sita/#${w.id}` } : null;
+            }),
+            ...m.departureIds.map((did) => {
+              const d = depMap.get(did);
+              return d ? { label: `Departure #${d.order}`, href: `/where-i-differ/#${d.id}` } : null;
+            }),
+            ...m.characterIds.map((cid) => {
+              const ch = charMap.get(cid);
+              return ch ? { label: ch.names.split(',')[0].split(' (')[0], href: `/characters/#${ch.id}` } : null;
+            }),
+          ].filter((x): x is { label: string; href: string } => x !== null);
+
+          return (
+            <EntryCard
+              id={m.id}
+              numberLabel={`${m.order}.`}
+              title={m.title}
+              summary={m.summary}
+              detail={m.detail}
+              extraParagraphs={[{ label: 'What this shows', text: m.whatThisShows }]}
+              sourceRef={m.sourceRef}
+              badges={m.badges}
+              core="C2"
+              commentaries={m.commentaries}
+              crossLinks={links}
+            />
+          );
+        })}
+      </div>
+    </section>
+  ))}
+
+  <section id="love-limit" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="limit-heading">
+    <h2 id="limit-heading" class="mb-3">{ramaAndSita.loveLimit.heading}</h2>
+    <ol class="space-y-2.5 pl-5 mb-4">
+      {ramaAndSita.loveLimit.rules.map((r) => (
+        <li><RichText text={r} /></li>
+      ))}
+    </ol>
+    <p class="bg-[var(--color-surface)] border border-[var(--color-border)] rounded-[var(--radius-sm)] p-4 mb-0">
+      <strong>Reverent closeness:</strong> <RichText text={ramaAndSita.loveLimit.closeness} />
+    </p>
+  </section>
+
+  <section id="reunion-anchor" class="pt-7" aria-labelledby="reunion-heading">
+    <h2 id="reunion-heading" class="mb-3">The reunion</h2>
+    <p class="mb-3">
+      After long separation, Sita asks only to see Rama. She walks openly before the assembly because her character is her shield, the shadow Sita returns to Agni, and Rama holds the real Sita beside him in unbroken love.
+    </p>
+    <div class="flex flex-wrap gap-3">
+      <a href="#lr-29" class="btn-secondary">Jump to Reunion (#29)</a>
+      <a href={withBase('/key-questions/chhaya-sita/')} class="btn-secondary">Read about Chhaya Sita →</a>
+    </div>
+  </section>
+</BaseLayout>

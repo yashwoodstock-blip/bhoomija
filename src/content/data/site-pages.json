@@ -1,0 +1,301 @@
+{
+  "site": {
+    "title": "Bhoomija",
+    "subtitle": "My View of the Ramayana",
+    "author": "Yash",
+    "titleTagline": "Bhoomija: Yash's View of the Ramayana"
+  },
+  "home": {
+    "whatYouWillLearn": "Here you will find my personal view of the Ramayana, centred on Sita and on her love with Rama. In one minute, you can see what I hold, where I follow the traditional texts, and where I make a different choice.",
+    "invocation": "I bow to Sita, born of the earth, the sustainer of creation and the remover of afflictions, and to Rama beside her. May this telling honour their love, her courage, and the quiet clarity of dharma (right living).",
+    "invocationNote": "Echoing Tulsidas's opening bow to Sita as sustainer of creation and remover of afflictions.",
+    "threeLines": [
+      {
+        "id": "home-line-1",
+        "lead": "I read the Ramayana as itihasa (sacred history) and lila (divine play).",
+        "body": "Rama and Sita know they are Vishnu and Lakshmi throughout, yet their love, courage, and grief are felt in full."
+      },
+      {
+        "id": "home-line-2",
+        "lead": "Sita is the centre of the story.",
+        "body": "She is an earth-born thinker who chooses the forest over a throne, never despairs, and is always protected from Ravana's touch."
+      },
+      {
+        "id": "home-line-3",
+        "lead": "The story ends in joy with Rama Rajya (Rama's righteous rule).",
+        "body": "I leave out the Uttara Kanda (the later sequel telling of banishment), so the epic closes with reunion and peace."
+      }
+    ],
+    "fourPaths": [
+      {
+        "id": "path-journey",
+        "title": "The Journey",
+        "href": "/the-journey/",
+        "description": "Follow all seven parts of the story from Mithila to Rama Rajya, shaped around Sita's mind and their love.",
+        "motif": "furrow",
+        "tone": "neutral"
+      },
+      {
+        "id": "path-sita",
+        "title": "Sita's Worldview",
+        "href": "/sita/",
+        "description": "Explore 33 moments that reveal her intellect, independence, compassion, and quiet strength.",
+        "motif": "leaf",
+        "tone": "sita"
+      },
+      {
+        "id": "path-love",
+        "title": "Rama and Sita",
+        "href": "/rama-and-sita/",
+        "description": "Trace 32 moments of their marriage, exile, separation, and joyful reunion.",
+        "motif": "ring",
+        "tone": "love"
+      },
+      {
+        "id": "path-questions",
+        "title": "Key Questions",
+        "href": "/key-questions/",
+        "description": "Go straight to the questions readers ask most, including Why is there a Chhaya Sita?, the cosmic shield, and why there is no Uttara Kanda.",
+        "highlightLink": {
+          "label": "Direct read: Why is there a Chhaya Sita?",
+          "href": "/key-questions/chhaya-sita/"
+        },
+        "motif": "crest-jewel",
+        "tone": "neutral"
+      }
+    ]
+  },
+  "myView": {
+    "whatYouWillLearn": "Here you will learn the twelve convictions behind my reading of the Ramayana, how divine play works alongside real human emotion, and why the story revolves around two cores.",
+    "divinity": {
+      "summary": "Rama is Vishnu's avatar and Sita is Maa Lakshmi. Both know it throughout, as in Tulsidas, while feeling human joy, fear, grief, and courage completely.",
+      "rules": [
+        {
+          "id": "div-b1",
+          "text": "The telling stays reverent and restrained, naming their divinity only at key moments: the opening invocation, the wedding (where Valmiki compares them to Vishnu with Lakshmi), the coronation, and key points during Rama's grief."
+        },
+        {
+          "id": "div-b2",
+          "text": "Their feelings of love, fear, grief, and courage are real and fully felt. The telling never implies Rama was only pretending."
+        },
+        {
+          "id": "div-b3",
+          "text": "The Panchavati swap and the fire ordeal follow a divine plan, yet the love, grief, and courage inside them remain genuinely lived."
+        },
+        {
+          "id": "div-b4",
+          "text": "There is no mockery of any kind anywhere in this telling."
+        }
+      ],
+      "plotTurns": "Even major turns of the plot (Kaikeyi's boon, the golden deer, the fire ordeal) are the lila (divine play) at work, while every character's heart responds truthfully inside it.",
+      "teachings": "Philosophical teachings in this view come directly from Valmiki's own speeches (such as Sita's argument to accompany Rama) and the Yoga Vasishtha tradition."
+    },
+    "twoCores": {
+      "intro": "Every episode must carry at least one of two centres: Sita's own worldview or the love between Rama and Sita. Episodes that serve those centres receive full room, while plot bridges remain concise without sacrificing the context readers need to understand Sita and Rama's choices.",
+      "points": [
+        "Episodes revealing Sita's intellect, choices, courage, or compassion, or Rama and Sita's devotion, longing, and grief, are told in full.",
+        "Supporting plot movements (battles, the search, Sugriva, Vali, Jatayu, Shurpanakha, Ravana's cruelty) are kept concise.",
+        "Episodes that serve neither core are omitted or reduced to a single line."
+      ]
+    },
+    "ending": {
+      "summary": "This view ends cleanly at the Yuddha Kanda with Rama's coronation and Rama Rajya, a purely happy close with no Uttara Kanda and no later separation."
+    }
+  },
+  "sitaIntro": {
+    "whatYouWillLearn": "Here you will discover Sita's earth-born origin, her philosophical upbringing in Mithila, her character and fearlessness in Lanka, and all 33 scenes that express her worldview.",
+    "origin": {
+      "id": "sita-origin",
+      "heading": "Origin: Bhoomija, born from the furrow",
+      "body": "Sita is Bhoomija, the earth-born daughter. While preparing the ground for a sacrifice, King Janaka finds her rising from the plough furrow: ayonija, not born of a womb, and raises her as his own daughter (Valmiki, Bala Kanda 66). Her name itself means \"furrow.\" Rigveda 4.57 invokes the well-fruited furrow, and Sitamarhi in Bihar is traditionally revered as her birthplace; both provide attributed commentary and local colour.",
+      "attributedIdentity": "In attributed texts outside the main narrative line, the Adhyatma Ramayana (Bala 1.1.34) has Sita tell Hanuman she is primeval Prakriti, the cause of creation, sustenance, and dissolution; the Sita Upanishad calls her first-cause Prakriti, Vedic speech, the plough-tip furrow, threefold Shakti, and mistress of healing nature."
+    },
+    "identity": {
+      "id": "sita-identity",
+      "heading": "Identity before marriage",
+      "body": "Sita is raised by Janaka, a philosopher-king, inside a learned court. Her childhood in Mithila establishes her own voice and intellect long before she meets Rama. She is never framed as a prize."
+    },
+    "character": {
+      "id": "sita-character",
+      "heading": "Her character",
+      "body": "She is intellectual, questioning, fearless, truthful, firm, and tender. Her compassion is fierce, protective love rather than soft passivity."
+    },
+    "skill": {
+      "id": "sita-skill",
+      "heading": "Her training and the childhood bow",
+      "body": "She is trained in arms and statecraft, and her signature childhood moment is lifting Shiva's great bow effortlessly while playing. That episode comes from later devotional tradition rather than Valmiki, and shows both her personal strength and, within the lila, that she is Lakshmi. At the later bow trial, Valmiki's own reason is kept: Janaka sets the condition of stringing the bow because Sita was not born of a womb and merited a partner of extraordinary valour (Bala Kanda 66)."
+    },
+    "noRegret": {
+      "id": "sita-noregret",
+      "heading": "No regret and no despair",
+      "body": "Sita never regrets any choice she makes; her memories of Lakshmana and the forest days remain memories of love. In Lanka she never despairs and never wavers, leaving out Valmiki's dark moment of suicidal despair. Her steadiness rests on four anchors: memories of the forest days, her speech across the blade of grass, her friendship with Trijata, and prayer."
+    }
+  },
+  "ramaAndSita": {
+    "whatYouWillLearn": "Here you will trace all 32 love moments between Rama and Sita across nine stages of their life together, governed by reverent tenderness and fidelity to the texts.",
+    "loveLimit": {
+      "heading": "How their love is told",
+      "rules": [
+        "Every moment comes from a named traditional text or from my own deliberate choice; no new events or objects are invented.",
+        "Feelings are shown completely: longing, tears, fear for each other's safety, inconsolable grief, and the closeness of two married adults, without despair or regret in Sita.",
+        "Divine play (lila) is named only at key moments so human emotion is never explained away.",
+        "Short sourced moments are explored deeply for the devotion and trust inside them, adding only warm, reverent sensory detail faithful to the text."
+      ],
+      "closeness": "Physical touch and married closeness are shown directly in a good, romantic, and reverent way, never crudely or explicitly. Sourced moments of closeness include Rama decking Sita with flowers, painting a cheek tilaka, pulling thorns from her feet, fastening the bark garment over her silk, resting in her lap, placing sindoor on her parting, sitting beside her on the Mandakini rock, their embraces, his gaze on her face in the Pushpaka chariot, their nights on grass and leaves, and their peaceful night in Rama Rajya. Nothing involves sexual violence, and Ravana never touches Sita."
+    }
+  },
+  "sourcesPage": {
+    "whatYouWillLearn": "Here you will see the exact hierarchy of texts I follow, which later traditions are accepted or left out, and the 12 used and 3 excluded commentaries.",
+    "laterTraditionPrinciple": "My rule for later traditions settles every conflict between texts: I accept later traditions that protect Sita's purity and dignity and show Rama as just and divine, and I reject additions that dishonour them. By this principle I accept the Chhaya Sita and the Lakshmana Rekha, and reject the Uttara Kanda's banishment.",
+    "howChosen": [
+      "Plot facts follow Bibek Debroy's translation of the Baroda Critical Edition first, then the Gita Press edition of Valmiki's Ramayana.",
+      "Devotion and the lila draw primarily on Tulsidas's Ramcharitmanas, with Tulsidas's separate poem Kavitavali used for the forest road.",
+      "Accepted later traditions include Kamban's Ramavataram and the Adhyatma Ramayana (for the abduction and Chhaya Sita), and Kalidasa's Raghuvamsa Canto 13 only (for the Pushpaka return flight).",
+      "Secondary philosophical texts include the Upanishads, the Yoga Vasishtha, and the Puranas for teachings and short stories.",
+      "Where sources conflict with my own settled convictions, my decision overrides the sources and is recorded on Where I Differ."
+    ],
+    "tulsidasUttarakanda": "Tulsidas's Uttarakanda is used strictly up to the end of Rama Rajya. Its later chapters, including Kakabhushundi and Garuda's doubts, are left out.",
+    "notUsed": "Sources explicitly not used: Valmiki's Uttara Kanda; Kalidasa's Raghuvamsa after Canto 13; Bhavabhuti's Uttararamacharita and Mahaviracharita; the rasik tradition; women's folk songs that attack Rama or tell of the banishment; the Mithila kohbar (painted nuptial chamber) tradition; heterodox and revisionist retellings (the Jain Vasudevahindi, Kashmiri Ramavataracharita, Buddhist Dasharatha Jataka, Adbhuta Ramayana, the folk motif of young Sita and the parrots, and modern retellings by Arni and Chitrakar, Volga, Chalam, and Pattanaik); the remainder of the Ananda Ramayana outside Rajya Kanda sarga 19; and modern retellings, television serials, or films."
+  },
+  "howThisIsTold": {
+    "whatYouWillLearn": "Here you will learn the storytelling principles behind this view: how character shows through action, the three promises to readers, five narrative techniques, and how commentary is used.",
+    "intro": "My telling aims to be literary and explanatory so readers witness events, understand why characters act as they do, and see the spiritual and moral seriousness of the Ramayana in clear, accessible English.",
+    "introBullets": [
+      "Bring out overlooked details and character nuances.",
+      "Help readers understand the values and reasoning inside the epic.",
+      "Use clear, accessible modern English.",
+      "Preserve the spiritual and moral seriousness of the story."
+    ],
+    "threePromises": [
+      {
+        "title": "Emotional depth",
+        "body": "Readers feel the love, separation, courage, tenderness, and devotion of the characters."
+      },
+      {
+        "title": "Intellectual clarity",
+        "body": "Readers follow why characters decide as they do, their reasoning, and the philosophical questions inside the epic."
+      },
+      {
+        "title": "Spiritual meaning",
+        "body": "Readers discover the deeper meaning of dharma, devotion, compassion, divine play, and the bond between Rama and Sita."
+      }
+    ],
+    "promisesSummary": "Devotees find spiritual depth, literature readers find living character and scene, and first-time readers find clarity. The key to keeping all three promises is revealing character through behaviour.",
+    "characterBehaviour": [
+      {
+        "name": "Sita",
+        "body": "Her intelligence shows through her questions, her courage through her decisions, her tenderness through her relationships, her compassion through her actions, and her wit through conversation."
+      },
+      {
+        "name": "Rama",
+        "body": "His affection shows through everyday care, his divinity through the lila (named only at key moments), his love through separation, and his justice through his decisions."
+      },
+      {
+        "name": "Lakshmana",
+        "body": "His devotion shows through steady service, his respect through how he addresses Sita, and his affection through warmth with both Sita and Rama."
+      }
+    ],
+    "clarityNote": "Every person (such as Atri, Sharabhanga, Sutikshna, Trijata, or Vibhishana) is introduced naturally at first mention with who they are and how they relate to Sita or Rama, so no newcomer needs to stop and guess.",
+    "elementsTable": [
+      { "element": "Setting and environment", "rule": "Uses the descriptions given in the sources." },
+      { "element": "Physical actions", "rule": "Described fully, including their sequence." },
+      { "element": "Gestures and expressions", "rule": "Included wherever the text supports them." },
+      { "element": "Dialogue", "rule": "Selected conversations translated faithfully into natural English, without inventing dramatic speeches." },
+      { "element": "Character thoughts", "rule": "Explains what the text establishes, keeping interpretation distinct from documented fact." },
+      { "element": "Emotions", "rule": "Explored deeply without manufacturing unsupported feelings." },
+      { "element": "Nature descriptions", "rule": "Draws on Valmiki's own imagery and comparisons rather than invented scenery." },
+      { "element": "Atmosphere", "rule": "Built from the actual circumstances of each scene." },
+      { "element": "Narrative voice", "rule": "Explains, interprets, and connects transitions between scenes." }
+    ],
+    "fiveTechniques": [
+      {
+        "title": "Scene construction",
+        "body": "Let the reader encounter an event through setting, presence, action, dialogue, turning point, and consequence where the source supplies them."
+      },
+      {
+        "title": "Dialogue",
+        "body": "Preserve crucial conversations (such as Sita and Rama on exile, Sita and Kausalya, Janaka and Rama at the wedding, and Sita and Hanuman) in natural English without inventing speeches."
+      },
+      {
+        "title": "Descriptive narration",
+        "body": "Give Mithila, Ayodhya, Chitrakoot, Panchavati, the Ashoka grove, and Lanka distinct identities rooted in source descriptions."
+      },
+      {
+        "title": "Psychological depth",
+        "body": "Trace the reasoning behind Sita's choices and the full depth of Rama's grief in separation."
+      },
+      {
+        "title": "Woven explanatory passages",
+        "body": "Weave clear explanations of dharma, independence, and inner strength naturally into the narrative without repeating the same lesson."
+      }
+    ],
+    "progressionEchoes": [
+      "Janaka's wedding line that Sita will follow Rama like a shadow returns when she chooses to join him in the forest.",
+      "The kusha-grass bed of the coronation-eve fast returns on the forest nights and when Bharata finds silk threads at the ingudi tree.",
+      "The bark garment Rama fastens, the crow, the ring, the crest jewel, and the cheek tilaka serve as tokens of care returning as tokens of recognition.",
+      "Lake Pampa, where Rama lamented in spring, returns when he points it out joyfully to Sita from the Pushpaka chariot.",
+      "Kaikeyi's palace, the site of the family's one break, becomes the very first palace Rama visits on his return."
+    ],
+    "everywhereRules": [
+      "Fruit, not wine or meat: wherever a source names wine, liquor, or spirits, this telling uses fruit juice; wherever a source names meat or venison, it uses fruit.",
+      "Physical closeness is shown romantically and reverently, never crudely or explicitly.",
+      "Context stays intact: keeping plot bridges concise never strips away the motives or conversations needed to understand Sita and Rama's central choices.",
+      "Omissions remain firm (though the Dandaka weapons conversation is retained), limited conversations stay restrained (such as Sita's single spoken point to Lakshmana and Vasishtha's unspoken rebuke), and scenes of violence or abduction stay free of gore, sexual violence, or any touch by Ravana."
+    ],
+    "commentarySummary": [
+      "Respected gurus, acharyas, traditional commentators, and scholars are consulted and named with their work whenever their insight deepens a scene.",
+      "My core viewpoint always comes first: if a commentary treats Sita as subordinate, calls Ravana noble, accepts the Uttara Kanda, blames Kaikeyi as a villain, shows Rama doubting Sita, claims Lakshmana never looked at Sita's face, or explains away human feeling, it is left out.",
+      "Every attributed insight is visibly tagged as Commentary, and interpretation is always marked separately from source fact."
+    ],
+    "voiceLanguageViolence": [
+      "Voice: one calm, devotional, reverent narrator who steps close to Sita or Rama as each scene calls for it.",
+      "Language: accessible modern English with moderate transliterated Sanskrit terms explained at first use, and no embedded Sanskrit verses.",
+      "Violence: narrated without gore; fear and pain remain real, while battles stay concise."
+    ]
+  },
+  "charactersExtra": {
+    "whatYouWillLearn": "Here you will meet the 15 character groups across Mithila, Ayodhya, the forest, and Lanka, see Sita's names, and view a plain-line family tree showing only relationships stated in my source notes.",
+    "sitaNames": [
+      { "name": "Sita", "meaning": "Furrow", "note": "From rising out of the earth as Janaka ploughed the sacrificial ground." },
+      { "name": "Bhoomija", "meaning": "Earth-born", "note": "Daughter of the earth (ayonija, not born of a womb)." },
+      { "name": "Maithili", "meaning": "Of Mithila", "note": "Honouring her childhood home and learned court in Mithila." },
+      { "name": "Janaki", "meaning": "Daughter of Janaka", "note": "Cherished by the philosopher-king Janaka as his own daughter." },
+      { "name": "Vaidehi", "meaning": "Princess of Videha", "note": "The name Lakshmana uses respectfully alongside Devi when addressing her." }
+    ],
+    "familyTreeNote": "Shown strictly from relationships explicitly stated in the source notes: Janaka and Sunayana raise Sita and Urmila (close sisters) alongside their cousins Mandavi and Shrutakirti; Dasharatha and his three queens (Kausalya, Kaikeyi, Sumitra) preside over Rama, Lakshmana, Bharata, and Shatrughna, united with Mithila through the four weddings."
+  },
+  "mapData": {
+    "whatYouWillLearn": "Here you will see a schematic map of the places named in my source notes along the journey from Mithila and Ayodhya to Lanka and back.",
+    "scaleNote": "Schematic diagram only, not to scale. Includes only places named in the source document.",
+    "places": [
+      { "id": "pl-mithila", "name": "Mithila (and Sitamarhi)", "x": 420, "y": 55, "note": "Sita rises from the furrow; Janaka's court; the bow trial and wedding.", "journeyIds": ["jr-01", "jr-10"] },
+      { "id": "pl-ayodhya", "name": "Ayodhya (Kosala, Sarayu)", "x": 270, "y": 82, "note": "Married seasons, coronation eve, Kaikeyi's boon, and joyful Rama Rajya.", "journeyIds": ["jr-12", "jr-58"] },
+      { "id": "pl-tamasa", "name": "Tamasa River", "x": 250, "y": 135, "note": "First night of exile on a bed of leaves.", "journeyIds": ["jr-21"] },
+      { "id": "pl-shringaverapura", "name": "Shringaverapura (Ganga)", "x": 230, "y": 182, "note": "Night on grass with Guha; crossing the Ganga; Sita's ring for Kevat.", "journeyIds": ["jr-21"] },
+      { "id": "pl-prayag", "name": "Prayag (Yamuna)", "x": 215, "y": 232, "note": "Bharadwaja's hermitage and crossing the Yamuna.", "journeyIds": ["jr-21"] },
+      { "id": "pl-chitrakoot", "name": "Chitrakoot (Mandakini)", "x": 195, "y": 285, "note": "Mountain happiness, flower ornaments, the crow, and Bharata's visit.", "journeyIds": ["jr-22", "jr-24"] },
+      { "id": "pl-atri", "name": "Atri and Anasuya's Ashram", "x": 215, "y": 335, "note": "Anasuya's gifts and Sita telling her own story.", "journeyIds": ["jr-25"] },
+      { "id": "pl-dandaka", "name": "Dandaka Forest", "x": 235, "y": 388, "note": "Sharabhanga, Sutikshna, the weapons conversation, and Agastya's ashram.", "journeyIds": ["jr-26", "jr-28"] },
+      { "id": "pl-panchavati", "name": "Panchavati (Godavari)", "x": 210, "y": 445, "note": "Chhaya Sita swap, golden deer, Lakshmana Rekha, and lifted hut.", "journeyIds": ["jr-29", "jr-34"] },
+      { "id": "pl-pampa", "name": "Lake Pampa", "x": 240, "y": 500, "note": "Rama's spring lament, later remembered joyfully from the Pushpaka.", "journeyIds": ["jr-37", "jr-56"] },
+      { "id": "pl-kishkindha", "name": "Kishkindha", "x": 270, "y": 548, "note": "Sugriva and Vali; later Sita invites Tara and the vanara wives aboard.", "journeyIds": ["jr-40", "jr-56"] },
+      { "id": "pl-bridge", "name": "The Sea and Bridge", "x": 310, "y": 602, "note": "Rama speaks to wind and moon; the bridge to Lanka.", "journeyIds": ["jr-50", "jr-51"] },
+      { "id": "pl-lanka", "name": "Lanka (Ashoka Grove)", "x": 355, "y": 655, "note": "Sita's fearlessness across the blade of grass, Hanuman's visit, and the fire ordeal.", "journeyIds": ["jr-42", "jr-55"] }
+    ]
+  },
+  "authorNote": {
+    "whatYouWillLearn": "Here you will read the author's direct statement of intent, which texts ground this view, and what distinguishes source fact from personal choice.",
+    "quoteIntro": "The statement below preserves the source wording directly, changing only \"This book retells\" to \"This site presents\" so it matches a public website:",
+    "quotedStatement": "For the author, the Ramayana is itihasa. This site presents it in detail and explains its meaning. Where it adds interpretation or fills a silence in the sources, it does not claim that these additions are documented fact.",
+    "points": [
+      "Bibek Debroy's translation of the Baroda Critical Edition is the base for plot facts, alongside Gita Press's Valmiki Ramayana, Tulsidas's Ramcharitmanas and Kavitavali, and Ami Ganatra's Ramayana Unravelled. Kamban's Ramavataram, the Adhyatma Ramayana, and Kalidasa's Raghuvamsa (Canto 13) supply accepted later traditions, while the Upanishads, Yoga Vasishtha, and Puranas serve as secondary philosophical sources.",
+      "Most room goes to two centres: Sita's worldview and the love between Rama and Sita. Other events stay brief while keeping essential context clear.",
+      "The open family, the first look in the wedding pillars, Ravana's plain motive, the hinted lifted-hut abduction, the shield of chastity, the Chhaya Sita, the Lakshmana Rekha, Sita seeing through the golden deer, Kaikeyi as the devas' vessel, Sita's Mithila childhood, Sunayana's name, and the short stories are my choices or accepted later traditions.",
+      "The Uttara Kanda is not part of the Ramayana at all; it is a later, polluted addition.",
+      "No numerical age is stated for anyone and no number of years is given for Ayodhya, because the sources conflict.",
+      "This is a literary, explanatory presentation. Wherever it interprets or fills a silence, it marks interpretation separately from documented fact.",
+      "Explanations by gurus, acharyas, traditional commentators, and scholars are credited directly. Whenever a commentary conflicts with my settled viewpoint, my viewpoint governs.",
+      "The story ends cleanly with Rama Rajya."
+    ]
+  }
+}

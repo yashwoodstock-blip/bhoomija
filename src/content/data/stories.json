@@ -1,0 +1,90 @@
+[
+  {
+    "id": "st-01",
+    "order": 1,
+    "title": "Nachiketa and Yama",
+    "source": "Katha Upanishad",
+    "weight": "short",
+    "weightDescription": "Short section in Part I (Bhoomija)",
+    "journeyIds": ["jr-03"],
+    "note": "Paired with Sita's childhood in Mithila's learned court, serving her intellectual worldview.",
+    "badges": ["later"]
+  },
+  {
+    "id": "st-02",
+    "order": 2,
+    "title": "Gargi's challenge to Yajnavalkya",
+    "source": "Brihadaranyaka Upanishad",
+    "weight": "short",
+    "weightDescription": "Short section in Part I (Bhoomija)",
+    "journeyIds": ["jr-05"],
+    "note": "Placed in Janaka's court, reflecting the philosophical questioning that shapes Sita's upbringing.",
+    "badges": ["later"]
+  },
+  {
+    "id": "st-03",
+    "order": 3,
+    "title": "Satyakama Jabala",
+    "source": "Chandogya Upanishad",
+    "weight": "short",
+    "weightDescription": "Short section in Part I (Bhoomija)",
+    "journeyIds": ["jr-06"],
+    "note": "Linked with Sita's truthfulness and everyday acts of compassion.",
+    "badges": ["later"]
+  },
+  {
+    "id": "st-04",
+    "order": 4,
+    "title": "Indra and Virochana",
+    "source": "Chandogya Upanishad",
+    "weight": "short",
+    "weightDescription": "Short section in Part I or Part III",
+    "journeyIds": ["jr-06", "jr-14"],
+    "note": "Placed either with Sita's everyday philosophy in Mithila (Part I, item 6) or during the seasons in Ayodhya (Part III, items 14 to 16).",
+    "badges": ["later"]
+  },
+  {
+    "id": "st-05",
+    "order": 5,
+    "title": "Nimi's churning",
+    "source": "Puranic tradition",
+    "weight": "mention",
+    "weightDescription": "One-line mention in Part I (Bhoomija)",
+    "journeyIds": ["jr-02"],
+    "note": "Brief background mention when introducing Mithila and Janaka's lineage.",
+    "badges": ["later"]
+  },
+  {
+    "id": "st-06",
+    "order": 6,
+    "title": "The churning of the ocean and Lakshmi's birth",
+    "source": "Puranic tradition",
+    "weight": "mention",
+    "weightDescription": "One-line mention in Part I (Bhoomija)",
+    "journeyIds": ["jr-04"],
+    "note": "Brief mention beside Sita, Urmila, Mandavi, and Shrutakirti.",
+    "badges": ["later"]
+  },
+  {
+    "id": "st-07",
+    "order": 7,
+    "title": "Ahilya",
+    "source": "Valmiki, Bala Kanda",
+    "weight": "mention",
+    "weightDescription": "One-line mention in Part II (The Bow and the Wedding)",
+    "journeyIds": ["jr-07"],
+    "note": "Included by reference only, with nothing sexual.",
+    "badges": ["canon"]
+  },
+  {
+    "id": "st-08",
+    "order": 8,
+    "title": "How Ganga came to earth",
+    "source": "Valmiki, Bala Kanda",
+    "weight": "mention",
+    "weightDescription": "One-line mention in Part II (The Bow and the Wedding)",
+    "journeyIds": ["jr-07"],
+    "note": "Brief mention on the journey with Vishwamitra toward Mithila.",
+    "badges": ["canon"]
+  }
+]

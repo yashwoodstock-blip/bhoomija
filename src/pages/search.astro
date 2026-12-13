@@ -1,0 +1,133 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Motif from '../components/Motif.astro';
+import { withBase } from '../lib/url';
+---
+
+<BaseLayout
+  title="Search"
+  description="Search across every page, episode, character, departure, and glossary term on Bhoomija."
+  pageType="Search"
+  prevPage={{ label: "Author's Note", href: '/author-note/' }}
+  nextPage={{ label: 'Home', href: '/' }}
+  showProgress={false}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]" data-pagefind-ignore>
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="furrow" tone="sita" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-sita-ink)]">Find anything on this site</span>
+    </div>
+    <h1 class="mb-3">Search</h1>
+    <p class="mb-0">
+      Here you can search every conviction, story step, character, departure, source, and glossary term. Press <kbd class="ui-text border border-[var(--color-border-strong)] rounded px-1.5">/</kbd> anywhere on the site to open quick search.
+    </p>
+  </header>
+
+  <section class="py-6" data-pagefind-ignore aria-label="Full site search">
+    <div class="mb-4">
+      <label for="page-search-input" class="ui-text font-semibold block mb-1.5">
+        Search term or name
+      </label>
+      <input
+        id="page-search-input"
+        type="search"
+        placeholder="For example: Chhaya Sita, golden deer, Kaikeyi, Mandakini, itihasa..."
+        class="w-full min-h-[44px] px-4 py-2.5 rounded-[var(--radius-sm)] border border-[var(--color-border-strong)] bg-[var(--color-surface)] text-[var(--color-ink)] placeholder:text-[var(--color-muted)]"
+        autocomplete="off"
+      />
+    </div>
+    <p id="page-search-status" class="ui-text text-[var(--color-muted)] mb-4">
+      Enter a keyword to search across all built pages.
+    </p>
+    <div id="page-search-results" class="space-y-3"></div>
+
+    <noscript>
+      <div class="p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)] mt-4">
+        <p class="font-semibold mb-2">Browse without JavaScript</p>
+        <p class="mb-3">Interactive search requires JavaScript, or you can jump directly to any section:</p>
+        <ul class="space-y-1.5 pl-5 mb-0">
+          <li><a href={withBase('/my-view/')}>My View (12 convictions)</a></li>
+          <li><a href={withBase('/the-journey/')}>The Journey (7 parts, 63 steps)</a></li>
+          <li><a href={withBase('/sita/')}>Sita's Worldview (33 scenes)</a></li>
+          <li><a href={withBase('/rama-and-sita/')}>Rama and Sita (32 love moments)</a></li>
+          <li><a href={withBase('/key-questions/')}>Key Questions (Chhaya Sita, Shield, Rekha, Kaikeyi, Uttara Kanda)</a></li>
+          <li><a href={withBase('/where-i-differ/')}>Where I Differ (22 comparison rows, 45 departures)</a></li>
+          <li><a href={withBase('/what-i-leave-out/')}>What I Leave Out (25 exclusions)</a></li>
+          <li><a href={withBase('/sources/')}>Sources (17 sources, 15 commentaries)</a></li>
+          <li><a href={withBase('/characters/')}>Characters &amp; Family Tree</a></li>
+          <li><a href={withBase('/glossary/')}>Glossary</a></li>
+        </ul>
+      </div>
+    </noscript>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var input = document.getElementById('page-search-input');
+      var resultsBox = document.getElementById('page-search-results');
+      var status = document.getElementById('page-search-status');
+      var pf = null;
+
+      var base = document.documentElement.getAttribute('data-base') || '';
+      async function ensurePagefind() {
+        if (pf) return pf;
+        try {
+          pf = await import(base + '/pagefind/pagefind.js');
+          await pf.init();
+          return pf;
+        } catch (err) {
+          if (status) {
+            status.textContent = 'Search index is active after running a production build.';
+          }
+          return null;
+        }
+      }
+
+      if (input) {
+        input.addEventListener('focus', ensurePagefind, { once: true });
+        input.addEventListener('input', async function () {
+          var q = input.value.trim();
+          if (!q) {
+            if (resultsBox) resultsBox.innerHTML = '';
+            if (status) status.textContent = 'Enter a keyword to search across all built pages.';
+            return;
+          }
+          var instance = await ensurePagefind();
+          if (!instance) return;
+          var res = await instance.debouncedSearch(q, {}, 120);
+          if (!res) return;
+          var items = await Promise.all(res.results.slice(0, 20).map(function (r) { return r.data(); }));
+          if (status) {
+            status.textContent = items.length === 0
+              ? 'No results matched "' + q + '". Try another name or look in the Glossary.'
+              : items.length + ' result' + (items.length === 1 ? '' : 's') + ' for "' + q + '".';
+          }
+          if (resultsBox) {
+            resultsBox.innerHTML = '';
+            items.forEach(function (item) {
+              var a = document.createElement('a');
+              a.href = item.url;
+              a.className = 'block p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)] no-underline hover:border-[var(--color-sita)]';
+              var header = document.createElement('div');
+              header.className = 'flex items-center justify-between gap-2 mb-1';
+              var titleEl = document.createElement('span');
+              titleEl.className = 'font-semibold text-[var(--color-ink)]';
+              titleEl.textContent = (item.meta && item.meta.title) ? item.meta.title : item.url;
+              var badge = document.createElement('span');
+              badge.className = 'badge';
+              badge.textContent = (item.meta && item.meta.type) ? item.meta.type : 'Page';
+              header.appendChild(titleEl);
+              header.appendChild(badge);
+              var excerpt = document.createElement('p');
+              excerpt.className = 'ui-text text-[var(--color-muted)] mb-0';
+              excerpt.innerHTML = item.excerpt || '';
+              a.appendChild(header);
+              a.appendChild(excerpt);
+              resultsBox.appendChild(a);
+            });
+          }
+        });
+      }
+    })();
+  </script>
+</BaseLayout>

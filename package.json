@@ -1,0 +1,33 @@
+{
+  "name": "bhoomija",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bhoomija: Yash's View of the Ramayana",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && npx pagefind --site dist && node scripts/verify-coverage.mjs",
+    "preview": "astro preview --host 127.0.0.1 --port 4329",
+    "check": "astro check",
+    "test:coverage": "node scripts/verify-coverage.mjs",
+    "test:e2e": "playwright test",
+    "test": "npm run build && npm run test:e2e"
+  },
+  "dependencies": {
+    "@fontsource/literata": "5.3.1",
+    "@fontsource/source-sans-3": "5.3.2",
+    "@phosphor-icons/web": "2.1.2",
+    "@tailwindcss/vite": "4.3.5",
+    "astro": "7.5.1",
+    "tailwindcss": "4.3.5",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.6",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.0",
+    "@types/node": "^26.6.12",
+    "pagefind": "1.6.0",
+    "typescript": "^5.9.3"
+  }
+}

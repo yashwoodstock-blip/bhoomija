@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import RichText from '../components/RichText.astro';
+import Motif from '../components/Motif.astro';
+import sitePages from '../content/data/site-pages.json';
+import { withBase } from '../lib/url';
+
+const { authorNote, site } = sitePages;
+---
+
+<BaseLayout
+  title="Author's Note"
+  description={authorNote.whatYouWillLearn}
+  pageType="Author's Note"
+  prevPage={{ label: 'Journey Map', href: '/map/' }}
+  nextPage={{ label: 'Search', href: '/search/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="crest-jewel" tone="sita" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-sita-ink)]">By {site.author}</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">Author's Note</h1>
+    <p class="mb-0"><RichText text={authorNote.whatYouWillLearn} /></p>
+  </header>
+
+  <section id="author-statement" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="stmt-heading">
+    <h2 id="stmt-heading" class="mb-3">Statement of truthfulness and scope</h2>
+    <p class="ui-text text-[var(--color-muted)] mb-3">{authorNote.quoteIntro}</p>
+    <blockquote id="an-quote" class="bg-[var(--color-surface)] border border-[var(--color-border-strong)] rounded-[var(--radius-md)] p-5 m-0 mb-4">
+      <p class="mb-0"><RichText text={authorNote.quotedStatement} /></p>
+    </blockquote>
+    <p class="ui-text text-[var(--color-muted)] mb-0">
+      Original wording adjusted here: <code>This book retells it in detail</code> → <code>This site presents it in detail</code>.
+    </p>
+  </section>
+
+  <section id="author-points" class="pt-7" aria-labelledby="points-heading">
+    <h2 id="points-heading" class="mb-4">What this site follows and why</h2>
+    <ol class="space-y-3 pl-5 mb-6">
+      {authorNote.points.map((pt, i) => (
+        <li id={`an-0${i + 1}`}>
+          <RichText text={pt} />
+        </li>
+      ))}
+    </ol>
+    <div class="flex flex-wrap gap-3">
+      <a href={withBase('/where-i-differ/')} class="btn-secondary">See all 45 departures →</a>
+      <a href={withBase('/sources/')} class="btn-secondary">View all sources →</a>
+    </div>
+  </section>
+</BaseLayout>

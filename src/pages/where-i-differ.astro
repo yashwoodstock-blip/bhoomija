@@ -1,0 +1,171 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BadgeList from '../components/BadgeList.astro';
+import RichText from '../components/RichText.astro';
+import Motif from '../components/Motif.astro';
+import { loadAllSiteData } from '../lib/site-data';
+import { withBase } from '../lib/url';
+
+const data = await loadAllSiteData();
+const journeyMap = new Map(data.journeyItems.map((j) => [j.id, j]));
+const kqMap = new Map(data.keyQuestions.map((k) => [k.slug, k]));
+
+const departureThemes = Array.from(new Set(data.departures.map((d) => d.theme)));
+
+const toc = [
+  { id: 'source-comparison', label: 'How the sources differ (22 rows)' },
+  { id: 'all-departures', label: 'All 45 departures' },
+];
+---
+
+<BaseLayout
+  title="Where I Differ"
+  description="See all 22 places where Valmiki, Tulsidas, and Kamban or the Adhyatma Ramayana differ, and all 45 departures with my reasons."
+  pageType="Where I Differ"
+  toc={toc}
+  prevPage={{ label: 'Why no Uttara Kanda', href: '/key-questions/no-uttara-kanda/' }}
+  nextPage={{ label: 'What I Leave Out', href: '/what-i-leave-out/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="furrow" tone="sita" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-sita-ink)]">Choices and source comparison</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">Where I Differ</h1>
+    <p class="mb-0">
+      Here you will see how Valmiki, Tulsidas, and Kamban or the Adhyatma Ramayana compare across 22 key events, alongside all 45 places where my view makes a specific choice or departs from a source.
+    </p>
+  </header>
+
+  <section id="source-comparison" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="cmp-heading">
+    <h2 id="cmp-heading" class="mb-2">How the sources differ, and which I follow</h2>
+    <p class="ui-text text-[var(--color-muted)] mb-4">
+      On wider screens, the comparison appears as a table with a sticky header. On phones, each event opens as a labelled card.
+    </p>
+
+    <div id="cmp-filter-bar" class="hidden mb-4 space-y-2" role="group" aria-label="Filter comparison by source followed">
+      <p class="ui-text font-semibold text-[var(--color-muted)] mb-0">Filter by followed choice:</p>
+      <div class="flex flex-wrap gap-2 items-center">
+        <button type="button" data-cmp-filter="all" class="btn-primary min-h-[44px]">All (22)</button>
+        <button type="button" data-cmp-filter="valmiki" class="btn-secondary min-h-[44px]">Valmiki</button>
+        <button type="button" data-cmp-filter="tulsidas" class="btn-secondary min-h-[44px]">Tulsidas</button>
+        <button type="button" data-cmp-filter="kamban-adhyatma" class="btn-secondary min-h-[44px]">Kamban / Adhyatma</button>
+        <button type="button" data-cmp-filter="design" class="btn-secondary min-h-[44px]">My choice</button>
+      </div>
+    </div>
+
+    <div class="overflow-x-visible">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th scope="col">Event</th>
+            <th scope="col">Valmiki</th>
+            <th scope="col">Tulsidas</th>
+            <th scope="col">Kamban / Adhyatma</th>
+            <th scope="col">Followed</th>
+          </tr>
+        </thead>
+        <tbody>
+          {data.comparisons.map((row) => (
+            <tr id={row.id} data-cmp-tags={row.sourceFilterTags.join(',')}>
+              <td data-label="Event" class="font-semibold text-[var(--color-ink)]">
+                <div>{row.order}. {row.event}</div>
+                <div class="mt-1.5"><BadgeList badges={row.badges} /></div>
+              </td>
+              <td data-label="Valmiki"><RichText text={row.valmiki} /></td>
+              <td data-label="Tulsidas"><RichText text={row.tulsidas} /></td>
+              <td data-label="Kamban / Adhyatma"><RichText text={row.kambanAdhyatma} /></td>
+              <td data-label="Followed">
+                <p class="mb-2 font-semibold text-[var(--color-ink)]"><RichText text={row.followed} /></p>
+                <div class="flex flex-wrap gap-1.5">
+                  {row.journeyIds.map((jid) => {
+                    const j = journeyMap.get(jid);
+                    return j ? (
+                      <a href={withBase(`/the-journey/#${j.id}`)} class="ui-text">Journey #{j.number}</a>
+                    ) : null;
+                  })}
+                  {row.keyQuestionSlugs.map((slug) => {
+                    const kq = kqMap.get(slug);
+                    return kq ? (
+                      <a href={withBase(`/key-questions/${kq.slug}/`)} class="ui-text">{kq.title}</a>
+                    ) : null;
+                  })}
+                </div>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="all-departures" class="pt-7" aria-labelledby="dep-heading">
+    <h2 id="dep-heading" class="mb-2">All 45 departures from the sources</h2>
+    <p class="mb-6">
+      Each point below records where my view steps away from a source or chooses among traditions, with the reason stated plainly.
+    </p>
+
+    <div class="space-y-8">
+      {departureThemes.map((theme) => {
+        const rows = data.departures.filter((d) => d.theme === theme);
+        return (
+          <div>
+            <h3 class="text-[var(--text-lg)] mb-3 pb-2 border-b border-[var(--color-border)]">{theme}</h3>
+            <div class="space-y-3">
+              {rows.map((d) => (
+                <article id={d.id} class="p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+                  <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+                    <span class="ui-text font-semibold text-[var(--color-muted)]">Departure {d.order}</span>
+                    <BadgeList badges={d.badges} />
+                  </div>
+                  <p class="font-semibold text-[var(--color-ink)] mb-1.5"><RichText text={d.departure} /></p>
+                  <p class="mb-2"><RichText text={d.reason} /></p>
+                  {(d.journeyIds.length > 0 || d.keyQuestionSlugs.length > 0) && (
+                    <div class="flex flex-wrap gap-2">
+                      {d.journeyIds.map((jid) => {
+                        const j = journeyMap.get(jid);
+                        return j ? (
+                          <a href={withBase(`/the-journey/#${j.id}`)} class="ui-text">Journey #{j.number}</a>
+                        ) : null;
+                      })}
+                      {d.keyQuestionSlugs.map((slug) => {
+                        const kq = kqMap.get(slug);
+                        return kq ? (
+                          <a href={withBase(`/key-questions/${kq.slug}/`)} class="ui-text">{kq.title}</a>
+                        ) : null;
+                      })}
+                    </div>
+                  )}
+                </article>
+              ))}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var bar = document.getElementById('cmp-filter-bar');
+      if (!bar) return;
+      bar.classList.remove('hidden');
+
+      var btns = bar.querySelectorAll('[data-cmp-filter]');
+      var rows = document.querySelectorAll('tr[data-cmp-tags]');
+
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var tag = btn.getAttribute('data-cmp-filter') || 'all';
+          btns.forEach(function (b) {
+            b.className = b === btn ? 'btn-primary min-h-[44px]' : 'btn-secondary min-h-[44px]';
+          });
+          rows.forEach(function (r) {
+            var tags = (r.getAttribute('data-cmp-tags') || '').split(',');
+            r.style.display = (tag === 'all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</BaseLayout>

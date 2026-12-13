@@ -1,0 +1,227 @@
+[
+  {
+    "id": "term-itihasa",
+    "term": "Itihasa",
+    "meaning": "Sacred history; literally \"thus indeed it happened\"",
+    "explanation": "I treat the Ramayana as real history rather than myth or allegory, while honestly marking where I add personal interpretation or fill a silence.",
+    "category": "Core concepts",
+    "originNote": "From the source document",
+    "relatedHref": "/my-view/#vp-01"
+  },
+  {
+    "id": "term-lila",
+    "term": "Lila",
+    "meaning": "Divine play",
+    "explanation": "Rama is Vishnu and Sita is Maa Lakshmi, and both know it throughout the exile. Yet their love, fear, courage, and grief are experienced completely as human feelings inside that play.",
+    "category": "Core concepts",
+    "originNote": "From the source document",
+    "relatedHref": "/my-view/#divinity-and-lila"
+  },
+  {
+    "id": "term-bhoomija",
+    "term": "Bhoomija",
+    "meaning": "Born of the earth",
+    "explanation": "A name for Sita marking her origin: Janaka found her emerging from the earth while ploughing a sacrificial field.",
+    "category": "Names and epithets",
+    "originNote": "From the source document",
+    "relatedHref": "/sita/#origin"
+  },
+  {
+    "id": "term-ayonija",
+    "term": "Ayonija",
+    "meaning": "Not born of a womb",
+    "explanation": "Valmiki uses this word for Sita when explaining why Janaka sought a husband of extraordinary strength for her.",
+    "category": "Names and epithets",
+    "originNote": "From the source document",
+    "relatedHref": "/sita/#origin"
+  },
+  {
+    "id": "term-sita",
+    "term": "Sita (and Maithili, Janaki, Vaidehi)",
+    "meaning": "Sita means \"furrow\"; Maithili (of Mithila), Janaki (daughter of Janaka), Vaidehi (princess of Videha)",
+    "explanation": "Her primary name comes from the plough furrow from which she rose. The other epithets honour her homeland Mithila, her father Janaka, and the kingdom of Videha.",
+    "category": "Names and epithets",
+    "originNote": "From the source document",
+    "relatedHref": "/characters/#sita-names"
+  },
+  {
+    "id": "term-chhaya-sita",
+    "term": "Chhaya Sita",
+    "meaning": "Shadow Sita (also called Maya Sita in Tulsidas)",
+    "explanation": "The shadow form left at Panchavati while the real Sita remained safely with Agni. In my view, she carried Sita's full memory and awareness until the fire ordeal.",
+    "category": "Core concepts",
+    "originNote": "From the source document",
+    "relatedHref": "/key-questions/chhaya-sita/"
+  },
+  {
+    "id": "term-dharma",
+    "term": "Dharma",
+    "meaning": "Righteous duty, moral order, and right living",
+    "explanation": "The ethical foundation by which Sita, Rama, and Janaka judge every choice, grounded in truth, compassion, and keeping one's word.",
+    "category": "Core concepts",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/sita/"
+  },
+  {
+    "id": "term-tilaka",
+    "term": "Tilaka (and Tilak)",
+    "meaning": "A sacred mark placed on the forehead or cheek",
+    "explanation": "In the forest, when Sita's forehead mark wore away, Rama painted a fresh tilaka on her cheek with red mineral pigment; she later recalled this to Hanuman as a private token of love. At the coronation, Rama receives the royal tilak.",
+    "category": "Places and culture",
+    "originNote": "From the source document",
+    "relatedHref": "/rama-and-sita/#lr-27"
+  },
+  {
+    "id": "term-sindoor",
+    "term": "Sindoor",
+    "meaning": "Vermilion powder placed in a married woman's hair parting",
+    "explanation": "Applied by Rama during the wedding rites in Tulsidas's account, right after their first glance reflected in the jewelled pillars.",
+    "category": "Places and culture",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/rama-and-sita/#lr-02"
+  },
+  {
+    "id": "term-vatsalya",
+    "term": "Vatsalya",
+    "meaning": "Tender parental and protective sibling affection",
+    "explanation": "Describes the bond between Sita and Lakshmana, rooted in Sumitra's instruction that Lakshmana look on Sita as his own mother.",
+    "category": "Core concepts",
+    "originNote": "From the source document",
+    "relatedHref": "/key-questions/sita-and-lakshmana/"
+  },
+  {
+    "id": "term-devara",
+    "term": "Devara",
+    "meaning": "Husband's younger brother",
+    "explanation": "The classical Sanskrit kinship term used here for Lakshmana in relation to Sita, avoiding later colloquial words.",
+    "category": "Names and epithets",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/characters/#ch-06"
+  },
+  {
+    "id": "term-jivanmukta",
+    "term": "Jivanmukta",
+    "meaning": "One who is spiritually free while living in the world",
+    "explanation": "Used in the Yoga Vasishtha tradition for King Janaka, who rules a kingdom without inner attachment, explaining Sita's own lightness toward jewels and thrones.",
+    "category": "Core concepts",
+    "originNote": "From the source document",
+    "relatedHref": "/sources/#com-used-10"
+  },
+  {
+    "id": "term-prakriti",
+    "term": "Prakriti (and Shakti)",
+    "meaning": "Primeval creative nature and threefold divine power",
+    "explanation": "Used in attributed texts such as the Adhyatma Ramayana and the Sita Upanishad to describe Sita's cosmic identity as the source of creation, sustenance, and healing nature.",
+    "category": "Core concepts",
+    "originNote": "From the source document",
+    "relatedHref": "/sita/#origin"
+  },
+  {
+    "id": "term-rama-rajya",
+    "term": "Rama Rajya",
+    "meaning": "The righteous, joyful reign of Rama and Sita",
+    "explanation": "The closing chapters of this telling: a realm free of sorrow and fear where all creatures live in harmony and dharma, with no shadow of any later separation.",
+    "category": "Core concepts",
+    "originNote": "From the source document",
+    "relatedHref": "/key-questions/no-uttara-kanda/"
+  },
+  {
+    "id": "term-uttara-kanda",
+    "term": "Uttara Kanda",
+    "meaning": "The \"later section\" appended after the war book in some editions",
+    "explanation": "An addition I reject as later and polluted, not by Valmiki. It contains the banishment stories that this view leaves out completely.",
+    "category": "Texts and verse terms",
+    "originNote": "From the source document",
+    "relatedHref": "/key-questions/no-uttara-kanda/"
+  },
+  {
+    "id": "term-kanda-sarga",
+    "term": "Kanda and Sarga",
+    "meaning": "Major book division (Kanda) and chapter or canto (Sarga) in Valmiki's Ramayana",
+    "explanation": "Valmiki's epic is structured into Kandas (such as Bala, Ayodhya, Aranya, Kishkindha, Sundara, and Yuddha) and numbered Sargas inside each Kanda.",
+    "category": "Texts and verse terms",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/sources/"
+  },
+  {
+    "id": "term-doha-chaupai",
+    "term": "Doha and Chaupai",
+    "meaning": "Couplet (Doha) and four-line verse (Chaupai) in Tulsidas's Ramcharitmanas",
+    "explanation": "Used in source references to locate scenes in Tulsidas's Hindi devotional epic.",
+    "category": "Texts and verse terms",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/sources/"
+  },
+  {
+    "id": "term-svayamvara",
+    "term": "Svayamvara",
+    "meaning": "A public ceremony where a bride chooses a husband among assembled suitors",
+    "explanation": "In my view, Sita's marriage is not a svayamvara prize contest; it is an arranged marriage in Valmiki's sequence after Rama strings and breaks Shiva's bow.",
+    "category": "Places and culture",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/where-i-differ/#dep-03"
+  },
+  {
+    "id": "term-kusha",
+    "term": "Kusha grass",
+    "meaning": "Sacred grass used for vows, worship, and ascetic beds",
+    "explanation": "Rama and Sita sleep on a bed of kusha grass during the fast on the eve of the coronation, and later on kusha grass and leaves in the forest.",
+    "category": "Places and culture",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/rama-and-sita/#lr-04"
+  },
+  {
+    "id": "term-ashram",
+    "term": "Ashram",
+    "meaning": "A forest hermitage where sages live, teach, and pray",
+    "explanation": "During the middle years of exile, Rama, Sita, and Lakshmana visit the ashrams of Bharadwaja, Atri and Anasuya, Sharabhanga, Sutikshna, and Agastya.",
+    "category": "Places and culture",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/the-journey/#jr-25"
+  },
+  {
+    "id": "term-vanara",
+    "term": "Vanara",
+    "meaning": "Forest-dwelling allies such as Hanuman, Sugriva, and Vali",
+    "explanation": "Rama's allies during the search and the war in Lanka; Sita drops her bundle of ornaments among five vanaras from the lifted hut and later invites the vanara queens to Ayodhya.",
+    "category": "Names and epithets",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/characters/#ch-15"
+  },
+  {
+    "id": "term-rakshasi",
+    "term": "Rakshasi (and Rakshasa)",
+    "meaning": "Ravana's demon guards and warriors in Lanka",
+    "explanation": "Sita pledges protection to her rakshasi guards while in captivity and forgives them after victory, telling the fable of the bear and the tiger.",
+    "category": "Names and epithets",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/sita/#wv-11"
+  },
+  {
+    "id": "term-sandhya",
+    "term": "Sandhya worship",
+    "meaning": "Daily prayers offered at dawn and dusk",
+    "explanation": "Hanuman reasons that Sita will visit the stream in Lanka for her evening Sandhya worship before he actually sees her.",
+    "category": "Places and culture",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/sita/#wv-28"
+  },
+  {
+    "id": "term-pushpaka",
+    "term": "Pushpaka",
+    "meaning": "The celestial flying chariot that carries Rama, Sita, and their allies back to Ayodhya",
+    "explanation": "On this return flight, Rama shows Sita the landmarks of their exile from the sky, and Sita invites Tara and the vanara wives aboard.",
+    "category": "Places and culture",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/rama-and-sita/#lr-30"
+  },
+  {
+    "id": "term-acharya",
+    "term": "Acharya",
+    "meaning": "A respected spiritual teacher and preceptor",
+    "explanation": "Traditional acharyas and commentators are quoted with attribution wherever their insights align with this view; Vedanta Desika also compares the swan messenger to an acharya.",
+    "category": "Core concepts",
+    "originNote": "Plain-English aid for newcomers",
+    "relatedHref": "/sources/"
+  }
+]

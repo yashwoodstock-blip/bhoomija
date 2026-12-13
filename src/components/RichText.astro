@@ -1,0 +1,12 @@
+---
+import { linkGlossaryTerms } from '../lib/glossary-links';
+
+export interface Props {
+  text: string;
+}
+
+const { text } = Astro.props;
+const html = linkGlossaryTerms(text);
+---
+
+<Fragment set:html={html} />

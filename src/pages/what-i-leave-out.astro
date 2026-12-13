@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import RichText from '../components/RichText.astro';
+import Motif from '../components/Motif.astro';
+import { loadAllSiteData } from '../lib/site-data';
+import { withBase } from '../lib/url';
+
+const data = await loadAllSiteData();
+const kqMap = new Map(data.keyQuestions.map((k) => [k.slug, k]));
+
+const themes = Array.from(new Set(data.exclusions.map((e) => e.theme)));
+const toc = themes.map((t, i) => ({
+  id: `exc-theme-${i + 1}`,
+  label: t,
+}));
+---
+
+<BaseLayout
+  title="What I Leave Out"
+  description="All 25 elements excluded from this telling of the Ramayana, grouped clearly by theme."
+  pageType="What I Leave Out"
+  toc={toc}
+  prevPage={{ label: 'Where I Differ', href: '/where-i-differ/' }}
+  nextPage={{ label: 'How This Is Told', href: '/how-this-is-told/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="leaf" tone="neutral" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-muted)]">Boundaries of this view</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">What I Leave Out</h1>
+    <p class="mb-0">
+      Here you will find all 25 additions, verses, and motifs that I leave out of my telling, grouped plainly by theme along with the reason each is excluded.
+    </p>
+  </header>
+
+  <div class="divide-y divide-[var(--color-border)]">
+    {themes.map((theme, idx) => {
+      const items = data.exclusions.filter((e) => e.theme === theme);
+      const secId = `exc-theme-${idx + 1}`;
+      return (
+        <section id={secId} class="py-7" aria-labelledby={`${secId}-heading`}>
+          <h2 id={`${secId}-heading`} class="mb-4">{theme}</h2>
+          <div class="space-y-3">
+            {items.map((item) => {
+              const kq = item.relatedQuestionSlug ? kqMap.get(item.relatedQuestionSlug) : null;
+              return (
+                <article id={item.id} class="p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+                  <h3 class="text-[var(--text-base)] font-semibold mb-1.5">
+                    <span class="ui-text text-[var(--color-muted)] mr-2">{item.order}.</span>
+                    {item.title}
+                  </h3>
+                  <p class="mb-1.5"><RichText text={item.statement} /></p>
+                  <p class="ui-text text-[var(--color-muted)] mb-0">
+                    <strong>Why left out:</strong> <RichText text={item.reason} />
+                  </p>
+                  {kq && (
+                    <div class="mt-2">
+                      <a href={withBase(`/key-questions/${kq.slug}/`)} class="ui-text font-semibold">
+                        Related: {kq.title} →
+                      </a>
+                    </div>
+                  )}
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      );
+    })}
+  </div>
+</BaseLayout>

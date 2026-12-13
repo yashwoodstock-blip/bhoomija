@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BadgeList from '../components/BadgeList.astro';
+import RichText from '../components/RichText.astro';
+import Motif from '../components/Motif.astro';
+import { loadAllSiteData } from '../lib/site-data';
+import { withBase } from '../lib/url';
+
+const data = await loadAllSiteData();
+const journeyMap = new Map(data.journeyItems.map((j) => [j.id, j]));
+---
+
+<BaseLayout
+  title="Short Stories"
+  description="All eight philosophical and background short stories included in this view, linked directly to their place in The Journey."
+  pageType="Short Stories"
+  prevPage={{ label: 'Characters', href: '/characters/' }}
+  nextPage={{ label: 'Glossary', href: '/glossary/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="leaf" tone="sita" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-sita-ink)]">Eight embedded teachings</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">Short Stories</h1>
+    <p class="mb-0">
+      Here you will find the eight philosophical and background stories connected to this telling. Only stories that directly illuminate Sita's worldview receive a dedicated short section; the rest appear as brief single-line notes.
+    </p>
+  </header>
+
+  <section class="pt-6 space-y-4" aria-label="List of eight short stories">
+    {data.stories.map((st) => (
+      <article id={st.id} class="p-5 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+          <h2 class="text-[var(--text-lg)]">
+            <span class="ui-text text-[var(--color-muted)] mr-2">{st.order}.</span>
+            {st.title}
+          </h2>
+          <BadgeList badges={st.badges} />
+        </div>
+        <p class="ui-text text-[var(--color-sita-ink)] font-semibold mb-1.5">
+          {st.weightDescription} · Source: {st.source}
+        </p>
+        <p class="mb-3"><RichText text={st.note} /></p>
+        <div class="flex flex-wrap gap-2">
+          {st.journeyIds.map((jid) => {
+            const j = journeyMap.get(jid);
+            return j ? (
+              <a href={withBase(`/the-journey/#${j.id}`)} class="btn-secondary">
+                See in The Journey (#{j.number}: {j.title}) →
+              </a>
+            ) : null;
+          })}
+        </div>
+      </article>
+    ))}
+  </section>
+</BaseLayout>

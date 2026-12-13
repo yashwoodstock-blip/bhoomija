@@ -1,0 +1,227 @@
+[
+  {
+    "id": "exc-01",
+    "order": 1,
+    "theme": "Family and respect",
+    "title": "Lakshmana never looked above Sita's feet",
+    "statement": "The popular notion that Lakshmana never looked at Sita's face or above her feet.",
+    "reason": "Their relationship is warm mother-son and sibling affection (vatsalya) inside an open, respectful household, not cold avoidance.",
+    "relatedQuestionSlug": "sita-and-lakshmana"
+  },
+  {
+    "id": "exc-02",
+    "order": 2,
+    "theme": "Truthfulness and method",
+    "title": "Claiming historical authenticity for personal additions",
+    "statement": "Any claim of historical authenticity for personal choices or later traditions.",
+    "reason": "While I treat the epic as itihasa, I clearly separate documented source material from later traditions and my own choices.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-03",
+    "order": 3,
+    "theme": "Sita's agency and marriage",
+    "title": "Sita presented as a prize at a swayamvara",
+    "statement": "Framing Sita as a prize won at a public bride-choice contest (svayamvara).",
+    "reason": "She is raised in a philosophical court and enters an arranged marriage as an equal partner after the bow breaks.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-04",
+    "order": 4,
+    "theme": "Sita's agency and marriage",
+    "title": "First-sight romance scenes before the wedding",
+    "statement": "A garden or balcony first sight, Kamban's pre-wedding pining, or a pond reflection.",
+    "reason": "Following Valmiki, Rama and Sita meet only after the bow breaks, and their first look at each other is reflected in the wedding pillars.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-05",
+    "order": 5,
+    "theme": "Rejected traditions and additions",
+    "title": "Folk and later birth or marriage parables",
+    "statement": "The Mithila painted nuptial chamber (kohbar) tradition, the forest first-sight folk legend, the Ananda Ramayana birth parables (Vedavati, five diamonds, Mandodari's casket, King Padmaksha's fruit), and the Janaki Ramayana's Radhakaanda.",
+    "reason": "These conflict with Sita's earth-born origin as Bhoomija, the wedding sequence, or the boundary against naming Krishna.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-06",
+    "order": 6,
+    "theme": "Sita's agency and marriage",
+    "title": "Lines portraying Sita as subordinate or obedient",
+    "statement": "Any line describing Sita as obeying her husband or standing under his authority, including \"what woman will not obey her husband\" in her words to Kausalya and her reply to Anasuya.",
+    "reason": "Sita and Rama are equal partners; her loyalty comes from chosen love and shared dharma.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-07",
+    "order": 7,
+    "theme": "Ending and the Uttara Kanda",
+    "title": "Everything after the Yuddha Kanda",
+    "statement": "Sita's banishment, Lakshmana leading her to the forest, Lav and Kush, her return into the earth, the Nalakubara curse, the Vedavati story, and the golden Sita (Uttara Kanda 91 and 99.8).",
+    "reason": "I reject the Uttara Kanda as a later interpolation; the story ends in joy with Rama Rajya.",
+    "relatedQuestionSlug": "no-uttara-kanda"
+  },
+  {
+    "id": "exc-08",
+    "order": 8,
+    "theme": "Rejected traditions and additions",
+    "title": "Bhavabhuti's plays and Raghuvamsa after Canto 13",
+    "statement": "Bhavabhuti's Uttararamacharita and Mahaviracharita, and any part of Kalidasa's Raghuvamsa after Canto 13.",
+    "reason": "Only Kalidasa's Canto 13 (the Pushpaka flight) fits within the story ending at Rama Rajya.",
+    "relatedQuestionSlug": "no-uttara-kanda"
+  },
+  {
+    "id": "exc-09",
+    "order": 9,
+    "theme": "Sita's agency and marriage",
+    "title": "Sita as a weeping victim, or any despair and regret",
+    "statement": "Sita shown as a helpless victim who only weeps, any regret from her, or her despair and thoughts of ending her life in captivity.",
+    "reason": "Sita is steadfast, fearless, and grounded in memory, prayer, and moral clarity throughout Lanka.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-10",
+    "order": 10,
+    "theme": "Abduction, Lanka, and Ravana",
+    "title": "Ravana framed as noble, tragic, or scholarly",
+    "statement": "Revenge, a scholar's dignity, a hidden spiritual motive, or tragic dignity attributed to Ravana.",
+    "reason": "Ravana acts from lust and his own nature alone; he is a plain villain.",
+    "relatedQuestionSlug": "ravana-shield-abduction"
+  },
+  {
+    "id": "exc-11",
+    "order": 11,
+    "theme": "Abduction, Lanka, and Ravana",
+    "title": "Physical contact during the abduction",
+    "statement": "A detailed physical depiction of the abduction, or any claim that Ravana touched Sita.",
+    "reason": "Brahma's curse and a cosmic shield of chastity kept him from touching her; the hut is lifted with the earth and only hinted.",
+    "relatedQuestionSlug": "ravana-shield-abduction"
+  },
+  {
+    "id": "exc-12",
+    "order": 12,
+    "theme": "Abduction, Lanka, and Ravana",
+    "title": "Separating the Chhaya Sita during Lanka scenes",
+    "statement": "Any narrator comment separating the Chhaya Sita from Sita during Lanka, including calling Agni the guardian of the real Sita when Hanuman's tail is lit.",
+    "reason": "The Chhaya Sita holds Sita's full memory and acts as Sita; Lanka scenes name only \"Sita\" until the fire ordeal.",
+    "relatedQuestionSlug": "chhaya-sita"
+  },
+  {
+    "id": "exc-13",
+    "order": 13,
+    "theme": "Tone, language, and telling rules",
+    "title": "Ages of any character",
+    "statement": "Specific numerical ages for Rama, Sita, or any other person.",
+    "reason": "The age numbers across Valmiki's own passages conflict.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-14",
+    "order": 14,
+    "theme": "Tone, language, and telling rules",
+    "title": "Sanskrit verses",
+    "statement": "Embedded Sanskrit shlokas or verses.",
+    "reason": "Everything is conveyed in clear, accessible modern English, keeping only moderate transliterated terms explained in context.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-15",
+    "order": 15,
+    "theme": "Tone, language, and telling rules",
+    "title": "Later Hindi kinship terms",
+    "statement": "Later Hindi kinship forms such as \"Bhabhi.\"",
+    "reason": "Kinship terms stay true to the classical family register rather than anachronistic Hindi idioms.",
+    "relatedQuestionSlug": "the-family"
+  },
+  {
+    "id": "exc-16",
+    "order": 16,
+    "theme": "Tone, language, and telling rules",
+    "title": "Naming the Gita or Krishna",
+    "statement": "References naming Krishna or the Bhagavad Gita.",
+    "reason": "The telling stays strictly inside the Ramayana's own world (though the publisher name Gita Press is noted as a source).",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-17",
+    "order": 17,
+    "theme": "Tone, language, and telling rules",
+    "title": "Explicit sexual content or sexual violence",
+    "statement": "Any crude or explicit sexual content, and any form of sexual violence.",
+    "reason": "Physical closeness between Rama and Sita is always tender, romantic, and reverent.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-18",
+    "order": 18,
+    "theme": "Tone, language, and telling rules",
+    "title": "Wine, liquor, spirits, meat, or venison",
+    "statement": "Every mention of wine, liquor, spirits, meat, or venison.",
+    "reason": "Everywhere in this telling, wine becomes fruit juice and meat becomes fruit, including Sita's river vows and the brothers' forest meals.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-19",
+    "order": 19,
+    "theme": "Clashing source lines",
+    "title": "Specific Valmiki lines that clash with this viewpoint",
+    "statement": "Rama telling Sita to obey Bharata (Ayodhya 26.24 to 38), \"even the birds had never seen her\" (33.8), \"women are fickle\" (Aranya 13.5 to 6), Rama walking in front (Aranya 11.1), Sita's self-blame in Lanka (Sundara 38.45 to 48), and \"she looked on her husband as God\" (Yuddha 117.12).",
+    "reason": "These lines contradict Sita's public openness, equal partnership, and dignity, or clash with Rama walking behind to guard them.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-20",
+    "order": 20,
+    "theme": "Ending and the Uttara Kanda",
+    "title": "Ananda Ramayana elements outside Rama and Sita's partnership",
+    "statement": "From sarga 19's daily routine: the children conversation (Kusha and Lava), the Krishna promise, the physician's whispered question, the courtesans, and the daughters-in-law.",
+    "reason": "These introduce post-war children, Krishna, or elements incompatible with the Rama-Sita centre.",
+    "relatedQuestionSlug": "no-uttara-kanda"
+  },
+  {
+    "id": "exc-21",
+    "order": 21,
+    "theme": "Ending and the Uttara Kanda",
+    "title": "Any shadow or foreshadowing in Rama Rajya",
+    "statement": "Any hint of future sorrow or separation during Rama Rajya.",
+    "reason": "Rama Rajya is a complete, purely happy closing.",
+    "relatedQuestionSlug": "no-uttara-kanda"
+  },
+  {
+    "id": "exc-22",
+    "order": 22,
+    "theme": "Clashing source lines",
+    "title": "Specific omitted episodes",
+    "statement": "Anasuya's teaching on four grades of wives, Viradha, Sita's dark moment in Lanka, Hanuman's offer to carry Sita back, the anklet verse, and nectar in Ravana's navel. (Note: the Dandaka weapons conversation is retained.)",
+    "reason": "These distract from Sita's agency, conflict with the equal-partners view, or follow Valmiki's Brahma-weapon ending rather than the navel-nectar motif.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-23",
+    "order": 23,
+    "theme": "Sita's agency and marriage",
+    "title": "Sita's harsh taunt, guilt, and severed-head lament",
+    "statement": "Sita's taunt that Janaka gained \"a woman in the form of a man\" (Ayodhya 30.3), her lines blaming captivity on a past misdeed, guilt over her words to Lakshmana, and her lament at Ravana's illusion of Rama's severed head (Yuddha 31 to 32).",
+    "reason": "Sita never regrets, speaks with dignity, and sees through illusions with Sarama's help.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-24",
+    "order": 24,
+    "theme": "Truthfulness and method",
+    "title": "Characters referencing other versions of the Ramayana",
+    "statement": "Any speech where a character refers to other tellings of the Ramayana (such as Adhyatma Ramayana Ayodhya 4.77).",
+    "reason": "The story stands inside its own frame as itihasa.",
+    "relatedQuestionSlug": ""
+  },
+  {
+    "id": "exc-25",
+    "order": 25,
+    "theme": "Truthfulness and method",
+    "title": "Unsourced invented scenes or objects",
+    "statement": "Any new scene, object, dialogue, or detail that neither a source nor I have supplied.",
+    "reason": "Faithfulness to the texts and transparency about personal choices come before dramatization.",
+    "relatedQuestionSlug": ""
+  }
+]

@@ -1,0 +1,125 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Motif from '../components/Motif.astro';
+import RichText from '../components/RichText.astro';
+import { loadAllSiteData } from '../lib/site-data';
+import sitePages from '../content/data/site-pages.json';
+import { withBase } from '../lib/url';
+
+const data = await loadAllSiteData();
+const { mapData } = sitePages;
+const journeyMap = new Map(data.journeyItems.map((j) => [j.id, j]));
+---
+
+<BaseLayout
+  title="Journey Map"
+  description={mapData.whatYouWillLearn}
+  pageType="Map"
+  prevPage={{ label: 'Glossary', href: '/glossary/' }}
+  nextPage={{ label: "Author's Note", href: '/author-note/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="furrow" tone="sita" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-sita-ink)]">Places named in the source</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">Journey Map</h1>
+    <p class="mb-2"><RichText text={mapData.whatYouWillLearn} /></p>
+    <p class="ui-text font-semibold text-[var(--color-muted)] mb-0">{mapData.scaleNote}</p>
+  </header>
+
+  <section class="py-7 border-b border-[var(--color-border)]" aria-labelledby="svg-map-heading">
+    <h2 id="svg-map-heading" class="mb-3">Schematic path (not to scale)</h2>
+    <div class="p-4 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+      <svg
+        viewBox="0 0 600 740"
+        class="w-full h-auto"
+        role="img"
+        aria-label="Schematic journey map, not to scale, tracing Mithila to Ayodhya, south through the Ganga, Yamuna, Chitrakoot, Dandaka Forest, Panchavati, Lake Pampa, Kishkindha, and the bridge to Lanka, and returning by the Pushpaka flight"
+      >
+        <!-- Paths -->
+        <g fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <!-- Mithila to Ayodhya -->
+          <path d="M420 55 L270 82" stroke="#2F5D46" />
+          <!-- Southward exile route -->
+          <path
+            d="M270 82 L250 135 L230 182 L215 232 L195 285 L215 335 L235 388 L210 445 L240 500 L270 548 L310 602 L355 655"
+            stroke="#2F5D46"
+          />
+          <!-- Pushpaka return route (dashed rose) -->
+          <path
+            d="M355 655 C465 585, 490 360, 270 82"
+            stroke="#8E3B52"
+            stroke-dasharray="5 4"
+          />
+        </g>
+
+        <!-- Place nodes -->
+        {mapData.places.map((pl) => {
+          const isLoveOrReturn = pl.id === 'pl-ayodhya' || pl.id === 'pl-lanka';
+          const isSitaStart = pl.id === 'pl-mithila';
+          const isTopLabel = pl.id === 'pl-mithila' || pl.id === 'pl-ayodhya';
+          const textX = pl.id === 'pl-mithila' ? pl.x : pl.id === 'pl-ayodhya' ? pl.x - 10 : pl.x < 245 ? pl.x - 14 : pl.x + 14;
+          const textY = isTopLabel ? pl.y - 14 : pl.y + 5;
+          const anchor = pl.id === 'pl-mithila' ? 'middle' : pl.id === 'pl-ayodhya' ? 'end' : pl.x < 245 ? 'end' : 'start';
+          return (
+            <g>
+              <circle
+                cx={pl.x}
+                cy={pl.y}
+                r="6"
+                fill={isSitaStart ? '#2F5D46' : isLoveOrReturn ? '#8E3B52' : '#FBFAF7'}
+                stroke={isLoveOrReturn ? '#8E3B52' : '#2F5D46'}
+                stroke-width="2"
+              />
+              <text
+                x={textX}
+                y={textY}
+                text-anchor={anchor}
+                font-family="Source Sans 3, sans-serif"
+                font-size="15"
+                font-weight="600"
+                fill="#22201C"
+              >
+                {pl.name}
+              </text>
+            </g>
+          );
+        })}
+
+        <!-- Legend -->
+        <g font-family="Source Sans 3, sans-serif" font-size="14" fill="#5C564C">
+          <line x1="28" y1="696" x2="62" y2="696" stroke="#2F5D46" stroke-width="2" />
+          <text x="70" y="701">Exile and journey south</text>
+          <line x1="28" y1="720" x2="62" y2="720" stroke="#8E3B52" stroke-width="2" stroke-dasharray="5 4" />
+          <text x="70" y="725">Pushpaka return flight (not to scale)</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="pt-7" aria-labelledby="places-list-heading">
+    <h2 id="places-list-heading" class="mb-4">Places along the route</h2>
+    <div class="space-y-3">
+      {mapData.places.map((pl, idx) => (
+        <article id={pl.id} class="p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+          <h3 class="font-semibold text-[var(--text-base)] mb-1">
+            <span class="ui-text text-[var(--color-muted)] mr-2">{idx + 1}.</span>
+            {pl.name}
+          </h3>
+          <p class="mb-2"><RichText text={pl.note} /></p>
+          <div class="flex flex-wrap gap-2">
+            {pl.journeyIds.map((jid) => {
+              const j = journeyMap.get(jid);
+              return j ? (
+                <a href={withBase(`/the-journey/#${j.id}`)} class="ui-text font-semibold">
+                  Journey #{j.number}: {j.title}
+                </a>
+              ) : null;
+            })}
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,137 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import RichText from '../components/RichText.astro';
+import Motif from '../components/Motif.astro';
+import sitePages from '../content/data/site-pages.json';
+import { withBase } from '../lib/url';
+
+const { howThisIsTold, ramaAndSita } = sitePages;
+
+const toc = [
+  { id: 'writing-rule', label: 'The central approach' },
+  { id: 'three-promises', label: 'The three promises' },
+  { id: 'character-behaviour', label: 'Character through behaviour' },
+  { id: 'how-elements-written', label: 'How each element is written' },
+  { id: 'five-techniques', label: 'Five narrative techniques' },
+  { id: 'commentary-rule', label: 'How commentary is used' },
+  { id: 'love-limit', label: 'The love limit' },
+  { id: 'voice-language-violence', label: 'Voice, language, and violence' },
+];
+---
+
+<BaseLayout
+  title="How This Is Told"
+  description={howThisIsTold.whatYouWillLearn}
+  pageType="How This Is Told"
+  toc={toc}
+  prevPage={{ label: 'What I Leave Out', href: '/what-i-leave-out/' }}
+  nextPage={{ label: 'Characters', href: '/characters/' }}
+>
+  <header class="pb-6 border-b border-[var(--color-border)]">
+    <div class="flex items-center gap-2.5 mb-3">
+      <Motif name="furrow" tone="sita" size="sm" />
+      <span class="ui-text font-semibold text-[var(--color-sita-ink)]">Craft and tone</span>
+    </div>
+    <h1 data-pagefind-meta="title" class="mb-3">How This Is Told</h1>
+    <p class="mb-0"><RichText text={howThisIsTold.whatYouWillLearn} /></p>
+  </header>
+
+  <section id="writing-rule" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="wr-heading">
+    <h2 id="wr-heading" class="mb-3">Literary and explanatory storytelling</h2>
+    <p class="mb-3"><RichText text={howThisIsTold.intro} /></p>
+    <ul class="space-y-2 pl-5 mb-4">
+      {howThisIsTold.introBullets.map((b) => (
+        <li><RichText text={b} /></li>
+      ))}
+    </ul>
+    <p class="bg-[var(--color-surface)] border border-[var(--color-border)] rounded-[var(--radius-sm)] p-4 mb-0">
+      <strong>Clarity for newcomers:</strong> <RichText text={howThisIsTold.clarityNote} />
+    </p>
+  </section>
+
+  <section id="three-promises" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="promises-heading">
+    <h2 id="promises-heading" class="mb-3">The three promises to every reader</h2>
+    <div class="grid grid-cols-1 gap-3 mb-4">
+      {howThisIsTold.threePromises.map((pr) => (
+        <div class="p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+          <h3 class="font-semibold mb-1">{pr.title}</h3>
+          <p class="mb-0"><RichText text={pr.body} /></p>
+        </div>
+      ))}
+    </div>
+    <p class="mb-0"><RichText text={howThisIsTold.promisesSummary} /></p>
+  </section>
+
+  <section id="character-behaviour" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="cb-heading">
+    <h2 id="cb-heading" class="mb-3">Revealing character through behaviour</h2>
+    <div class="space-y-3">
+      {howThisIsTold.characterBehaviour.map((ch) => (
+        <div class="p-4 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-bg)]">
+          <h3 class="font-semibold mb-1">{ch.name}</h3>
+          <p class="mb-0"><RichText text={ch.body} /></p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="how-elements-written" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="el-heading">
+    <h2 id="el-heading" class="mb-3">How each story element is handled</h2>
+    <div class="space-y-2.5">
+      {howThisIsTold.elementsTable.map((row) => (
+        <div class="p-3.5 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)]">
+          <p class="ui-text font-semibold text-[var(--color-ink)] mb-0.5">{row.element}</p>
+          <p class="mb-0"><RichText text={row.rule} /></p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="five-techniques" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="tech-heading">
+    <h2 id="tech-heading" class="mb-3">Five narrative techniques</h2>
+    <ol class="space-y-3 pl-5 mb-6">
+      {howThisIsTold.fiveTechniques.map((t) => (
+        <li>
+          <strong>{t.title}:</strong> <RichText text={t.body} />
+        </li>
+      ))}
+    </ol>
+
+    <h3 class="text-[var(--text-lg)] mb-2">Rules that apply everywhere</h3>
+    <ul class="space-y-2.5 pl-5 mb-0">
+      {howThisIsTold.everywhereRules.map((rule) => (
+        <li><RichText text={rule} /></li>
+      ))}
+    </ul>
+  </section>
+
+  <section id="commentary-rule" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="cr-heading">
+    <h2 id="cr-heading" class="mb-3">How commentary is used and checked</h2>
+    <ul class="space-y-2.5 pl-5 mb-3">
+      {howThisIsTold.commentarySummary.map((line) => (
+        <li><RichText text={line} /></li>
+      ))}
+    </ul>
+    <a href={withBase('/sources/#commentary-used')} class="ui-text font-semibold">
+      View all 12 used and 3 excluded commentaries →
+    </a>
+  </section>
+
+  <section id="love-limit" class="py-7 border-b border-[var(--color-border)]" aria-labelledby="ll-heading">
+    <h2 id="ll-heading" class="mb-3">{ramaAndSita.loveLimit.heading}</h2>
+    <ol class="space-y-2 pl-5 mb-3">
+      {ramaAndSita.loveLimit.rules.map((r) => (
+        <li><RichText text={r} /></li>
+      ))}
+    </ol>
+    <p class="mb-0"><RichText text={ramaAndSita.loveLimit.closeness} /></p>
+  </section>
+
+  <section id="voice-language-violence" class="pt-7" aria-labelledby="vlv-heading">
+    <h2 id="vlv-heading" class="mb-3">Voice, language, and restraint in violence</h2>
+    <ul class="space-y-2.5 pl-5 mb-0">
+      {howThisIsTold.voiceLanguageViolence.map((line) => (
+        <li><RichText text={line} /></li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>

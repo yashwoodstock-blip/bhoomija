@@ -1,0 +1,155 @@
+[
+  {
+    "id": "src-01",
+    "order": 1,
+    "orderLabel": "1",
+    "name": "Valmiki Ramayana, Bibek Debroy (Penguin, 2017), Baroda Critical Edition",
+    "use": "Primary base for plot facts and narrative sequence.",
+    "group": "Primary texts",
+    "badges": ["canon"]
+  },
+  {
+    "id": "src-02",
+    "order": 2,
+    "orderLabel": "2",
+    "name": "Valmiki Ramayana, Gita Press",
+    "use": "Traditional Valmiki text consulted alongside the Critical Edition.",
+    "group": "Primary texts",
+    "badges": ["canon"]
+  },
+  {
+    "id": "src-03",
+    "order": 3,
+    "orderLabel": "3",
+    "name": "Tulsidas, Ramcharitmanas",
+    "use": "Consulted first for devotion, the lila, the Chhaya Sita, Kaikeyi's boon, the wedding pillar reflection, and the flower ornaments.",
+    "group": "Primary texts",
+    "badges": ["later"]
+  },
+  {
+    "id": "src-04",
+    "order": 4,
+    "orderLabel": "3a",
+    "name": "Tulsidas, Kavitavali",
+    "use": "Used as a separate Tulsidas work for the tenderness and hardship of the forest road.",
+    "group": "Primary texts",
+    "badges": ["later"]
+  },
+  {
+    "id": "src-05",
+    "order": 5,
+    "orderLabel": "4",
+    "name": "Ami Ganatra, Ramayana Unravelled (2022)",
+    "use": "Used for fact-checking popular claims, Sita's agency, and the clarity of explanatory passages.",
+    "group": "Commentary and scholarship",
+    "badges": ["comment"]
+  },
+  {
+    "id": "src-06",
+    "order": 6,
+    "orderLabel": "5",
+    "name": "Kamban, Ramavataram (Tamil)",
+    "use": "Used for the lifted-hut abduction, Sita's answer to Rama's forest warning, her memories and testimony in Lanka, and her messages to Rama and Kaikeyi.",
+    "group": "Accepted later traditions",
+    "badges": ["later"]
+  },
+  {
+    "id": "src-07",
+    "order": 7,
+    "orderLabel": "6",
+    "name": "Adhyatma Ramayana",
+    "use": "Used for the Chhaya Sita, the lifted-hut abduction, and attributed comment on Sita's nature.",
+    "group": "Accepted later traditions",
+    "badges": ["later"]
+  },
+  {
+    "id": "src-08",
+    "order": 8,
+    "orderLabel": "7",
+    "name": "Kalidasa, Raghuvamsa (Canto 13 only)",
+    "use": "Used solely for the return flight in the Pushpaka chariot; all cantos after Canto 13 are excluded.",
+    "group": "Accepted later traditions",
+    "badges": ["later"]
+  },
+  {
+    "id": "src-09",
+    "order": 9,
+    "orderLabel": "8",
+    "name": "Ananda Ramayana, Rajya Kanda (second half, sarga 19 only)",
+    "use": "Used solely for the daily routine of Rama Rajya; other sections in the same work containing the banishment are excluded.",
+    "group": "Accepted later traditions",
+    "badges": ["later"]
+  },
+  {
+    "id": "src-10",
+    "order": 10,
+    "orderLabel": "9",
+    "name": "Vedanta Desika, Hamsa-Sandesha (13th century)",
+    "use": "Used for Rama's autumn message to Sita through a royal swan.",
+    "group": "Accepted later traditions",
+    "badges": ["later", "comment"]
+  },
+  {
+    "id": "src-11",
+    "order": 11,
+    "orderLabel": "10",
+    "name": "Mahabharata, Vana Parva, the Ramopakhyana (Markandeya's telling)",
+    "use": "Cited as commentary supporting the ending: an early independent telling that concludes with reunion and Rama's rule, with no banishment.",
+    "group": "Commentary and scholarship",
+    "badges": ["comment"]
+  },
+  {
+    "id": "src-12",
+    "order": 12,
+    "orderLabel": "11",
+    "name": "Pillai Lokacharya, Sri Vachana Bhushanam (13th to 14th century)",
+    "use": "Used as attributed commentary on Sita's endurance in captivity as spontaneous mediation and grace.",
+    "group": "Commentary and scholarship",
+    "badges": ["comment"]
+  },
+  {
+    "id": "src-13",
+    "order": 13,
+    "orderLabel": "12",
+    "name": "Thunchaththu Ezhuthachan, Adhyatma Ramayanam Kilippattu (Malayalam, 16th century)",
+    "use": "Used for Sumitra's charter to Lakshmana echoing Valmiki Ayodhya 40.",
+    "group": "Accepted later traditions",
+    "badges": ["later"]
+  },
+  {
+    "id": "src-14",
+    "order": 14,
+    "orderLabel": "13",
+    "name": "Lala Baijnath, introduction to the Adhyatma Ramayana (1912)",
+    "use": "Used for the Tulsidas lines on the Panchavati swap and the fire ordeal, quoted with translation.",
+    "group": "Commentary and scholarship",
+    "badges": ["later", "comment"]
+  },
+  {
+    "id": "src-15",
+    "order": 15,
+    "orderLabel": "Commentary",
+    "name": "Gurus, acharyas, traditional commentators and scholars",
+    "use": "Consulted for scene explanations and included with explicit attribution wherever consistent with my view.",
+    "group": "Commentary and scholarship",
+    "badges": ["comment"]
+  },
+  {
+    "id": "src-16",
+    "order": 16,
+    "orderLabel": "Secondary",
+    "name": "Upanishads (including Sita Upanishad), Rigveda 4.57, Yoga Vasishtha, Puranas",
+    "use": "Used for the short stories, philosophical teachings (including the Chinmaya Mission study of Janaka as jivanmukta), and attributed comment on Sita's nature.",
+    "group": "Secondary philosophical texts",
+    "badges": ["later", "comment"]
+  },
+  {
+    "id": "src-17",
+    "order": 17,
+    "orderLabel": "Online",
+    "name": "valmikiramayan.net, sanskritdocuments.org, vedapath.app",
+    "use": "Used as quick reference checks for sarga and verse numbering.",
+    "group": "Reference checks",
+    "badges": []
+  }
+]
